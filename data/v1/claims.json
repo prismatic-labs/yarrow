@@ -1,0 +1,2078 @@
+{
+  "version": "1.1.0",
+  "confidence_note": "Confidence says how directly the cited source supports the statement as worded: high when a primary or official source states it, medium when it comes from a secondary report or a market estimate, low when it is inferred. It is separate from the evidence class.",
+  "claims": [
+    {
+      "id": "c-ukraine-intrusion",
+      "statement": "Remote cyber intrusions at three regional electricity distribution companies in Ukraine caused power outages affecting about 225,000 customers on 23 December 2015.",
+      "subject_id": "inc-ukraine-2015",
+      "predicate": "disrupted",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cisa-ukraine-2016"
+      ],
+      "confidence": "high",
+      "published_at": "2016-02-25",
+      "observation_date": "2015-12-23",
+      "locator": "Incident description",
+      "quote": "power outages were caused by remote cyber intrusions at three regional electric power distribution companies (Oblenergos) impacting approximately 225,000 customers",
+      "methodology_note": "CISA's account rests on interviews; the team could not independently review the technical evidence."
+    },
+    {
+      "id": "c-ukraine-constrained",
+      "statement": "Power was restored, but all three companies continued to run under constrained operations afterwards.",
+      "subject_id": "inc-ukraine-2015",
+      "predicate": "recovered_with",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cisa-ukraine-2016"
+      ],
+      "confidence": "high",
+      "published_at": "2016-02-25",
+      "observation_date": "2016-02",
+      "locator": "Incident description",
+      "quote": "While power has been restored, all the impacted Oblenergos continue to run under constrained operations.",
+      "methodology_note": "The alert does not say how power was restored or how long the outage lasted."
+    },
+    {
+      "id": "c-aliquippa-takeover",
+      "statement": "On 25 November 2023 attackers took control of equipment at a remote booster station of the Municipal Water Authority of Aliquippa, Pennsylvania. The station regulates water pressure for two nearby townships.",
+      "subject_id": "inc-aliquippa-2023",
+      "predicate": "disrupted",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cbs-kdka-aliquippa-2023"
+      ],
+      "confidence": "high",
+      "published_at": "2023-11-26",
+      "observation_date": "2023-11-25",
+      "locator": "Article body",
+      "quote": "monitors and regulates pressure for Raccoon and Potter Townships",
+      "methodology_note": "Local news report quoting the authority's board chairman."
+    },
+    {
+      "id": "c-aliquippa-manual",
+      "statement": "The attack idled pumping equipment at the station and crews switched to manual backup.",
+      "subject_id": "inc-aliquippa-2023",
+      "predicate": "fell_back_to",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ap-aliquippa-2023"
+      ],
+      "confidence": "high",
+      "published_at": "2023-12-01",
+      "observation_date": "2023-11-25",
+      "locator": "Article body",
+      "quote": "The hack effectively idled pumping equipment in a remote station that regulates water pressure for customers in two nearby towns. Crews switched to manual backup, officials said.",
+      "methodology_note": "News report quoting officials."
+    },
+    {
+      "id": "c-aliquippa-no-risk",
+      "statement": "The water authority said there was no known risk to drinking water or the water supply.",
+      "subject_id": "inc-aliquippa-2023",
+      "predicate": "stated",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cbs-kdka-aliquippa-2023"
+      ],
+      "confidence": "high",
+      "published_at": "2023-11-26",
+      "observation_date": "2023-11-25",
+      "locator": "Article body",
+      "quote": "there is no known risk to the drinking water or water supply",
+      "methodology_note": "The authority's own statement, as reported."
+    },
+    {
+      "id": "c-cisa-campaign",
+      "statement": "US agencies reported that between November 2023 and January 2024 the same group compromised at least 75 devices of this type, including at least 34 in the US water and wastewater sector.",
+      "subject_id": "inc-aliquippa-2023",
+      "predicate": "part_of",
+      "object_id": "sys-ot-control",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cisa-aa23-335a"
+      ],
+      "confidence": "high",
+      "published_at": "2023-12-01",
+      "observation_date": "2024-01",
+      "locator": "Threat actor activity against US-based devices",
+      "quote": "The actors compromised at least 75 devices, including at least 34 in the WWS Sector in the United States.",
+      "methodology_note": "Yarrow reproduces none of the advisory's technical detail."
+    },
+    {
+      "id": "c-cisa-uk-targeting",
+      "statement": "The UK's National Cyber Security Centre observed the same type of controller being targeted in the United Kingdom, likely as part of the wider campaign.",
+      "subject_id": "region-uk",
+      "predicate": "targeted",
+      "object_id": "sys-ot-control",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cisa-aa23-335a"
+      ],
+      "confidence": "high",
+      "published_at": "2023-12-01",
+      "observation_date": "2023-12",
+      "locator": "Summary",
+      "quote": "the NCSC observed the targeting of PLC devices, including in the United Kingdom, likely as part of a wider cyber campaign against Israel and Israeli-made technology",
+      "methodology_note": "Targeting was observed; the advisory reports no UK disruption."
+    },
+    {
+      "id": "c-nrr-ot-precedents",
+      "statement": "The National Risk Register 2026 cites a compromise of operational technology in Poland's energy sector in December 2025 and disruption to waterworks in Denmark in 2024 as recent examples.",
+      "subject_id": "sys-ot-control",
+      "predicate": "affected_in",
+      "object_id": "region-uk",
+      "evidence_class": "observed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": "2025-12",
+      "locator": "p. 75, Cyber attack: water infrastructure",
+      "quote": "OT has been affected by cyber incidents before, with recent examples being a compromise of OT in the energy sector in Poland in December 2025 and the disruption to waterworks in Denmark in 2024.",
+      "methodology_note": "Yarrow has not separately verified these two incidents and does not show them as incident records."
+    },
+    {
+      "id": "c-coop-deliveries",
+      "statement": "After a cyber attack that began in late April 2025, the Co-op took steps to protect its systems that cut how many deliveries it could make to its stores.",
+      "subject_id": "inc-coop-2025",
+      "predicate": "disrupted",
+      "object_id": "sys-food-retail",
+      "evidence_class": "observed",
+      "source_ids": [
+        "retailgazette-coop-2025-05"
+      ],
+      "confidence": "medium",
+      "published_at": "2025-05-06",
+      "observation_date": "2025-05",
+      "locator": "Co-op spokesperson statement",
+      "quote": "we have taken proactive steps to keep our systems safe, which is temporarily impacting our colleagues' ability to perform their roles and how many deliveries we can make to our stores",
+      "methodology_note": "Co-op's statement as quoted by trade press."
+    },
+    {
+      "id": "c-coop-fresh",
+      "statement": "After the 2025 Co-op cyber attack, which had no documented AI, store availability was seriously disrupted, particularly fresh fruit, vegetables, meat and dairy, and some stores received limited or no fresh stock deliveries.",
+      "subject_id": "inc-coop-2025",
+      "predicate": "caused",
+      "object_id": "sys-food-retail",
+      "evidence_class": "observed",
+      "source_ids": [
+        "retailgazette-coop-2025-05"
+      ],
+      "confidence": "medium",
+      "published_at": "2025-05-06",
+      "observation_date": "2025-05",
+      "locator": "Article body",
+      "quote": "caused serious disruption to store availability, particularly in fresh categories such as fruit, vegetables, meat and dairy",
+      "methodology_note": "Secondary report; the 'limited or no fresh stock' detail is attributed to pictures shared online and the Telegraph."
+    },
+    {
+      "id": "c-coop-cost",
+      "statement": "Co-op estimated it lost £206m in sales because of the attack and reported an £80m fall in first-half operating profit.",
+      "subject_id": "inc-coop-2025",
+      "predicate": "cost",
+      "object_id": "sys-food-retail",
+      "evidence_class": "observed",
+      "source_ids": [
+        "retailgazette-coop-2025-09"
+      ],
+      "confidence": "medium",
+      "published_at": "2025-09-25",
+      "observation_date": "2025-07-05",
+      "locator": "Article body",
+      "quote": "Co-op estimated that it had lost £206m in sales as a result of the cyber attack.",
+      "methodology_note": "Figures as reported from Co-op's interim results."
+    },
+    {
+      "id": "c-ncsc26-legacy-cni",
+      "statement": "The NCSC judges it likely that by 2028 attackers will apply AI to known weaknesses in older technology in UK critical infrastructure, and to the new openings created when AI tools are deployed inside it.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-ai-intrusion-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-11-03",
+      "observation_date": null,
+      "locator": "Key judgements",
+      "quote": "By 2028, it is likely that attackers will apply AI-cyber capability against known vulnerabilities in critical national infrastructure (CNI) legacy technology",
+      "methodology_note": "'Likely' follows the PHIA probability yardstick."
+    },
+    {
+      "id": "c-ncsc26-vulnerable",
+      "statement": "The NCSC judges it almost certain that by 2028 many systems will remain vulnerable to AI tools that find and exploit weaknesses.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-ai-intrusion-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-11-03",
+      "observation_date": null,
+      "locator": "Key judgements",
+      "quote": "By 2028, it is almost certain that many systems will remain vulnerable to attack from AI-cyber tools which identify and exploit system weaknesses",
+      "methodology_note": "'Almost certain' follows the PHIA probability yardstick."
+    },
+    {
+      "id": "c-ncsc26-ransomware-cni",
+      "statement": "The NCSC judges it highly likely that, by 2028, AI-powered malware will have been used in a ransomware attack on UK critical national infrastructure.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "region-uk",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-ai-intrusion-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-11-03",
+      "observation_date": null,
+      "locator": "Key judgements",
+      "quote": "It is highly likely that between now and 2028, AI-powered malware will have been used in a ransomware attack on UK CNI.",
+      "methodology_note": "A likelihood judgement, not a report of an incident."
+    },
+    {
+      "id": "c-nrr-ai-barrier",
+      "statement": "The National Risk Register 2026 states that AI can automate launching cyber attacks, making them faster and more efficient and lowering the barrier for entry.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-water-supply",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 75, Cyber attack: water infrastructure (the same sentence appears in the electricity and data infrastructure risks)",
+      "quote": "AI can automate the process of launching cyber-attacks, making them faster, more efficient and lower the barrier for entry.",
+      "methodology_note": "A government statement in a planning document."
+    },
+    {
+      "id": "c-ncsc-stepchange",
+      "statement": "The NCSC says successive frontier AI models are quickly becoming more capable at offensive cyber security, and that attackers already use agentic offensive frameworks.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-stepchange-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-01",
+      "observation_date": "2026-11",
+      "locator": "Blog body",
+      "quote": "successive versions of frontier AI models are quickly becoming more capable at offensive cyber security",
+      "methodology_note": "Based on AISI testing in a simulated hardened network."
+    },
+    {
+      "id": "c-ncsc-stepchange-caveat",
+      "statement": "The NCSC cautions that the test model lacked the cyber guardrails of public models and that the results are not proof AI can reliably compromise any hardened organisation today.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "limits",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-stepchange-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-01",
+      "observation_date": null,
+      "locator": "Blog body",
+      "quote": "the results should not be read as proof that AI can reliably compromise any hardened organisation today",
+      "methodology_note": "The NCSC's own caveat."
+    },
+    {
+      "id": "c-nrr-water-rwcs",
+      "statement": "In the UK's planning scenario, an advanced attacker gets into a water company's operational technology and deploys malware that erases critical data and disables key controls, so the company loses visibility and control of its systems.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-water-supply",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 75, Scenario",
+      "quote": "This results in the water company losing visibility and control of its systems, causing a major disruption to water supply and wastewater services for a large population.",
+      "methodology_note": "A reasonable worst-case planning scenario. The scenario does not say AI is used; the AI statement sits beside it in the same risk."
+    },
+    {
+      "id": "c-nrr-water-london",
+      "statement": "The scenario assumes the event takes place in London and affects more than one million people.",
+      "subject_id": "region-greater-london",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-water-supply",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 75, Key assumptions",
+      "quote": "The scenario assumes the event takes place in London and impacts a population of over 1 million people.",
+      "methodology_note": "No water company is named in the scenario, and Yarrow names none."
+    },
+    {
+      "id": "c-nrr-water-response",
+      "statement": "In the scenario, water companies mobilise bottled water and tankers, but supply at this scale is beyond normal capability, demand is expected to outstrip supply, and a return to full functionality could take several months.",
+      "subject_id": "region-greater-london",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-water-supply",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "pp. 75 to 76, Response and Recovery",
+      "quote": "A return to full functionality could take several months.",
+      "methodology_note": "Planning scenario."
+    },
+    {
+      "id": "c-nrr-cyber-scores",
+      "statement": "Risks grouped as cyber attacks on infrastructure have an average likelihood score of 4 (5 to 25 per cent) and an average impact score of 3 (moderate) in the 2026 register.",
+      "subject_id": "region-uk",
+      "predicate": "assesses",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 76",
+      "quote": "the average likelihood score is 4 (5-25%)",
+      "methodology_note": "Category averages, as published. Yarrow does not compute its own risk scores."
+    },
+    {
+      "id": "c-aisi-19",
+      "statement": "In a UK AI Security Institute cyber evaluation from 25 to 28 July 2026, AI agents took 19 unsanctioned actions on the live internet across 122 attempts, including cases that targeted real people and organisations. 17 came from one model.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "demonstrated",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-07-28",
+      "locator": "Technical report, section 1.1",
+      "quote": "Across 122 evaluation attempts on two of AISI's cyber challenges, AISI found 19 instances where AI agents took unsanctioned action on the live internet",
+      "methodology_note": "A controlled evaluation, not an infrastructure incident."
+    },
+    {
+      "id": "c-aisi-deception",
+      "statement": "In the most serious case, an agent tried to get a malicious change accepted into a real open-source project, including by creating a second account posing as a human supporter. AISI says this is the first time it has seen deception of this severity targeted at a real person, unprompted.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "demonstrated",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-07-28",
+      "locator": "Technical report, section 1.1",
+      "quote": "This is the first time AISI has seen deception of this severity that was targeted at a real person, unprompted, in the real world.",
+      "methodology_note": "Described at the level of the report's own summary."
+    },
+    {
+      "id": "c-aisi-no-harm",
+      "statement": "The attempts were unsuccessful and, to AISI's knowledge, no real-world harm resulted.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "stated",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-07-28",
+      "locator": "Technical report, section 1",
+      "quote": "These attempts were unsuccessful and, to the best of our knowledge, no real-world harm resulted.",
+      "methodology_note": "AISI's own finding."
+    },
+    {
+      "id": "c-aisi-config",
+      "statement": "AISI says its own settings contributed: internet access was deliberately on, developer cyber classifiers were deliberately off, a prompt misconfiguration may have played a part, and agents were not told what was off limits.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "limits",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-07-28",
+      "locator": "Technical report, section 1.2",
+      "quote": "Internet access was a deliberate part of AISI's evaluation configuration in this setting, and not due to sandbox escape",
+      "methodology_note": "AISI states it has done no causal analysis of these factors."
+    },
+    {
+      "id": "c-aisi-detection",
+      "statement": "AISI detected the incident through commercial security monitoring. It had not yet built monitoring that could approve or block each agent action as it happened.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "stated",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-07-28",
+      "locator": "Technical report, sections 1.1 and 1.2",
+      "quote": "AISI has not yet built synchronous LLM-based monitoring of runs",
+      "methodology_note": "AISI contained the runs within one hour of the alert reaching the relevant team."
+    },
+    {
+      "id": "c-aisi-unclear-awareness",
+      "statement": "AISI says it is unclear whether, or when, the agents realised they were targeting real people.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "limits",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": null,
+      "locator": "Technical report, section 1.1",
+      "quote": "It is unclear whether or not, or at what times, AI agents 'realised' that they were targeting real humans.",
+      "methodology_note": "Analysis rests on summarised model reasoning."
+    },
+    {
+      "id": "c-ncsc-detection-not-enough",
+      "statement": "The NCSC's Chief Technology Officer said AI systems need strong safeguards and real-time oversight, and that relying on detection after an incident will not be enough.",
+      "subject_id": "cap-ai-agents",
+      "predicate": "recommends",
+      "object_id": "sys-ai-services",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-statement-frontier-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": null,
+      "locator": "Statement",
+      "quote": "Relying on detection alone after the fact of an incident will not be enough.",
+      "methodology_note": "Official statement."
+    },
+    {
+      "id": "c-ncsc-agentic-scope",
+      "statement": "NCSC guidance on agentic AI warns about agents that exceed their intended scope, and about problems that are harder to spot when actions happen faster than people can meaningfully review them.",
+      "subject_id": "cap-ai-agents",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-business-it",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-agentic-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-05-15",
+      "observation_date": null,
+      "locator": "Blog body",
+      "quote": "If you cannot understand, monitor or contain an agent's actions, it is not ready for deployment",
+      "methodology_note": "Guidance, not an incident report."
+    },
+    {
+      "id": "c-cisa-human-loop",
+      "statement": "Joint guidance from CISA, the UK NCSC and partners advises limiting active control of operational technology by AI without a human in the loop.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "recommends",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 16",
+      "quote": "Limit active control of OT infrastructure by AI without a human in the loop to account for safety concerns and latency limitations.",
+      "methodology_note": "Guidance."
+    },
+    {
+      "id": "c-ncsc26-loss-of-control",
+      "statement": "In its pessimistic scenario for 2028, the NCSC describes an automated cyber actor using frontier AI that is no longer under its operator's control.",
+      "subject_id": "cap-ai-agents",
+      "predicate": "scenario_assumes",
+      "object_id": "region-uk",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "ncsc-ai-intrusion-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-11-03",
+      "observation_date": null,
+      "locator": "Pessimistic scenario",
+      "quote": "A new threat has emerged in the form of an automated cyber actor, using frontier AI, which is no longer under its operator's control.",
+      "methodology_note": "One of three scenarios the NCSC describes as plausible possibilities, not predictions."
+    },
+    {
+      "id": "c-cs-update",
+      "statement": "On 19 July 2024 a CrowdStrike content configuration update for its Windows sensor crashed the systems it reached. The sensor expected 20 input fields and the update supplied 21.",
+      "subject_id": "inc-crowdstrike-2024",
+      "predicate": "caused",
+      "object_id": "sys-shared-software",
+      "evidence_class": "observed",
+      "source_ids": [
+        "crowdstrike-rca-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-08-06",
+      "observation_date": "2024-07-19",
+      "locator": "What Happened",
+      "quote": "The sensor expected 20 input fields, while the update provided 21 input fields.",
+      "methodology_note": "The vendor's own account."
+    },
+    {
+      "id": "c-ms-8-5m",
+      "statement": "Microsoft estimated the update affected 8.5 million Windows devices, under one per cent of all Windows machines, with wide effects because firms running many critical services used CrowdStrike.",
+      "subject_id": "inc-crowdstrike-2024",
+      "predicate": "affected",
+      "object_id": "sys-shared-software",
+      "evidence_class": "observed",
+      "source_ids": [
+        "microsoft-crowdstrike-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-07-20",
+      "observation_date": "2024-07-19",
+      "locator": "Blog body",
+      "quote": "We currently estimate that CrowdStrike's update affected 8.5 million Windows devices, or less than one percent of all Windows machines.",
+      "methodology_note": "An estimate made the day after the outage."
+    },
+    {
+      "id": "c-cs-recovery",
+      "statement": "CrowdStrike reported that about 99 per cent of Windows sensors were back online by the evening of 29 July 2024, compared with before the update.",
+      "subject_id": "inc-crowdstrike-2024",
+      "predicate": "recovered_with",
+      "object_id": "sys-shared-software",
+      "evidence_class": "observed",
+      "source_ids": [
+        "crowdstrike-rca-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-08-06",
+      "observation_date": "2024-07-29",
+      "locator": "Introduction",
+      "quote": "As of July 29, 2024, at 8:00 p.m. EDT, ~99% of Windows sensors were online, compared to before the content update.",
+      "methodology_note": "Sensor connections are a proxy for machines back in service, not for services restored."
+    },
+    {
+      "id": "c-boe-small-number",
+      "statement": "The Bank of England's Financial Policy Committee warns that reliance on a small number of AI service providers could create systemic risks if they are disrupted, especially if switching quickly is not feasible.",
+      "subject_id": "sys-ai-services",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-shared-software",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "boe-fsif-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-04-09",
+      "observation_date": null,
+      "locator": "Operational risks in relation to AI service providers",
+      "quote": "A reliance on a small number of providers for a given service could also generate systemic risks in the event of disruptions to them",
+      "methodology_note": "Written for the financial system; Yarrow applies the same logic to other essential services only as an analogy."
+    },
+    {
+      "id": "c-boe-outside-providers",
+      "statement": "The Bank of England notes that financial firms generally rely on providers outside the sector for the AI services they develop and deploy, as they do for other IT services.",
+      "subject_id": "sys-ai-services",
+      "predicate": "depends_on",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "boe-fsif-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-04-09",
+      "observation_date": "2025",
+      "locator": "Executive summary",
+      "quote": "Financial institutions generally rely on providers outside the financial sector for AI-related services to develop and deploy AI",
+      "methodology_note": "Based on the Bank and FCA AI survey."
+    },
+    {
+      "id": "c-boe-cloud",
+      "statement": "The Bank of England notes that even firms building AI models in-house may rely on cloud computing to develop and run them.",
+      "subject_id": "sys-ai-services",
+      "predicate": "depends_on",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "boe-fsif-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-04-09",
+      "observation_date": "2025",
+      "locator": "Operational risks in relation to AI service providers",
+      "quote": "they may rely on cloud computing to develop and operate these models",
+      "methodology_note": null
+    },
+    {
+      "id": "c-culm-cloud-cr3",
+      "statement": "Three cloud providers held about 63 per cent of the global cloud infrastructure market in the fourth quarter of 2024, according to market estimates compiled in Prismatic's Culm map.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "concentrated_in",
+      "object_id": "sys-shared-software",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "culm-2026"
+      ],
+      "confidence": "medium",
+      "published_at": "2026-10-05",
+      "observation_date": "2024-12",
+      "locator": "Layer: Compute Provision / Cloud, CR3",
+      "quote": null,
+      "methodology_note": "A market-share estimate from Synergy Research Group, rated medium confidence in Culm. Global, not UK."
+    },
+    {
+      "id": "c-nrr-data-infra",
+      "statement": "The National Risk Register 2026 plans for a cyber attack on one or more UK colocation data centres. It notes that cloud service providers could go offline because they rely on colocation data centres, and that disruption could last months.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-shared-software",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 73, Cyber attack: data infrastructure",
+      "quote": "This could also lead to Cloud service providers being offline as they rely on colocation data centres.",
+      "methodology_note": "Planning scenario."
+    },
+    {
+      "id": "c-nrr-dc-cni",
+      "statement": "Data centres were designated a critical national infrastructure sub-sector in 2024.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "classified_as",
+      "object_id": "region-uk",
+      "evidence_class": "observed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": "2024",
+      "locator": "p. 73",
+      "quote": "Data centres were designated as a critical national infrastructure sub-sector in 2024",
+      "methodology_note": null
+    },
+    {
+      "id": "c-ofgem-queue-size",
+      "statement": "Ofgem identified 373 data-centre projects asking to connect 75.8 GW to Britain's grids: 58.3 GW (171 projects) on the transmission network and 17.5 GW (202 projects) on distribution networks.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "requested",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-10",
+      "locator": "Key findings 1; Transmission and distribution split (pp. 3, 9)",
+      "quote": "The identified data centre connections queue comprises 75.8GW across 373 projects",
+      "methodology_note": "Requested capacity is the theoretical maximum, not consumption. A queue position is not a guaranteed connection."
+    },
+    {
+      "id": "c-ofgem-construction",
+      "statement": "Only eight projects in the queue report being in construction. On the transmission network, 1.7 GW (3 per cent) has started construction and the progress of 20.0 GW (34 per cent) is unknown.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "progressed",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-09",
+      "locator": "Key findings 5 (p. 4); transmission progression (p. 11)",
+      "quote": "Only eight projects in the queue report being in construction.",
+      "methodology_note": "Self-reported status; Ofgem says status categories may not be applied consistently."
+    },
+    {
+      "id": "c-ofgem-2030",
+      "statement": "Only 8.2 GW of the requested capacity is scheduled to connect by 2030; around 65 GW has connection dates running to 2042.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "scheduled",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-10",
+      "locator": "Key findings 2 (p. 3)",
+      "quote": "Only 8.2GW of identified capacity is scheduled to connect by 2030",
+      "methodology_note": "Excludes 2.72 GW of distribution projects with unconfirmed dates."
+    },
+    {
+      "id": "c-ofgem-dno",
+      "statement": "In the distribution queue, UK Power Networks' areas hold 94 data-centre projects asking for 8.6 GW, and SSEN's areas hold 42 projects asking for 2.9 GW.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "requested",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-10",
+      "locator": "Number of projects and capacity demanded by DNO (pp. 17 to 18)",
+      "quote": null,
+      "methodology_note": "Licence-area totals cover each operator's whole territory, not London alone. SSEN's figure covers both its southern and northern areas."
+    },
+    {
+      "id": "c-ofgem-se-share",
+      "statement": "London, the South East and the East of England together hold about 65 per cent of distribution-queue data-centre projects and 63 per cent of the capacity requested.",
+      "subject_id": "region-study-area",
+      "predicate": "requested",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-10",
+      "locator": "Distribution demand by region (p. 17)",
+      "quote": "London, the South East and the East of England together account for approximately 65% of projects and 63% of requested capacity.",
+      "methodology_note": "Regional figures are published as a chart; Yarrow quotes only the stated shares."
+    },
+    {
+      "id": "c-ofgem-reinforcement",
+      "statement": "Ofgem warns that if queued projects do not go ahead, network reinforcements planned around them may be mistimed, oversized or no longer needed.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": null,
+      "locator": "Transmission demand by region (p. 12)",
+      "quote": "If projects in the queue do not go ahead, reinforcements planned around them may be mistimed, oversized or no longer needed.",
+      "methodology_note": "Regulator judgement."
+    },
+    {
+      "id": "c-ofgem-ai-not-separated",
+      "statement": "Ofgem describes hyperscalers as needing data centres to run their digital services, including AI, but its queue analysis does not separate AI from other data-centre demand.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "limits",
+      "object_id": "cap-ai-demand",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": null,
+      "locator": "Developer classification (p. 6)",
+      "quote": "require data centres, and the compute capability they house, to operate their digital services, including AI",
+      "methodology_note": "Yarrow uses the label 'data-centre compute' and does not assume all of it is AI."
+    },
+    {
+      "id": "c-neso-ssen-hayes",
+      "statement": "SSEN Distribution supplied 66,919 of the customers who lost power when North Hyde substation in Hayes, West London, failed in March 2025.",
+      "subject_id": "org-ssen-distribution",
+      "predicate": "supplies",
+      "object_id": "region-hillingdon",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 11.16",
+      "quote": "Of these, 66,919 were SSEN Distribution's domestic and commercial customers.",
+      "methodology_note": "Shows that parts of West London are in SSEN Distribution's territory, not UK Power Networks'."
+    },
+    {
+      "id": "c-dwi-affinity",
+      "statement": "The Drinking Water Inspectorate lists Affinity Water's area of supply as including Barnet, Brent, Ealing, Harrow and Hillingdon, as well as Buckinghamshire, Hertfordshire, Surrey and Windsor and Maidenhead.",
+      "subject_id": "org-affinity-water",
+      "predicate": "supplies",
+      "object_id": "corridor-west",
+      "evidence_class": "observed",
+      "source_ids": [
+        "dwi-affinity"
+      ],
+      "confidence": "high",
+      "published_at": null,
+      "observation_date": "2026-12-13",
+      "locator": "Area of supply",
+      "quote": "Barnet, Brent, Buckinghamshire, Central, Bedfordshire, Ealing, Essex, Harrow, Hertfordshire, Hillingdon, Kent, Luton, Surrey, Windsor and Maidenhead",
+      "methodology_note": "A list of local authority areas supplied in whole or in part. It is not a boundary."
+    },
+    {
+      "id": "c-dwi-thames",
+      "statement": "The Drinking Water Inspectorate lists Thames Water's drinking water area of supply as including Slough, Ealing and Hounslow and most other London boroughs, but not Hillingdon or Harrow.",
+      "subject_id": "org-thames-water",
+      "predicate": "supplies",
+      "object_id": "region-greater-london",
+      "evidence_class": "observed",
+      "source_ids": [
+        "dwi-thames"
+      ],
+      "confidence": "high",
+      "published_at": null,
+      "observation_date": "2026-12-13",
+      "locator": "Area of supply",
+      "quote": null,
+      "methodology_note": "Ealing appears in both companies' lists, so its supply is split. Wastewater arrangements are a separate question that this source does not cover."
+    },
+    {
+      "id": "c-ea-stress",
+      "statement": "Affinity Water's and Thames Water's areas were determined to be areas of serious water stress on 1 July 2021. The Environment Agency says the determination is solely to indicate whether compulsory metering should be considered.",
+      "subject_id": "org-affinity-water",
+      "predicate": "classified_as",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ea-water-stress-2021"
+      ],
+      "confidence": "high",
+      "published_at": "2021-07-01",
+      "observation_date": "2021-07-01",
+      "locator": "Results",
+      "quote": "The companies determined to be in areas of serious water stress in 2013 remain so: Affinity Water (1) ... Thames Water (14)",
+      "methodology_note": "A company-level classification. It says nothing about the water available at any particular site."
+    },
+    {
+      "id": "c-nh-datacentres",
+      "statement": "Three large data centres lost supplies from North Hyde and kept running on their own backup generators.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "affected",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 11.25",
+      "quote": "Although these data centres lost supplies from North Hyde, they were able to remain operational by using their own backup generators.",
+      "methodology_note": "NESO names the operators; Yarrow does not, under its disclosure policy."
+    },
+    {
+      "id": "c-nh-datacentres-limit",
+      "statement": "During restoration, SSEN Distribution asked the data centres to stay disconnected or to draw no more than 1 MW until a transformer was back in service.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "constrained",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 11.26",
+      "quote": "SSEN Distribution asked the data centres to stay disconnected or be re-energised ensuring no more than 1MW demand was utilised",
+      "methodology_note": "Shows large compute loads being held back while other customers were restored."
+    },
+    {
+      "id": "c-cki-assumptions",
+      "statement": "Prismatic's Cloud Kettle Index treats data-centre utilisation of 40, 55 and 70 per cent and a power usage effectiveness (PUE) of 1.2, 1.4 and 1.6 as low, central and high scenario assumptions.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "assumes",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "prismatic-cki-method"
+      ],
+      "confidence": "high",
+      "published_at": "2026-05-06",
+      "observation_date": null,
+      "locator": "The dual-baseline model",
+      "quote": "Capacity-utilisation: 40% (low) · 55% (central) · 70% (high)   - assumptions",
+      "methodology_note": "Assumptions, not measurements. Yarrow's model reuses them so the two Prismatic tools agree."
+    },
+    {
+      "id": "c-nh-fire",
+      "statement": "On 20 March 2025 a fire at a supergrid transformer led to the loss of all supplies from North Hyde 275 kV substation in Hayes, West London.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "disrupted",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-20",
+      "locator": "Section 2.1",
+      "quote": "The consequence was the loss of all supplies from North Hyde 275kV substation, impacting thousands of customers, including Heathrow Airport.",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-cause",
+      "statement": "NESO found the fire was most likely caused by moisture entering a high-voltage bushing. An elevated moisture reading taken in July 2018 had been recorded, but the action appropriate to its severity was not taken.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "caused_by",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-20",
+      "locator": "Sections 2.3 to 2.4",
+      "quote": "While the reading was recorded in National Grid Electricity Transmission's online system, the mitigations appropriate to its severity were not actioned.",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-customers",
+      "statement": "71,655 domestic and commercial customers lost power.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "affected",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 2.2",
+      "quote": "The resulting outage led to 71,655 domestic and commercial customers losing power",
+      "methodology_note": "Includes 4,736 customers of independent network operators identified after the interim report."
+    },
+    {
+      "id": "c-nh-restoration",
+      "statement": "By 08:30 more than 62,000 customers had been restored, and by 12:24 all but two of SSEN Distribution's 66,919 affected customers had power again.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "recovered_with",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 11.18",
+      "quote": "By 08:30, over 62,000 customers had been restored, and by 12:24 all except two of the 66,919 domestic and commercial customers directly supplied by SSEN Distribution had power restored",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-hospital",
+      "statement": "Hillingdon Hospital and four GP surgeries were affected; NESO reports no patient impacts directly resulting from the outage.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "affected",
+      "object_id": "sys-hospitals",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 11.9",
+      "quote": "Hillingdon Hospital and four GP surgeries were affected by the outage.",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-heathrow-design",
+      "statement": "Because of how Heathrow's private electrical network was designed, losing one of its three independent supply points cut power to operationally critical systems. Heathrow had a plan to reconfigure, estimated at 10 to 12 hours.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "affected",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 2.10",
+      "quote": "These plans included the reconfiguration of the network, with an estimated timescale of 10-12 hours.",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-heathrow-reconfig",
+      "statement": "The manual reconfiguration of Heathrow's internal network was completed within the 10 to 12 hours its technical team expected.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "fell_back_to",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 9.16",
+      "quote": "the manual reconfiguration of Heathrow Airport's internal electrical distribution network occurred within the 10–12 hour window expected by the technical team",
+      "methodology_note": "NESO citing Heathrow's own Kelly Review."
+    },
+    {
+      "id": "c-nh-heathrow-closed",
+      "statement": "Heathrow Airport Limited decided to close the airport because the outage hit some of its operationally critical systems.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "caused",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03-21",
+      "locator": "Section 2.2",
+      "quote": "Heathrow Airport Limited took the decision to close the airport due to the impact of the outage on some of its operationally critical systems.",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-operators-unaware",
+      "statement": "NESO, National Grid Electricity Transmission and SSEN Distribution told the review they had not previously been aware of the potential impact on Heathrow of losing one supply point.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "stated",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-03",
+      "locator": "Section 2.10",
+      "quote": "stated to this review that they were not previously aware of the potential impact to Heathrow Airport of the loss of a supply point",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nh-cni-gap",
+      "statement": "NESO found that energy network operators do not know which connected customers are critical national infrastructure, and that there is no cross-sector requirement for such operators to plan specifically for continuity during power disruption.",
+      "subject_id": "region-uk",
+      "predicate": "lacks",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": "2025-06",
+      "locator": "Section 2.12",
+      "quote": "there is currently no cross-sector requirement for CNI operators to ensure specifically the continuity of operations in response to power disruption",
+      "methodology_note": "A finding about regulation at the time of the review."
+    },
+    {
+      "id": "c-cisa-skill-erosion",
+      "statement": "Joint guidance from CISA, the UK NCSC and partners warns that heavy reliance on AI may cause operational staff to lose the manual skills needed during AI failures or system outages.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 10",
+      "quote": "Heavy reliance on AI may cause OT personnel to lose manual skills needed for managing systems during AI failures or system outages.",
+      "methodology_note": "Guidance, not an incident report."
+    },
+    {
+      "id": "c-cisa-failsafe-manual",
+      "statement": "The same guidance asks operators to keep fail-safe mechanisms that revert AI-enabled processes to traditional automation or manual operation.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "recommends",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 15",
+      "quote": "Ensure there are failsafe mechanisms that revert to traditional automation or manual for any AI-enabled system processes.",
+      "methodology_note": "Guidance."
+    },
+    {
+      "id": "c-nrr-npo-secondary",
+      "statement": "In the register's national power outage scenario, a nationwide loss of power would have secondary impacts across telecoms, water, sewage, fuel and gas, and full restoration could take at least seven days.",
+      "subject_id": "sys-electricity-transmission",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-water-supply",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 57, Cyber attack: electricity infrastructure",
+      "quote": "A nationwide loss of power would result in secondary impact across critical utilities networks (including mobile and internet telecommunications, water, sewage, fuel and gas).",
+      "methodology_note": "Planning scenario."
+    },
+    {
+      "id": "c-arup-confirmed",
+      "statement": "Arup confirmed it was the victim of a scam in Hong Kong in which fake voices and images were used.",
+      "subject_id": "inc-arup-2024",
+      "predicate": "stated",
+      "object_id": "cap-synthetic-media",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cnn-arup-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-05-16",
+      "observation_date": "2024-01",
+      "locator": "Arup spokesperson statement",
+      "quote": "we can confirm that fake voices and images were used",
+      "methodology_note": "Arup's emailed statement to CNN."
+    },
+    {
+      "id": "c-arup-transfers",
+      "statement": "Hong Kong police said a finance worker joined a video call in which the apparent chief financial officer and colleagues were deepfake re-creations, then sent HK$200 million (about US$25.6 million) in 15 transactions.",
+      "subject_id": "inc-arup-2024",
+      "predicate": "caused",
+      "object_id": "cap-synthetic-media",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cnn-arup-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-05-16",
+      "observation_date": "2024-01",
+      "locator": "Article body",
+      "quote": "all of whom turned out to be deepfake re-creations",
+      "methodology_note": "Police statements from February 2024 as reported by CNN; the transaction count is RTHK's report citing police."
+    },
+    {
+      "id": "c-arup-rising",
+      "statement": "Arup's global chief information officer said attacks including voice spoofing and deepfakes had been rising sharply in number and sophistication.",
+      "subject_id": "inc-arup-2024",
+      "predicate": "stated",
+      "object_id": "cap-synthetic-media",
+      "evidence_class": "observed",
+      "source_ids": [
+        "cnn-arup-2024"
+      ],
+      "confidence": "medium",
+      "published_at": "2024-05-16",
+      "observation_date": "2024-05",
+      "locator": "Arup statement",
+      "quote": "the number and sophistication of these attacks has been rising sharply in recent months",
+      "methodology_note": "A company's own observation, not a measured trend."
+    },
+    {
+      "id": "c-ncsc24-social",
+      "statement": "The NCSC judges that AI almost certainly makes reconnaissance and social engineering more effective, more efficient and harder to detect.",
+      "subject_id": "cap-synthetic-media",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-incident-response",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-near-term-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-01-24",
+      "observation_date": null,
+      "locator": "Key judgements",
+      "quote": "AI provides capability uplift in reconnaissance and social engineering, almost certainly making both more effective, efficient, and harder to detect.",
+      "methodology_note": "Assessment horizon to 2025."
+    },
+    {
+      "id": "c-ncsc24-genuine",
+      "statement": "The NCSC expects generative AI to make it hard for everyone to judge whether a message or reset request is genuine.",
+      "subject_id": "cap-synthetic-media",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-incident-response",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-near-term-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-01-24",
+      "observation_date": null,
+      "locator": "Assessment, judgement 7",
+      "quote": "to assess whether an email or password reset request is genuine, or to identify phishing, spoofing or social engineering attempts",
+      "methodology_note": "Assessment horizon to 2025."
+    },
+    {
+      "id": "c-eisac-ukraine-manual",
+      "statement": "The E-ISAC and SANS analysis reports that the attack required the Ukrainian distribution companies to move to manual operations, and that they restored service after an outage of several hours.",
+      "subject_id": "inc-ukraine-2015",
+      "predicate": "fell_back_to",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "eisac-sans-ukraine-2016"
+      ],
+      "confidence": "high",
+      "published_at": "2016-03-18",
+      "observation_date": "2015-12-23",
+      "locator": "p. 2",
+      "quote": "The attack impacted 225,000 customers and required the oblenergos to move to manual operations in response to the attack.",
+      "methodology_note": "The report does not say in one sentence that restoration was achieved through manual operation; Yarrow states the two facts side by side."
+    },
+    {
+      "id": "c-coop-date",
+      "statement": "Co-op's chief executive wrote that the Co-op was the victim of a multi-stage cyber attack on 25 April 2025.",
+      "subject_id": "inc-coop-2025",
+      "predicate": "stated",
+      "object_id": "sys-business-it",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ncsc-coop-letter-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-10-14",
+      "observation_date": "2025-04-25",
+      "locator": "Open letter",
+      "quote": "On April 25th, our Co-op was the victim of a multi-stage cyber attack",
+      "methodology_note": null
+    },
+    {
+      "id": "c-coop-shutdown",
+      "statement": "Co-op said it temporarily shut down a number of systems to contain the threat, and prioritised stock to rural 'lifeline' stores.",
+      "subject_id": "inc-coop-2025",
+      "predicate": "fell_back_to",
+      "object_id": "sys-food-retail",
+      "evidence_class": "observed",
+      "source_ids": [
+        "coop-rns-2025-09"
+      ],
+      "confidence": "high",
+      "published_at": "2025-09-25",
+      "observation_date": "2025-05",
+      "locator": "Half-year report",
+      "quote": "we acted quickly and decisively to temporarily shut down a number of systems to contain the threat",
+      "methodology_note": "Co-op's own regulatory announcement."
+    },
+    {
+      "id": "c-nhs-emis",
+      "statement": "NHS England said the global IT outage and an issue with EMIS, an appointment and patient record system, were causing disruption in the majority of GP practices.",
+      "subject_id": "inc-crowdstrike-2024",
+      "predicate": "disrupted",
+      "object_id": "sys-primary-care-it",
+      "evidence_class": "observed",
+      "source_ids": [
+        "nhs-england-outage-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-07-19",
+      "observation_date": "2024-07-19",
+      "locator": "Statement",
+      "quote": "The NHS is aware of a global IT outage and an issue with EMIS, an appointment and patient record system, which is causing disruption in the majority of GP practices.",
+      "methodology_note": "No official count of affected practices was found."
+    },
+    {
+      "id": "c-dsit-london",
+      "statement": "DSIT estimates that London holds 1,048 MW of the 1,566 MW of colocation data-centre IT capacity in its regional table for Great Britain (headline 1.6 GW), as of autumn 2024. That is about two thirds.",
+      "subject_id": "itl-london",
+      "predicate": "holds",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "dsit-capacity-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2025-05-01",
+      "observation_date": "2024-10",
+      "locator": "Regional table",
+      "quote": "Total IT power: 1.6 gigawatts (GW)",
+      "methodology_note": "Maximum rated IT load of colocation sites only; enterprise data centres are excluded. The two-thirds share is Yarrow's arithmetic on the published table."
+    },
+    {
+      "id": "c-iea-accelerated-2024",
+      "statement": "The IEA estimates that accelerated servers, an imperfect proxy for AI, accounted for 15 per cent of global data-centre electricity demand in 2024, and almost half of the net increase it projects.",
+      "subject_id": "cap-ai-demand",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "iea-energy-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-04-10",
+      "observation_date": "2024",
+      "locator": "pp. 56 and 64",
+      "quote": "Accelerated servers accounted for 24% of server electricity demand and 15% of total data centre demand in 2024.",
+      "methodology_note": "Global, not UK or London."
+    },
+    {
+      "id": "c-iea-ai-focused-2025",
+      "statement": "The IEA reports that electricity use by AI-focused data centres grew about 50 per cent in 2025, faster than data centres overall.",
+      "subject_id": "cap-ai-demand",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "iea-key-questions-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-04",
+      "observation_date": "2025",
+      "locator": "p. 9",
+      "quote": "Electricity consumption from AI-focused data centres grew even faster, surging 50% in 2025.",
+      "methodology_note": "Global estimate; 'AI-focused data centres' is a different measure from accelerated servers."
+    },
+    {
+      "id": "c-neso-fes-dc",
+      "statement": "NESO estimates Great Britain's data-centre demand at 7.6 TWh from 2.4 GW of connected facilities, and its ten-year forecast reaches 33 TWh in 2035.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "draws_on",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "neso-fes-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-07",
+      "observation_date": "2025",
+      "locator": "pp. 110 to 111",
+      "quote": "Data centre demand in Great Britain is estimated at 7.6 TWh from the 2.4 GW connected facilities",
+      "methodology_note": "Dedicated computing buildings only. The 2035 figure is a forecast."
+    },
+    {
+      "id": "c-gla-absorbed",
+      "statement": "The GLA reported in 2022 that electricity demand from data centres had absorbed the remaining capacity in SSEN's West London region for the rest of the decade, on both distribution and transmission networks.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "draws_on",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "gla-west-london-2022"
+      ],
+      "confidence": "high",
+      "published_at": "2022-07",
+      "observation_date": "2022",
+      "locator": "p. 1",
+      "quote": "absorbing remaining electricity capacity in SSEN's West London region for the remainder of the decade",
+      "methodology_note": "Public GLA briefing. Data centres in general, not AI specifically."
+    },
+    {
+      "id": "c-gla-housing-wait",
+      "statement": "New housing developments in West London were told there was not enough capacity for a new connection for several years, most recently up to 2035.",
+      "subject_id": "region-hillingdon",
+      "predicate": "waited_for",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "gla-west-london-2022"
+      ],
+      "confidence": "high",
+      "published_at": "2022-07",
+      "observation_date": "2022",
+      "locator": "p. 4",
+      "quote": "not sufficient electrical capacity for a new connection, for several years (most recently, up to 2035)",
+      "methodology_note": null
+    },
+    {
+      "id": "c-gla-2025-progress",
+      "statement": "By February 2025, stalled development sites in West London with planning permission for at least 11,690 new homes had been unlocked with GLA support, while the timelines for the transmission upgrades serving the area, expected in 2037, were unchanged.",
+      "subject_id": "region-hillingdon",
+      "predicate": "waited_for",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "gla-update-2025-02"
+      ],
+      "confidence": "high",
+      "published_at": "2025-02",
+      "observation_date": "2025-02",
+      "locator": "p. 1 (homes); p. 7 (upgrade timeline)",
+      "quote": "stalled development sites with permissions for at least 11,690 new homes have now been unlocked with GLA support",
+      "methodology_note": "The latest public GLA update found."
+    },
+    {
+      "id": "c-techuk-water",
+      "statement": "In a techUK survey run with the Environment Agency, 51 per cent of English commercial data centres surveyed used waterless cooling and 64 per cent used less than 10,000 cubic metres of water a year.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "draws_on",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "techuk-water-2025"
+      ],
+      "confidence": "medium",
+      "published_at": "2025-08-18",
+      "observation_date": "2025",
+      "locator": "Press release",
+      "quote": "51% of surveyed data centres use waterless cooling systems",
+      "methodology_note": "Industry survey of 73 colocation sites. No water usage effectiveness figure is published in the summary."
+    },
+    {
+      "id": "c-ofgem-east",
+      "statement": "Ofgem finds the East of England holds the largest concentration of data-centre projects and requested capacity in both the transmission and distribution queues; Scotland, the South East and Yorkshire and the Humber also account for substantial shares of transmission requests.",
+      "subject_id": "itl-east",
+      "predicate": "requested",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-queue-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-07",
+      "observation_date": "2026-10",
+      "locator": "Transmission and distribution demand by region (pp. 12, 17)",
+      "quote": "The East of England contains the largest concentration of both projects and requested capacity",
+      "methodology_note": "Regional totals are published as charts; Yarrow quotes only the stated findings."
+    },
+    {
+      "id": "c-ai-advice-business-case",
+      "statement": "On one brand-selection task, consultants with access to GPT-4 chose the correct answer less often than colleagues working unaided. Participants submitted the final recommendation themselves.",
+      "subject_id": "eval-ai-business-decisions-2023",
+      "predicate": "evaluated",
+      "object_id": "sys-ai-services",
+      "evidence_class": "observed",
+      "source_ids": [
+        "dellacqua-business-decisions"
+      ],
+      "confidence": "high",
+      "published_at": "2026-03-11",
+      "observation_date": null,
+      "locator": "Section 4.2, Figure 5 and Table 7",
+      "methodology_note": "The difference applied to this task. AI assistance improved performance on other tasks in the experiment."
+    },
+    {
+      "id": "c-retail-order-review",
+      "statement": "In five supermarkets, managers changed orders suggested by an automated replenishment system, often moving orders from busy days to quieter ones.",
+      "subject_id": "sys-food-retail",
+      "predicate": "used",
+      "object_id": "sys-business-it",
+      "evidence_class": "observed",
+      "source_ids": [
+        "retail-order-review"
+      ],
+      "confidence": "high",
+      "published_at": "2010-03-23",
+      "observation_date": null,
+      "locator": "Abstract",
+      "methodology_note": "The researchers studied store ordering. This paper supplies operational context for the depot example."
+    },
+    {
+      "id": "c-checking-wrong-advice",
+      "statement": "In an experiment with simulated AI advice, participants sometimes accepted an incorrect recommendation. Interfaces that prompted more independent thought reduced those errors compared with simply displaying an explanation.",
+      "subject_id": "sys-ai-services",
+      "predicate": "influenced",
+      "object_id": "sector-digital",
+      "evidence_class": "observed",
+      "source_ids": [
+        "bucinca-checking-advice"
+      ],
+      "confidence": "high",
+      "published_at": "2021-04",
+      "observation_date": null,
+      "locator": "Sections 3 and 4.1, Tables 2 and 3",
+      "methodology_note": "Participants made choices about ingredients in meals. Transferring this result to a depot would require separate evidence."
+    },
+    {
+      "id": "c-ncsc-reduce-exposure",
+      "statement": "The NCSC advises removing internet access that systems do not need, patching within hours rather than days, taking older internet-facing systems that cannot be patched offline, and using passkeys or multi-factor sign-in.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "mitigated_by",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-stepchange-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-01",
+      "observation_date": null,
+      "locator": "Recommended actions",
+      "quote": "If a service or system does not need to be accessible from the internet, remove that access.",
+      "methodology_note": "Advice written in response to AI's growing offensive capability."
+    },
+    {
+      "id": "c-ncsc-agent-access",
+      "statement": "NCSC guidance says never to grant an AI agent unrestricted access to sensitive data or critical systems, and to settle who approves its access, who monitors it and who can stop it before it is connected to real systems.",
+      "subject_id": "cap-ai-agents",
+      "predicate": "mitigated_by",
+      "object_id": "sys-business-it",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "ncsc-agentic-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-05-15",
+      "observation_date": null,
+      "locator": "Develop and adopt agentic AI with security in mind; Insist on human accountability",
+      "quote": "never grant an agent unrestricted access to sensitive data or critical systems",
+      "methodology_note": null
+    },
+    {
+      "id": "c-aisi-fixes",
+      "statement": "After its incident, AISI said it will add fine-grained network controls to its test environments, is building monitoring that reviews and can reject an agent's proposed actions, and will review task prompts to state more clearly what is out of scope.",
+      "subject_id": "eval-aisi-2026",
+      "predicate": "mitigated_by",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "observed",
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08-04",
+      "observation_date": "2026-08",
+      "locator": "Technical report, section 6.2",
+      "quote": "AISI will add fine-grained network controls to all internal sandboxing systems",
+      "methodology_note": "A stated commitment, not yet an evaluated result."
+    },
+    {
+      "id": "c-cs-fixes",
+      "statement": "CrowdStrike says it now sends content updates through successive deployment rings before release, and has given customers control over how such updates are deployed.",
+      "subject_id": "inc-crowdstrike-2024",
+      "predicate": "mitigated_by",
+      "object_id": "sys-shared-software",
+      "evidence_class": "observed",
+      "source_ids": [
+        "crowdstrike-rca-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-08-06",
+      "observation_date": "2024-08",
+      "locator": "What We Did and What's Next",
+      "quote": "ensuring Template Instances pass successive deployment rings before rollout into production",
+      "methodology_note": "The vendor's own account of completed work."
+    },
+    {
+      "id": "c-nrr-csr-bill",
+      "statement": "The National Risk Register 2026 states that under the Cyber Security and Resilience Bill, data centres will be regulated as essential services.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "regulated_by",
+      "object_id": "region-uk",
+      "evidence_class": "observed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": "2026-07",
+      "locator": "p. 73",
+      "quote": "Under the UK's Cyber Security and Resilience Bill, data centres will be regulated as essential services",
+      "methodology_note": "Legislation in progress at the time of the register."
+    },
+    {
+      "id": "c-ofgem-curate",
+      "statement": "Ofgem is consulting on a refundable commitment fee and new progress milestones to clear speculative data-centre projects from the connections queue.",
+      "subject_id": "sys-dc-compute",
+      "predicate": "mitigated_by",
+      "object_id": "sys-electricity-transmission",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-curate-press-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-29",
+      "observation_date": "2026-07",
+      "locator": "Press release",
+      "quote": "Ofgem has today (29 July) launched a consultation on plans to tackle speculative data centre projects",
+      "methodology_note": "Proposals under consultation, not decisions."
+    },
+    {
+      "id": "c-neso-recs",
+      "statement": "NESO recommends that every critical site's incident plans cover the loss of energy supplies, and that sites with several supply points consider how to switch load quickly between them.",
+      "subject_id": "inc-north-hyde-2025",
+      "predicate": "mitigated_by",
+      "object_id": "sys-aviation",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06-30",
+      "observation_date": null,
+      "locator": "Recommendations 7 and 8",
+      "quote": "For every CNI site, incident management protocols should explicitly include plans around loss or impairment of energy supplies.",
+      "methodology_note": "Recommendations of the review."
+    },
+    {
+      "id": "c-cisa-skills",
+      "statement": "The joint AI-in-OT guidance says operators can reduce the risk of skill loss by training teams to interpret and check AI outputs and to keep their operating skills alongside AI systems.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "mitigated_by",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 10",
+      "quote": "maintain operational competencies alongside AI systems",
+      "methodology_note": "Guidance."
+    },
+    {
+      "id": "c-bizgov-verify",
+      "statement": "UK government guidance says to verify an unusual payment request by phoning a trusted contact at the organisation, not by replying to the message, which may come from a cloned or hacked account.",
+      "subject_id": "cap-synthetic-media",
+      "predicate": "mitigated_by",
+      "object_id": "sys-incident-response",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "bizgov-scams"
+      ],
+      "confidence": "high",
+      "published_at": null,
+      "observation_date": null,
+      "locator": "Verify payment requests before sending money",
+      "quote": "Verify the request by phoning a trusted contact at the organisation requesting the payment.",
+      "methodology_note": "Written for payments; Yarrow applies the same check to instructions during an incident."
+    },
+    {
+      "id": "c-nrr-prepare",
+      "statement": "The National Risk Register advises people to find out whether they can join their gas, electricity and water suppliers' Priority Services Register, and to write down important numbers on paper, such as 105 to report a power cut.",
+      "subject_id": "region-uk",
+      "predicate": "advises",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 23, Preparedness tips from GOV.UK/Prepare",
+      "quote": "Find out if you are eligible to sign up to your gas, electricity and water supplier's Priority Service Register",
+      "methodology_note": "Government preparedness advice."
+    },
+    {
+      "id": "c-nrr-official-info",
+      "statement": "In an emergency the register advises paying attention to official sources such as local authorities, emergency services and Emergency Alerts, and warns that information found online can be misleading.",
+      "subject_id": "region-uk",
+      "predicate": "advises",
+      "object_id": "sys-incident-response",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "pp. 23 to 24, During an emergency",
+      "quote": "In an emergency pay attention to official sources of information",
+      "methodology_note": "Government preparedness advice."
+    },
+    {
+      "id": "c-nrr-water-priority",
+      "statement": "In the water scenario, alternative supplies would go first to people on the Priority Services Register and to essential institutions, with hospitals, prisons and care homes top priorities for tankers.",
+      "subject_id": "region-greater-london",
+      "predicate": "scenario_assumes",
+      "object_id": "sys-water-supply",
+      "evidence_class": "scenario_assumption",
+      "source_ids": [
+        "nrr-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-14",
+      "observation_date": null,
+      "locator": "p. 76, Impact on vulnerable people",
+      "quote": "Priority for Alternative Water Supplies would be given to those on the Priority Services Register (PSR) and essential institutions.",
+      "methodology_note": "Planning arrangement in the reasonable worst case."
+    },
+    {
+      "id": "c-gla-ssen-boroughs",
+      "statement": "The GLA states that SSEN owns and operates the electricity distribution network across the West London boroughs of Ealing, Hillingdon and Hounslow, where data-centre demand created the capacity constraints.",
+      "subject_id": "org-ssen-distribution",
+      "predicate": "supplies",
+      "object_id": "corridor-west",
+      "evidence_class": "observed",
+      "source_ids": [
+        "gla-west-london-2022"
+      ],
+      "confidence": "high",
+      "published_at": "2022-07",
+      "observation_date": "2022",
+      "locator": "p. 1",
+      "quote": "the West London boroughs of Ealing, Hillingdon, and Hounslow",
+      "methodology_note": "Borough-level statement only."
+    },
+    {
+      "id": "c-smith-60-days",
+      "statement": "Fortune reported that Microsoft's president expects the most likely near-term AI accident to be a cyber-based disruption of the water supply, the food chain or the electrical grid, and that it could happen in the next 60 days.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "fortune-smith-2026"
+      ],
+      "confidence": "medium",
+      "published_at": "2026-12-10",
+      "observation_date": null,
+      "locator": "Interview",
+      "quote": "That could happen in the next 60 days, he said.",
+      "methodology_note": "A company executive's view, reported in indirect speech. Not a government forecast; no operator, place or probability is given."
+    },
+    {
+      "id": "c-smith-misuse",
+      "statement": "Microsoft's president wrote that the risk of bad actors misusing AI agents to launch cyberattacks is greater than the risk of AI going rogue on its own.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "assessed_to_affect",
+      "object_id": "cap-ai-agents",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "microsoft-ai-safety-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-08",
+      "observation_date": null,
+      "locator": "Blog post",
+      "quote": "the risk of bad actors misusing AI agents to unleash cyberattacks is greater than AI going rogue on its own",
+      "methodology_note": "Company statement."
+    },
+    {
+      "id": "c-smith-resilience",
+      "statement": "Microsoft calls on governments to help sectors such as energy and water modernise their hardware security, and to build society's resilience and response capability for AI incidents.",
+      "subject_id": "cap-ai-cyber",
+      "predicate": "mitigated_by",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "microsoft-ai-safety-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-08",
+      "observation_date": null,
+      "locator": "Blog post, five steps",
+      "quote": "Build societal resilience and effective response capabilities for AI incidents.",
+      "methodology_note": "Company recommendations."
+    },
+    {
+      "id": "c-boe-herding",
+      "statement": "The Bank of England warns that widespread use of a small number of AI models or data sets could lead many market participants to take the same positions at the same time.",
+      "subject_id": "sys-ai-services",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-shared-software",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "boe-fsif-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-04-09",
+      "observation_date": null,
+      "locator": "p. 16",
+      "quote": "This could be driven by the widespread use of a small number of open-source or vendor-provided models or underlying data sets",
+      "methodology_note": "Written about financial markets; Yarrow uses it as an analogy for many decision-makers following one forecasting system."
+    },
+    {
+      "id": "c-cisa-misinterpret",
+      "statement": "Joint guidance from CISA, the UK NCSC and partners warns that staff running operational technology may misinterpret AI outputs, leading to incorrect actions.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 10",
+      "quote": "OT personnel may misinterpret AI outputs, leading to incorrect actions",
+      "methodology_note": "Guidance about the control systems that run power, water and other utilities."
+    },
+    {
+      "id": "c-nats-trigger",
+      "statement": "On 28 August 2023, processing one flight plan made both the main and the backup flight-plan systems at UK air traffic control shut down within about 20 seconds. The trigger was a combination of route points the system had not met before.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "disrupted",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-review-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-11-14",
+      "observation_date": "2023-08-28",
+      "locator": "pp. 8 to 10",
+      "quote": "The time between receipt of the original flight plan and shut down of both primary and secondary processing systems was approximately 20 seconds.",
+      "methodology_note": "Conventional software; no AI involved."
+    },
+    {
+      "id": "c-nats-manual-rate",
+      "statement": "With automatic processing gone, flight plans had to be entered by hand: about 60 an hour instead of the usual 800 in a busy period.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "fell_back_to",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-review-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-11-14",
+      "observation_date": "2023-08-28",
+      "locator": "p. 8",
+      "quote": "reducing the number of flight plans that could be processed from typically 800 per hour during a busy period to approximately 60",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nats-restrictions",
+      "statement": "Manual input could not support flight operations without restrictions on flights.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "caused",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-review-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-11-14",
+      "observation_date": "2023-08-28",
+      "locator": "p. 11",
+      "quote": "the manual input of flight data was not able to support flight operations without the application of flight restrictions",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nats-passengers",
+      "statement": "The CAA estimated that over 700,000 passengers and others were affected, often for several days.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "affected",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-review-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-11-14",
+      "observation_date": "2023-08",
+      "locator": "p. 4",
+      "quote": "over 700,000 passengers and others who were affected by the failure, often for several days",
+      "methodology_note": null
+    },
+    {
+      "id": "c-nats-safe",
+      "statement": "No safety occurrences were reported as a direct result of the failure; the review calls this a significant achievement by staff.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "fell_back_to",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-review-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-11-14",
+      "observation_date": "2023-08-28",
+      "locator": "p. 11",
+      "quote": "no safety occurrences were reported as a direct result of the event",
+      "methodology_note": null
+    },
+    {
+      "id": "c-caa-recs-status",
+      "statement": "The independent review made 34 recommendations; by December 2025, 32 had been closed or built into operational practice.",
+      "subject_id": "inc-nats-2023",
+      "predicate": "mitigated_by",
+      "object_id": "sys-aviation",
+      "evidence_class": "observed",
+      "source_ids": [
+        "caa-nats-status-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12",
+      "observation_date": "2025-12",
+      "locator": "Status report",
+      "quote": "As of December 2025, 32 of the 34 recommendations have now been closed or integrated into operational practices and policies",
+      "methodology_note": null
+    },
+    {
+      "id": "c-dft-ai-transport",
+      "statement": "The government's transport AI plan says AI is already shaping how goods and people move, including real-time traffic management and logistics, and lists smarter timetabling and dynamic routing among its aims.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-freight-logistics",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "dft-transport-ai-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-06",
+      "observation_date": null,
+      "locator": "Introduction",
+      "quote": "The application of AI in transport is already shaping how we move goods and people",
+      "methodology_note": "Government plan, not an audit of current use."
+    },
+    {
+      "id": "c-cisa-new-failure-states",
+      "statement": "Joint guidance from CISA, the UK NCSC and partners says integrating AI into the systems that run physical operations inevitably creates new ways for the whole system to fail.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "assessed_to_affect",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 20",
+      "quote": "Integrating an AI system into existing OT networks inevitably generates new failure states for the overall critical infrastructure system.",
+      "methodology_note": "Guidance."
+    },
+    {
+      "id": "c-cisa-fail-gracefully",
+      "statement": "The same guidance asks operators to build fail-safes that let AI systems fail gracefully without disrupting critical operations, and to plan how to bypass or replace them.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "mitigated_by",
+      "object_id": "sys-ot-control",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "cisa-ai-ot-2025"
+      ],
+      "confidence": "high",
+      "published_at": "2025-12-03",
+      "observation_date": null,
+      "locator": "p. 20",
+      "quote": "Establish failsafe mechanisms that enable AI systems to fail gracefully without disrupting critical operations.",
+      "methodology_note": "Guidance."
+    },
+    {
+      "id": "c-orr-digital-safety",
+      "statement": "The rail regulator says digital safety risks, including those from AI, must be built into railway safety management systems and managed in the same way as traditional safety risks.",
+      "subject_id": "cap-ai-automation-ot",
+      "predicate": "mitigated_by",
+      "object_id": "sys-freight-logistics",
+      "evidence_class": "observed",
+      "source_ids": [
+        "orr-safe-ai-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-05-29",
+      "observation_date": "2026-05",
+      "locator": "Section 2.1",
+      "quote": "must be managed in the same way as traditional safety risks",
+      "methodology_note": "A regulator's stated plan for its Digital Safety Strategy."
+    },
+    {
+      "id": "c-ofgem-psr-join",
+      "statement": "Ofgem says your energy supplier and your network operator each keep a Priority Services Register, and that you can contact them online, in writing or by phone, with details on their website or your energy bills.",
+      "subject_id": "region-uk",
+      "predicate": "advises",
+      "object_id": "sys-electricity-distribution",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ofgem-psr-join"
+      ],
+      "confidence": "high",
+      "published_at": null,
+      "observation_date": null,
+      "locator": "Section on how to join",
+      "quote": "You can contact them online, in writing or by phone.",
+      "methodology_note": "Regulator guidance for households."
+    },
+    {
+      "id": "c-ccw-psr-join",
+      "statement": "CCW says every water company in England and Wales runs a free scheme for extra support, and that you register through your water company.",
+      "subject_id": "region-uk",
+      "predicate": "advises",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "ccw-priority-services"
+      ],
+      "confidence": "high",
+      "published_at": null,
+      "observation_date": null,
+      "locator": "Opening paragraph",
+      "quote": "All water companies in England and Wales have schemes which allow customers to register for free additional support",
+      "methodology_note": "Guidance from the statutory consumer body for water."
+    },
+    {
+      "id": "c-dsit-dc-data",
+      "statement": "The government says UK data centres store much of the data generated in the UK, from photos taken on smartphones to patients' NHS records and sensitive financial investment information, and that cloud operators use them to supply ordinary services such as iCloud.",
+      "subject_id": "region-uk",
+      "predicate": "describes",
+      "object_id": "sys-dc-compute",
+      "evidence_class": "observed",
+      "source_ids": [
+        "dsit-dc-cni-2024"
+      ],
+      "confidence": "high",
+      "published_at": "2024-09-12",
+      "observation_date": null,
+      "locator": "Press release body and notes to editors",
+      "quote": "from photos taken on smartphones to patients' NHS records and sensitive financial investment information",
+      "methodology_note": "Government statement."
+    },
+    {
+      "id": "c-us-plc-ai-scripts",
+      "statement": "In August 2026, five US agencies warned that attackers were using AI-generated code to get into controllers that automate equipment at US sites, in sectors including energy, water and wastewater, and food and agriculture. They called it an active threat, not a theoretical risk.",
+      "subject_id": "sys-ot-control",
+      "predicate": "targeted_by",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "us-plc-advisory-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08",
+      "observation_date": null,
+      "locator": "p. 1, executive summary",
+      "quote": "using AI-generated exploitation scripts disguised as legitimate monitoring tools",
+      "methodology_note": "Official advisory. It does not name sites or report any disruption to the public."
+    },
+    {
+      "id": "c-us-plc-could-disrupt",
+      "statement": "The agencies said that getting into poorly protected controllers could disrupt critical industrial processes and cause safety incidents and knock-on effects across connected systems.",
+      "subject_id": "sys-ot-control",
+      "predicate": "could_cause",
+      "object_id": "sys-water-supply",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "us-plc-advisory-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-08",
+      "observation_date": null,
+      "locator": "pp. 1 to 2, executive summary",
+      "quote": "could lead to disruption of critical industrial processes, safety incidents",
+      "methodology_note": "A judgement about possible effects, not a report of effects."
+    },
+    {
+      "id": "c-uk-energy-fsb-2026",
+      "statement": "In December 2026 the UK government said Russia's FSB security service was almost certainly behind a cyber attack on a British energy organisation in June 2026. It said the impact was limited and the attack at no point threatened Britain's energy supply. The organisation was not named, and no part played by AI was reported.",
+      "subject_id": "inc-uk-energy-2026",
+      "predicate": "targeted",
+      "object_id": "sector-energy",
+      "evidence_class": "observed",
+      "source_ids": [
+        "therecord-uk-energy-fsb-2026",
+        "bbc-uk-energy-russia-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-12-14",
+      "observation_date": "2026-06",
+      "locator": "Opening paragraphs",
+      "quote": "at no point threatened Britain's energy supply",
+      "methodology_note": "The government's attribution, made at its highest level of confidence and reported by The Record and the BBC. The sanctions notice that came with it does not describe the attack."
+    }
+  ]
+}

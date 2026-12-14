@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prismatic-labs.github.io/yarrow/schema/v1/entities.schema.json",
+  "title": "Yarrow entities",
+  "type": "object",
+  "required": [
+    "version",
+    "entities"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "name",
+          "sector_ids",
+          "region_ids",
+          "geometry_ref",
+          "geometry_level",
+          "attributes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "type": {
+            "enum": [
+              "sector",
+              "system",
+              "capability",
+              "region",
+              "organisation"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "sector_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "region_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "geometry_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "geometry_level": {
+            "enum": [
+              "none",
+              "uk",
+              "region",
+              "local_authority",
+              "aggregate_group",
+              "licence_area"
+            ]
+          },
+          "attributes": {
+            "type": "object",
+            "propertyNames": {
+              "allOf": [
+                {
+                  "pattern": "^[a-z0-9_]+$"
+                },
+                {
+                  "not": {
+                    "pattern": "(substation|headroom|spare|^lat$|^lng$|^lon$|latitude|longitude|coordinates|postcode|grid_connection)"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

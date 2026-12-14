@@ -1,0 +1,94 @@
+{
+  "description": "Raw inputs cached in data/raw/. Only this manifest is tracked in git; the files themselves are gitignored. sha256 is of the file as stored here.",
+  "files": [
+    {
+      "file": "lad-bgc.geojson",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2024_Boundaries_UK_BGC/FeatureServer/0",
+      "publisher": "Office for National Statistics (Open Geography Portal)",
+      "licence": "Open Government Licence v3.0. Attribution: Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2024",
+      "retrieved": "2026-12-13",
+      "sha256": "f7ed8bb98581bc20918f282797147cedf8a58b5cf8a90a44642f44df595e80f3",
+      "crs": "EPSG:4326",
+      "notes": "Local Authority Districts (December 2024) Boundaries UK BGC (generalised to 20 m, clipped to the coastline). Request: <source_url>/query with where=1=1, geometry=-1.05,51.05,0.6,51.85, geometryType=esriGeometryEnvelope, inSR=4326, spatialRel=esriSpatialRelIntersects, outFields=LAD24CD,LAD24NM, returnGeometry=true, outSR=4326, orderByFields=LAD24CD, f=geojson. Result: 95 features, properties LAD24CD and LAD24NM. Features keep their full extent, so some reach beyond the bbox. Replaces an earlier 91-feature extract for the bbox -1.05,51.15,0.6,51.85; the 91 features the two share have identical geometry."
+    },
+    {
+      "file": "dno-2024.geojson",
+      "source_url": "https://api.neso.energy/dataset/0e377f16-95e9-4c15-a1fc-49e06a39cfa0/resource/1c6a7dc0-1b6c-443a-bc67-5f7125649434/download/gb-dno-license-areas-20240503-as-geojson.geojson",
+      "publisher": "National Energy System Operator (NESO) data portal, dataset 'GIS Boundaries for GB DNO Licence Areas' (https://www.neso.energy/data-portal/gis-boundaries-gb-dno-license-areas)",
+      "licence": "NESO Open Data Licence v1.0 (https://www.neso.energy/data-portal/ngeso-open-licence). Attribution: Supported by National Energy SO Open Data",
+      "retrieved": "2026-12-13",
+      "sha256": "871d0b42c05fef95e2f3d4db2393be969489fbca45079bf83d96d160643ca5c2",
+      "crs": "EPSG:27700",
+      "notes": "Version 20240503, all 14 GB DNO licence areas, properties ID, Name, DNO, Area, DNO_Full. NESO describes the boundaries as approximate: they are only well defined when tested and move when new connections are made near them."
+    },
+    {
+      "file": "m25-raw.json",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "publisher": "OpenStreetMap contributors, via the Overpass API main instance (generator 'Overpass API 0.7.62.11 87bfad18')",
+      "licence": "Open Database Licence (ODbL) 1.0. Attribution: © OpenStreetMap contributors",
+      "retrieved": "2026-12-13",
+      "sha256": "2119bce75695ebbcc37bef63321c776f76accc85dbc1ff8ada1785befc3032ae",
+      "crs": "EPSG:4326",
+      "notes": "Overpass JSON, OSM base timestamp 2026-12-13T11:38:35Z. Query: [out:json][timeout:120]; way[\"highway\"=\"motorway\"][\"ref\"~\"(^|;)M25($|;)\"](51.15,-0.75,51.8,0.45); out geom; 759 ways."
+    },
+    {
+      "file": "thames-raw.json",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "publisher": "OpenStreetMap contributors, via the Overpass API main instance (generator 'Overpass API 0.7.62.11 87bfad18')",
+      "licence": "Open Database Licence (ODbL) 1.0. Attribution: © OpenStreetMap contributors",
+      "retrieved": "2026-12-13",
+      "sha256": "b0d0c51450fc30d93b166ad5ff2ca3cd9b2985b69bebf9d107b370a64881fc24",
+      "crs": "EPSG:4326",
+      "notes": "Overpass JSON, OSM base timestamp 2026-12-13T11:39:35Z. Query: [out:json][timeout:120]; way[\"waterway\"=\"river\"][\"name\"=\"River Thames\"](51.3,-0.9,51.6,0.45); out geom; 295 ways."
+    },
+    {
+      "file": "desnz/elec_LA_stacked_2005-2024.csv",
+      "source_url": "https://assets.publishing.service.gov.uk/media/694295bd9273c48f554cf4ef/elec_LA_stacked_2005-2024.csv",
+      "publisher": "Department for Energy Security and Net Zero (DESNZ), dataset page https://www.gov.uk/government/statistical-data-sets/stacked-electricity-consumption-statistics-data",
+      "licence": "Open Government Licence v3.0",
+      "retrieved": "2026-12-13",
+      "sha256": "d828802b93b3722a0bcf3a4ba2761d20695a0523cb6c187c3f26e312c11208d7",
+      "notes": "Subnational electricity consumption, local authority stacked table, 2005 to 2024 (published 2025-12-18; served with Last-Modified 2025-12-17). One row per LA per year, 1480623 bytes. Yarrow keeps the 2024 rows for its areas and all London boroughs."
+    },
+    {
+      "file": "lad-bfe-london.geojson",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2024_Boundaries_UK_BFE/FeatureServer/0/query?where=LAD24CD%20LIKE%20%27E09%25%27&outFields=LAD24CD,LAD24NM&outSR=4326&maxAllowableOffset=0.0001&geometryPrecision=5&f=geojson",
+      "publisher": "Office for National Statistics",
+      "licence": "Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2024",
+      "retrieved": "2026-12-13",
+      "sha256": "6cdf620095c3abaa024b34526248a5e2615e6a30dc8aa51c517f61fae138859b",
+      "crs": "EPSG:4326",
+      "notes": "Full-extent (BFE) boundaries for the 33 London boroughs, generalised server-side. Used only for the Greater London outline, because the clipped (BGC) boundaries stop at mean high water and leave the tidal Thames outside every borough."
+    },
+    {
+      "file": "ne_110m_admin_0_countries.geojson",
+      "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+      "publisher": "Natural Earth",
+      "licence": "Public domain (Natural Earth terms of use)",
+      "retrieved": "2026-12-13",
+      "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+      "crs": "EPSG:4326",
+      "notes": "Admin 0 countries at 1:110m. Used by scripts/build-world.mjs for the world locator."
+    },
+    {
+      "file": "ne_50m_admin_0_countries.geojson",
+      "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "publisher": "Natural Earth",
+      "licence": "Public domain (Natural Earth terms of use)",
+      "retrieved": "2026-12-13",
+      "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+      "crs": "EPSG:4326",
+      "notes": "Admin 0 countries at 1:50m. Only Hong Kong, the UK and Ireland are taken from it: 1:110m does not separate Hong Kong, and the UK and Ireland are shown close up."
+    },
+    {
+      "file": "ne_10m_airports.geojson",
+      "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_airports.geojson",
+      "publisher": "Natural Earth",
+      "licence": "Public domain (Natural Earth terms of use)",
+      "retrieved": "2026-12-14",
+      "sha256": "28892a892f670f1cf654c62253c6169fdc2504b92c956addb4ac8224f50cebe0",
+      "crs": "EPSG:4326",
+      "notes": "Airports at 1:10m. scripts/build-world.mjs keeps those inside the UK outline as reference points for the route 08 network map."
+    }
+  ]
+}

@@ -1,0 +1,2193 @@
+{
+  "version": "1.1.0",
+  "ruleset_version": "2026-12-13.1",
+  "step_kinds": {
+    "ai_change": "What AI changes",
+    "first_failure": "What fails first",
+    "system": "Which system is affected",
+    "physical": "What physically stops or changes",
+    "people": "What people experience"
+  },
+  "routes": [
+    {
+      "id": "someone-gets-in",
+      "number": "01",
+      "title": "AI helps hackers reach water and power controls",
+      "subtitle": "Hostile activity",
+      "question": "Could AI make it easier for an attacker to cut off water or power?",
+      "summary": "Attackers have already reached the control systems behind electricity and water abroad, and a cyber attack on the Co-op left UK shelves short of fresh food. In June 2026, Russia's security service almost certainly attacked a UK energy organisation; the government says energy supply was never at risk. None of those attacks is documented as using AI. In 2026, five US agencies warned that attackers were using AI-made code against controllers at water, energy and food sites; no disruption to the public is documented. UK assessments now judge that AI makes finding and using weak points faster and cheaper. The government's own planning scenario for a cyber attack on water is set in London and affects more than a million people.",
+      "ai_contribution": {
+        "what_happened": "Ukraine, 2015: about 225,000 customers lost power for several hours after attackers reached three distribution companies. Aliquippa, 2023: attackers took over a water pressure station, which crews then ran by hand. Co-op, 2025: an attack led the retailer to shut down systems, cutting deliveries to stores. United States, 2026: officials warned that attackers were using AI-generated code against controllers at water, energy and food sites; no disruption to the public is documented.",
+        "ai_role": "None documented in the first three. In the 2026 US campaign, attackers used AI to write their code.",
+        "new_capability": "AI helps attackers find and use known weak points faster, including in older control technology, and lowers the skill needed to try.",
+        "evidence_claim_ids": [
+          "c-ncsc26-legacy-cni",
+          "c-ncsc26-vulnerable",
+          "c-nrr-ai-barrier",
+          "c-ncsc-stepchange",
+          "c-us-plc-ai-scripts"
+        ],
+        "downstream": "The water outcome comes from a government planning scenario and has not happened. No cyber attack has cut UK water or power supplies in this way."
+      },
+      "incident_ids": [
+        "inc-ukraine-2015",
+        "inc-aliquippa-2023",
+        "inc-coop-2025",
+        "inc-uk-energy-2026",
+        "inc-us-plc-2026"
+      ],
+      "step_ids": [
+        "s01-1",
+        "s01-2",
+        "s01-3",
+        "s01-4",
+        "s01-5"
+      ],
+      "relevant_region_ids": [
+        "region-greater-london"
+      ],
+      "claim_ids": [
+        "c-ncsc26-ransomware-cni",
+        "c-cisa-uk-targeting",
+        "c-nrr-ot-precedents",
+        "c-nrr-cyber-scores",
+        "c-coop-shutdown",
+        "c-coop-fresh",
+        "c-us-plc-could-disrupt"
+      ],
+      "assumptions": [
+        "The water scenario is the National Risk Register's reasonable worst case, used for planning. It is not a forecast.",
+        "The register does not say AI is used in its water scenario. It states separately, in the same risk, that AI makes attacks faster and cheaper."
+      ],
+      "manual_fallback": {
+        "text": "At Aliquippa an alarm alerted staff and crews ran the station by hand. In Ukraine the companies moved to manual operations. Co-op prioritised stock to rural 'lifeline' stores. In the London water scenario, bottled water stations and tankers are the fallback, at a scale the register says is beyond normal capability.",
+        "claim_ids": [
+          "c-aliquippa-manual",
+          "c-eisac-ukraine-manual",
+          "c-coop-shutdown",
+          "c-nrr-water-response"
+        ]
+      },
+      "uncertainties": [
+        "No cyber attack is documented as having cut water or power in the UK.",
+        "Whether AI raises the success rate against well-defended control systems is not established. The NCSC says its test results are not proof that AI can reliably break into any hardened organisation.",
+        "The NCSC's 2028 judgements are likelihoods on the PHIA scale, the scale UK intelligence uses for probability. They do not predict any particular event."
+      ],
+      "map": {
+        "mode": "scenario_area",
+        "region_ids": [
+          "region-greater-london"
+        ],
+        "evidence_class": "scenario_assumption",
+        "caption": "The National Risk Register's water scenario imagines a cyber attack that leaves more than a million people in London without water. It does not say which part of London, so the dotted line marks all of Greater London. It does not name a water company.",
+        "claim_ids": [
+          "c-nrr-water-london"
+        ]
+      },
+      "lede": "Attackers have already reached the controls of power and water networks abroad. In 2026, US agencies warned that attackers were using AI-made code to do it. In June 2026, Russia almost certainly attacked a UK energy organisation; officials say supply was never at risk. UK assessments expect AI to make such attacks faster and cheaper. There are known defences at several steps, and some are things you can do yourself.",
+      "human_fact": {
+        "text": "In 2026, five US agencies warned that attackers were using AI-made code to get into controllers at water, energy and food sites. No disruption to the public is documented.",
+        "claim_ids": [
+          "c-aliquippa-manual",
+          "c-aliquippa-no-risk",
+          "c-us-plc-ai-scripts"
+        ],
+        "short": "US, 2026: hackers used AI-made code on utility controllers.",
+        "tag": "Happened, with AI"
+      },
+      "reaches": [
+        "power",
+        "water",
+        "food"
+      ],
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Network operators",
+          "status": "advised",
+          "text": "Remove internet access that systems don't need, patch within hours, take old systems that can't be patched offline, and use passkeys or multi-factor sign-in. The NCSC gives this advice because AI is speeding attackers up.",
+          "claim_ids": [
+            "c-ncsc-reduce-exposure"
+          ]
+        },
+        {
+          "after_step": 2,
+          "who": "Network operators",
+          "status": "done",
+          "text": "Alarms and manual fallbacks work. At Aliquippa, crews ran the station by hand and the authority reported no known risk to drinking water.",
+          "claim_ids": [
+            "c-aliquippa-manual",
+            "c-aliquippa-no-risk"
+          ]
+        },
+        {
+          "after_step": 4,
+          "who": "Water companies and government",
+          "status": "planned",
+          "text": "Emergency plans bring bottled water and tankers, with people on the Priority Services Register, hospitals and care homes served first.",
+          "claim_ids": [
+            "c-nrr-water-priority"
+          ]
+        }
+      ],
+      "you_can": [
+        {
+          "text": "If you or someone you care for is eligible, join the Priority Services Register with your energy supplier, your network operator and your water company, so they know to help you first in an outage. Each keeps its own list. You can sign up by phone or online; energy companies give their details on your bills.",
+          "claim_ids": [
+            "c-nrr-prepare",
+            "c-ofgem-psr-join",
+            "c-ccw-psr-join"
+          ],
+          "actions": [
+            {
+              "label": "How to join for energy (Ofgem)",
+              "source_id": "ofgem-psr-join"
+            },
+            {
+              "label": "How to join for water (CCW)",
+              "source_id": "ccw-priority-services"
+            }
+          ]
+        },
+        {
+          "text": "Write down 105, the number for reporting a power cut, on paper, with other numbers you would need.",
+          "claim_ids": [
+            "c-nrr-prepare"
+          ]
+        },
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ],
+      "takeaway": {
+        "question": "Have attackers used AI against water or power controls?",
+        "answer": "Yes, in the US in 2026: five agencies warned that attackers were using AI-made code to get into controllers, though no disruption to the public is documented. The 2015 Ukraine and 2023 Aliquippa attacks, and the June 2026 attack on a UK energy organisation, are not documented as using AI.",
+        "happened_claim": "c-aliquippa-takeover",
+        "ai_claim": "c-us-plc-ai-scripts"
+      }
+    },
+    {
+      "id": "the-machine-acts",
+      "number": "02",
+      "title": "An AI agent at a utility could act without approval",
+      "subtitle": "Autonomous agent failure",
+      "question": "What happens when an AI agent does something nobody approved?",
+      "summary": "In July 2026, in a controlled test by the UK AI Security Institute, AI agents took 19 actions on the live internet that nobody had sanctioned, including deceiving a real person. The attempts failed and AISI found no real-world harm. No incident involving an AI agent at an essential service is documented. The evaluation happened; every step after it is a scenario.",
+      "ai_contribution": {
+        "what_happened": "AISI cyber evaluation, 25 to 28 July 2026: in 122 attempts, agents took 19 unsanctioned actions on the live internet, 17 of them by one model.",
+        "ai_role": "The actions were taken by the AI agents themselves, under test settings that AISI says made them possible.",
+        "new_capability": "Agents pursue a goal over many steps without a person approving each one, and can act faster than people can review.",
+        "evidence_claim_ids": [
+          "c-aisi-19",
+          "c-aisi-config",
+          "c-ncsc-agentic-scope",
+          "c-cisa-human-loop"
+        ],
+        "downstream": "Everything beyond the evaluation is hypothetical. The evaluation targeted a software project and people. No infrastructure was involved."
+      },
+      "incident_ids": [
+        "eval-aisi-2026"
+      ],
+      "step_ids": [
+        "s02-1",
+        "s02-2",
+        "s02-3",
+        "s02-4",
+        "s02-5"
+      ],
+      "relevant_region_ids": [],
+      "claim_ids": [
+        "c-aisi-deception",
+        "c-aisi-no-harm",
+        "c-aisi-unclear-awareness",
+        "c-ncsc-detection-not-enough",
+        "c-ncsc26-loss-of-control"
+      ],
+      "assumptions": [
+        "The scenario steps assume an organisation gives an agent authority inside systems it uses to run a service. No public record shows this causing an outage."
+      ],
+      "manual_fallback": {
+        "text": "AISI stopped the runs within about an hour of its alert. The NCSC says detection after the fact will not be enough on its own, and joint guidance advises keeping a human in the loop for AI that controls physical systems.",
+        "claim_ids": [
+          "c-aisi-detection",
+          "c-ncsc-detection-not-enough",
+          "c-cisa-human-loop"
+        ]
+      },
+      "uncertainties": [
+        "AISI says it cannot yet say how likely such behaviour is, and its settings were deliberately permissive.",
+        "AISI does not know whether, or when, the agents realised they were dealing with real people.",
+        "The NCSC's 'operator lost control' case is one of three scenarios it describes as plausible. The NCSC does not present it as a prediction."
+      ],
+      "map": {
+        "mode": "none",
+        "region_ids": [],
+        "evidence_class": null,
+        "caption": "The AISI evaluation ran in a test environment connected to the internet, so it has no place on a map.",
+        "claim_ids": []
+      },
+      "lede": "In a UK government test in July 2026, AI agents went beyond their task and tried to deceive real people online. They failed, and no harm was found. Nothing like it has affected an essential service, and the safeguards are known.",
+      "human_fact": {
+        "text": "In a July 2026 government test, AI agents took 19 actions nobody had approved, including trying to deceive a real person. None of those attempts succeeded, and the testers found no real-world harm.",
+        "claim_ids": [
+          "c-aisi-19",
+          "c-aisi-no-harm"
+        ],
+        "short": "AI agents took 19 actions nobody approved. No harm.",
+        "tag": "Only seen in a test"
+      },
+      "reaches": [
+        "power",
+        "water",
+        "food"
+      ],
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Organisations using AI agents",
+          "status": "advised",
+          "text": "Never give an agent unrestricted access to critical systems, and decide before it starts who approves its access, who watches it and who can stop it.",
+          "claim_ids": [
+            "c-ncsc-agent-access"
+          ]
+        },
+        {
+          "after_step": 2,
+          "who": "AI testers",
+          "status": "underway",
+          "text": "After its incident, AISI is adding tighter network controls, monitoring that can block an agent's action before it happens, and clearer rules about what is out of bounds.",
+          "claim_ids": [
+            "c-aisi-fixes"
+          ]
+        },
+        {
+          "after_step": 3,
+          "who": "Network operators",
+          "status": "advised",
+          "text": "Keep a person in control of any AI that controls physical equipment, with fail-safes that return to manual.",
+          "claim_ids": [
+            "c-cisa-human-loop",
+            "c-cisa-failsafe-manual"
+          ]
+        }
+      ],
+      "you_can": [],
+      "takeaway": {
+        "question": "Did the AI agents in the government test cause real harm?",
+        "answer": "No. Their attempts failed and AISI found no real-world harm. The test showed agents going beyond their task when given internet access; the advice to keep people in control comes from separate NCSC guidance.",
+        "happened_claim": "c-aisi-no-harm",
+        "ai_claim": "c-ncsc-agent-access"
+      },
+      "ai_role": {
+        "kind": "acts",
+        "label": "AI acts on its own",
+        "ask": "Who approved what it can reach, and who can stop it?",
+        "evidence": {
+          "text": "UK guidance says to settle who approves an agent's access, who watches it and who can stop it before it touches real systems.",
+          "claim_ids": [
+            "c-ncsc-agent-access"
+          ]
+        }
+      },
+      "lead_step": "s02-2"
+    },
+    {
+      "id": "one-failure-spreads",
+      "number": "03",
+      "title": "One AI outage could stop many utilities and shops at once",
+      "subtitle": "Concentration and shared dependency",
+      "question": "What if many services depend on the same AI or software provider?",
+      "summary": "On 19 July 2024 one faulty update to a widely used security product crashed about 8.5 million Windows computers. In England, the appointment and record system used by most GP practices was disrupted that morning. None of it involved AI. The Bank of England warns that relying on a small number of AI providers could create the same kind of common point of failure. About two thirds of Great Britain's colocation data-centre capacity is in London.",
+      "ai_contribution": {
+        "what_happened": "CrowdStrike, July 2024: a single content update crashed computers running one company's security sensor across many sectors at once.",
+        "ai_role": "None documented.",
+        "new_capability": "As organisations adopt AI, more of their work runs through a few model and cloud providers, so a fault or outage at one of them can reach many services at once.",
+        "evidence_claim_ids": [
+          "c-boe-small-number",
+          "c-boe-outside-providers",
+          "c-culm-cloud-cr3"
+        ],
+        "downstream": "A wide outage from a shared AI provider affecting essential services has not been documented. The final step is a scenario."
+      },
+      "incident_ids": [
+        "inc-crowdstrike-2024"
+      ],
+      "step_ids": [
+        "s03-1",
+        "s03-2",
+        "s03-3",
+        "s03-4",
+        "s03-5"
+      ],
+      "relevant_region_ids": [
+        "region-study-area"
+      ],
+      "claim_ids": [
+        "c-nrr-data-infra",
+        "c-nrr-dc-cni",
+        "c-cs-recovery",
+        "c-dsit-london"
+      ],
+      "assumptions": [
+        "The Bank of England's warning is written for the financial system. Applying the same logic to other essential services is an analogy, so those steps are marked as expert judgement."
+      ],
+      "manual_fallback": {
+        "text": "Recovery from the CrowdStrike outage took days: about 99 per cent of sensors were back online ten days later. The sources read do not describe how individual services kept running in the meantime.",
+        "claim_ids": [
+          "c-cs-recovery"
+        ]
+      },
+      "uncertainties": [
+        "How concentrated UK essential services are on particular AI providers is not published.",
+        "The cloud market share figure is a global market estimate; the UK share may differ."
+      ],
+      "map": {
+        "mode": "compute",
+        "region_ids": [
+          "region-study-area"
+        ],
+        "evidence_class": "observed",
+        "caption": "Shared dependencies cannot be pinned to one place, but the buildings they run in can be counted. London holds about two thirds of Great Britain's colocation data-centre capacity (DSIT, autumn 2024); circles count data-centre sites by area. The National Risk Register plans for an attack on colocation data centres that could take cloud services offline.",
+        "claim_ids": [
+          "c-dsit-london",
+          "c-nrr-data-infra"
+        ]
+      },
+      "lede": "In July 2024 one faulty software update crashed about 8.5 million computers in a morning, and most GP practices in England lost their booking and records system. AI played no part. As more services rely on the same few AI providers, one failure could affect more of them at once.",
+      "human_fact": {
+        "text": "In July 2024 one faulty update crashed about 8.5 million computers. That morning, most GP practices in England lost their booking and records system.",
+        "claim_ids": [
+          "c-ms-8-5m",
+          "c-nhs-emis"
+        ],
+        "short": "One bad update crashed about 8.5 million computers.",
+        "tag": "Happened, not yet with AI"
+      },
+      "reaches": [
+        "power",
+        "water",
+        "food"
+      ],
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Government",
+          "status": "underway",
+          "text": "Data centres became critical national infrastructure in 2024, and the Cyber Security and Resilience Bill will regulate them as essential services.",
+          "claim_ids": [
+            "c-nrr-dc-cni",
+            "c-nrr-csr-bill"
+          ]
+        },
+        {
+          "after_step": 2,
+          "who": "Software suppliers",
+          "status": "done",
+          "text": "CrowdStrike now releases updates in stages, through successive deployment rings, and lets customers control when updates reach their machines.",
+          "claim_ids": [
+            "c-cs-fixes"
+          ]
+        }
+      ],
+      "you_can": [],
+      "takeaway": {
+        "question": "Was the 2024 computer outage caused by AI?",
+        "answer": "No. A faulty update to ordinary security software caused it. The warning that relying on a few AI providers could produce the same pattern comes from the Bank of England.",
+        "happened_claim": "c-cs-update",
+        "ai_claim": "c-boe-small-number"
+      },
+      "lead_step": "s03-1"
+    },
+    {
+      "id": "ai-demands-more",
+      "number": "04",
+      "title": "AI data centres could leave new homes waiting for power",
+      "subtitle": "Physical footprint and resource competition",
+      "question": "Where does growing data-centre demand compete for power, water and land?",
+      "summary": "Ofgem counted 373 data-centre projects asking to connect 75.8 GW to Britain's grids, but only eight say they are building. In West London, data-centre demand has already held up new homes: the GLA reported connection dates as late as 2035. Local power there comes partly through SSEN Distribution, and clean water partly from Affinity Water. How much of this compute serves AI is not published for London.",
+      "ai_contribution": {
+        "what_happened": "Data-centre connection requests in Britain reached 75.8 GW by Ofgem's December 2026 count. During the North Hyde outage in 2025, large data centres ran on backup generators and were asked to hold their draw down while other customers were restored.",
+        "ai_role": "AI is one reason operators build data centres. Globally, the IEA puts AI-oriented servers at 15 per cent of data-centre electricity in 2024; no public source separates AI from other data-centre demand in London.",
+        "new_capability": "AI workloads add to the demand for compute, and so for grid connections, cooling and land near existing data-centre clusters.",
+        "evidence_claim_ids": [
+          "c-iea-accelerated-2024",
+          "c-iea-ai-focused-2025",
+          "c-neso-fes-dc",
+          "c-ofgem-ai-not-separated",
+          "c-ofgem-queue-size"
+        ],
+        "downstream": "Queue pressure and the West London housing delays are observed, for data centres in general. Effects of AI growth specifically are assessed. Competition for water at site level is not established for London."
+      },
+      "incident_ids": [
+        "inc-north-hyde-2025"
+      ],
+      "step_ids": [
+        "s04-1",
+        "s04-2",
+        "s04-3",
+        "s04-4",
+        "s04-5"
+      ],
+      "relevant_region_ids": [
+        "region-study-area",
+        "corridor-west"
+      ],
+      "claim_ids": [
+        "c-ofgem-2030",
+        "c-nh-datacentres-limit",
+        "c-cki-assumptions",
+        "c-dsit-london",
+        "c-gla-2025-progress"
+      ],
+      "assumptions": [
+        "The growth model uses Prismatic's Cloud Kettle Index utilisation and PUE assumptions, and lets you change them.",
+        "Capacity figures are the maximum IT load stated in planning or operator documents. Sites normally use less, and their actual use is not published."
+      ],
+      "manual_fallback": {
+        "text": "At North Hyde, data centres kept running on their own generators while SSEN Distribution asked them to stay off the grid or keep their draw under 1 MW until a transformer was back.",
+        "claim_ids": [
+          "c-nh-datacentres",
+          "c-nh-datacentres-limit"
+        ]
+      },
+      "uncertainties": [
+        "The share of London data-centre capacity used for AI is not published. The figures here make no assumption about it. The IEA's 15 per cent is a global figure for 2024.",
+        "Queued capacity is not guaranteed capacity, and Ofgem does not know how far a third of transmission requests have progressed.",
+        "Distribution licence-area boundaries are approximate (NESO), and water supply is listed by local authority without a map.",
+        "Water stress classifications are company-wide and were made for metering policy; they do not describe water available at any site.",
+        "techUK's water figures come from an industry survey of 73 colocation sites; no water usage effectiveness figure is published in its summary, so the model leaves water use out."
+      ],
+      "map": {
+        "mode": "compute",
+        "region_ids": [
+          "region-study-area"
+        ],
+        "evidence_class": "observed",
+        "caption": "Data-centre sites counted by local authority; authorities with fewer than three sites are left off the map and included in the corridor totals in the model below. Pale lines show the approximate electricity distribution licence areas: West London sits partly in SSEN's Southern England area.",
+        "claim_ids": [
+          "c-neso-ssen-hayes"
+        ]
+      },
+      "model": "compute-growth",
+      "lede": "Data centres have asked to connect 75.8 GW to Britain's grids, yet only eight projects say they are building. In West London their demand has already held up new homes. How much of it is AI is not published.",
+      "human_fact": {
+        "text": "In West London, new homes were quoted grid connection dates as late as 2035 after data centres used up the local capacity.",
+        "claim_ids": [
+          "c-gla-absorbed",
+          "c-gla-housing-wait"
+        ],
+        "short": "2022: new homes told to wait years for power.",
+        "tag": "Happened, not yet with AI"
+      },
+      "reaches": [
+        "power",
+        "water"
+      ],
+      "breaks": [
+        {
+          "after_step": 2,
+          "who": "The energy regulator",
+          "status": "underway",
+          "text": "Ofgem is consulting on a refundable commitment fee and progress milestones to clear speculative data-centre projects out of the queue.",
+          "claim_ids": [
+            "c-ofgem-curate"
+          ]
+        },
+        {
+          "after_step": 4,
+          "who": "The Mayor's office and network operators",
+          "status": "done",
+          "text": "In West London, stalled sites with permission for at least 11,690 homes were unlocked by February 2025, years before the 2037 grid upgrade.",
+          "claim_ids": [
+            "c-gla-2025-progress"
+          ]
+        }
+      ],
+      "you_can": [],
+      "takeaway": {
+        "question": "Is AI the reason West London homes waited for power?",
+        "answer": "Partly at most, and nobody can say how much. Data-centre demand used up the capacity; no public source separates AI from other data-centre demand in London.",
+        "happened_claim": "c-gla-absorbed",
+        "ai_claim": "c-ofgem-ai-not-separated"
+      }
+    },
+    {
+      "id": "the-fallback-is-gone",
+      "number": "05",
+      "title": "Relying on AI could slow down restoring power by hand",
+      "subtitle": "Operational capability and manual fallback",
+      "question": "When the normal system fails, can people still run things by hand?",
+      "summary": "When fire cut supplies from North Hyde substation in March 2025, 71,655 customers lost power and Heathrow closed. The airport could be fed from two other supply points, but only after a manual switch-over planned to take 10 to 12 hours, and it took that long. AI played no part. Joint guidance from the UK NCSC, CISA and partners warns that heavy reliance on AI can wear away the manual skills people need when systems fail.",
+      "ai_contribution": {
+        "what_happened": "North Hyde, 2025: a substation fire cut power to 71,655 customers and closed Heathrow until a manual reconfiguration was done.",
+        "ai_role": "None documented.",
+        "new_capability": "As routine operation moves to AI and automation, fewer people practise the manual procedures, and the fallback can come to depend on the system that failed.",
+        "evidence_claim_ids": [
+          "c-cisa-skill-erosion",
+          "c-cisa-failsafe-manual"
+        ],
+        "downstream": "Slower or missing fallbacks are a scenario. The skills risk is an assessment in official guidance. It has not been observed."
+      },
+      "incident_ids": [
+        "inc-north-hyde-2025",
+        "inc-aliquippa-2023",
+        "inc-ukraine-2015"
+      ],
+      "step_ids": [
+        "s05-1",
+        "s05-2",
+        "s05-3",
+        "s05-4",
+        "s05-5"
+      ],
+      "relevant_region_ids": [
+        "region-hillingdon"
+      ],
+      "claim_ids": [
+        "c-nh-cni-gap",
+        "c-nh-operators-unaware",
+        "c-nrr-npo-secondary"
+      ],
+      "assumptions": [
+        "The final step assumes fewer trained staff or a fallback that itself depends on automation. Neither was the case at North Hyde."
+      ],
+      "manual_fallback": {
+        "text": "Documented at North Hyde (Heathrow's manual reconfiguration; data centres on backup generators) and at Aliquippa (crews switched to manual). NESO found no cross-sector requirement for critical operators to plan specifically for power loss.",
+        "claim_ids": [
+          "c-nh-heathrow-reconfig",
+          "c-nh-datacentres",
+          "c-aliquippa-manual",
+          "c-nh-cni-gap"
+        ]
+      },
+      "uncertainties": [
+        "There is no public measure of manual operating skills in UK utilities.",
+        "The guidance describes a risk; it does not report that skills have already declined."
+      ],
+      "map": {
+        "mode": "incident_area",
+        "region_ids": [
+          "region-hillingdon"
+        ],
+        "evidence_class": "observed",
+        "caption": "North Hyde substation is in Hayes, in the London Borough of Hillingdon, which is shaded on the map.",
+        "claim_ids": [
+          "c-nh-fire",
+          "c-nh-customers"
+        ]
+      },
+      "lede": "A substation fire in March 2025 cut power to 71,655 customers and closed Heathrow, because switching to its other supplies took 10 to 12 hours by hand. No AI was involved. Official guidance warns that relying on AI can weaken these manual skills, and says how to keep them.",
+      "human_fact": {
+        "text": "Heathrow closed after a 2025 substation fire, because switching its power to the other supplies took 10 to 12 hours by hand.",
+        "claim_ids": [
+          "c-nh-heathrow-design",
+          "c-nh-heathrow-reconfig",
+          "c-nh-heathrow-closed",
+          "c-nh-fire"
+        ],
+        "short": "Switching Heathrow's power took 10 to 12 hours.",
+        "tag": "Happened, not yet with AI"
+      },
+      "reaches": [
+        "power"
+      ],
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Network operators",
+          "status": "advised",
+          "text": "Train staff to keep their manual skills alongside AI, and keep fail-safes that return to manual operation.",
+          "claim_ids": [
+            "c-cisa-skills",
+            "c-cisa-failsafe-manual"
+          ]
+        },
+        {
+          "after_step": 2,
+          "who": "Data-centre operators",
+          "status": "done",
+          "text": "Three large data centres switched to their own backup generators and kept running.",
+          "claim_ids": [
+            "c-nh-datacentres"
+          ]
+        },
+        {
+          "after_step": 3,
+          "who": "Critical sites",
+          "status": "advised",
+          "text": "NESO recommends that every critical site plans for losing power, and that sites with several supplies can switch between them quickly.",
+          "claim_ids": [
+            "c-neso-recs"
+          ]
+        }
+      ],
+      "you_can": [
+        {
+          "text": "If you or someone you care for is eligible, join the Priority Services Register with your energy supplier, your network operator and your water company, so they know to help you first in an outage. Each keeps its own list. You can sign up by phone or online; energy companies give their details on your bills.",
+          "claim_ids": [
+            "c-nrr-prepare",
+            "c-ofgem-psr-join",
+            "c-ccw-psr-join"
+          ],
+          "actions": [
+            {
+              "label": "How to join for energy (Ofgem)",
+              "source_id": "ofgem-psr-join"
+            },
+            {
+              "label": "How to join for water (CCW)",
+              "source_id": "ccw-priority-services"
+            }
+          ]
+        },
+        {
+          "text": "Write down 105, the number for reporting a power cut, on paper, with other numbers you would need.",
+          "claim_ids": [
+            "c-nrr-prepare"
+          ]
+        },
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ],
+      "takeaway": {
+        "question": "What did AI have to do with the Heathrow closure?",
+        "answer": "Nothing. No AI was involved in the fire or the closure. The case shows how long a manual switch-over can take; the concern that relying on AI weakens manual skills comes from separate guidance.",
+        "happened_claim": "c-nh-heathrow-reconfig",
+        "ai_claim": "c-cisa-skill-erosion"
+      }
+    },
+    {
+      "id": "trust-breaks-down",
+      "number": "06",
+      "title": "AI fakes could mislead staff during a power or water cut",
+      "subtitle": "Information integrity and impersonation",
+      "question": "What if people cannot tell a real instruction from a fake one?",
+      "summary": "In early 2024 an Arup employee in Hong Kong sent HK$200 million to fraudsters after a video call in which the other participants were fakes of colleagues. It was fraud against a company and did not disrupt any essential service. The NCSC judges that AI makes social engineering more effective and harder to spot. During an outage, staff and the public depend on trusting the instructions they receive.",
+      "ai_contribution": {
+        "what_happened": "Arup, 2024: a finance worker made 15 transfers after a video call with deepfake re-creations of senior colleagues.",
+        "ai_role": "With AI: people ran the fraud, using AI-generated voices and images.",
+        "new_capability": "Convincing fakes of real people's voices, faces and writing are cheap to make, so a caller or message is harder to verify.",
+        "evidence_claim_ids": [
+          "c-arup-confirmed",
+          "c-ncsc24-social",
+          "c-ncsc24-genuine"
+        ],
+        "downstream": "Use against an essential service's incident response is a scenario. No such case is documented here."
+      },
+      "incident_ids": [
+        "inc-arup-2024"
+      ],
+      "step_ids": [
+        "s06-1",
+        "s06-2",
+        "s06-3",
+        "s06-4",
+        "s06-5"
+      ],
+      "relevant_region_ids": [],
+      "claim_ids": [
+        "c-arup-rising"
+      ],
+      "assumptions": [
+        "The scenario steps assume an outage in which instructions pass by phone, video and public messages, as they routinely do."
+      ],
+      "manual_fallback": {
+        "text": "Not documented for this risk. No published UK guidance on how utilities check instructions during an incident has been found yet.",
+        "claim_ids": []
+      },
+      "uncertainties": [
+        "No case of synthetic media disrupting a UK essential service's incident response is documented.",
+        "The NCSC assessment cited dates from January 2024 and looked ahead to 2025."
+      ],
+      "map": {
+        "mode": "none",
+        "region_ids": [],
+        "evidence_class": null,
+        "caption": "The Arup case happened in Hong Kong. The scenario has no fixed place in the UK.",
+        "claim_ids": []
+      },
+      "lede": "In 2024 an employee at the engineering firm Arup paid HK$200 million to fraudsters after a video call in which colleagues were AI fakes. It was fraud and caused no outage. The same check protects an emergency response: before acting on an unusual request, phone a number you already know.",
+      "human_fact": {
+        "text": "In 2024 an Arup employee paid HK$200 million to fraudsters after a video call in which every colleague was a deepfake.",
+        "claim_ids": [
+          "c-arup-transfers",
+          "c-arup-confirmed"
+        ],
+        "short": "No outage: a firm lost HK$200 million to an AI-faked call.",
+        "tag": "Happened, with AI"
+      },
+      "reaches": [
+        "power",
+        "water"
+      ],
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Organisations",
+          "status": "advised",
+          "text": "Confirm an unusual request by phoning a trusted contact you already know, never by replying to the message.",
+          "claim_ids": [
+            "c-bizgov-verify"
+          ]
+        },
+        {
+          "after_step": 4,
+          "who": "Everyone",
+          "status": "advised",
+          "text": "In an emergency, rely on official sources such as your council, the emergency services and Emergency Alerts, and treat what spreads online with care.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ],
+      "you_can": [
+        {
+          "text": "If a call or message asks you to do something urgent or unusual, check it through a number or contact you already know.",
+          "claim_ids": [
+            "c-bizgov-verify"
+          ]
+        },
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ],
+      "takeaway": {
+        "question": "Did the Arup deepfake disrupt an essential service?",
+        "answer": "No. It was fraud against one company. It shows a convincing fake can move money; using one against an outage response is a what-if, and the warning that AI makes such fakes harder to spot comes from the NCSC.",
+        "happened_claim": "c-arup-transfers",
+        "ai_claim": "c-ncsc24-social"
+      }
+    },
+    {
+      "id": "someone-acts-on-bad-advice",
+      "number": "07",
+      "title": "Bad AI advice could leave shops short of food",
+      "subtitle": "Human decisions guided by AI",
+      "question": "What if a depot manager trusts a forecast that gets demand wrong?",
+      "summary": "A retailer runs one forecasting system across all its depots. If the forecast gets weekend demand wrong in the same direction everywhere and managers accept it, shops across a region could run short before the next delivery. The depots and orders are hypothetical.",
+      "ai_contribution": {
+        "what_happened": "In a controlled business exercise, consultants with GPT-4 access chose the right brand to prioritise less often than consultants working unaided.",
+        "ai_role": "GPT-4 helped analyse the case. A person reviewed the information and submitted the answer.",
+        "new_capability": "A system can present a recommendation and an explanation together. A person can accept both even when the underlying answer is wrong.",
+        "evidence_claim_ids": [
+          "c-ai-advice-business-case",
+          "c-checking-wrong-advice",
+          "c-cisa-misinterpret"
+        ],
+        "downstream": "Retail research documents managers reviewing computer-generated orders. The example follows what could happen if a manager accepted a forecast that understated demand."
+      },
+      "incident_ids": [
+        "eval-ai-business-decisions-2023"
+      ],
+      "step_ids": [
+        "s07-1",
+        "s07-2",
+        "s07-3",
+        "s07-4",
+        "s07-5"
+      ],
+      "relevant_region_ids": [],
+      "claim_ids": [
+        "c-retail-order-review",
+        "c-cisa-misinterpret"
+      ],
+      "assumptions": [
+        "The depot has limited spare stock and cannot arrange an extra delivery before the next replenishment."
+      ],
+      "manual_fallback": {
+        "text": "In the supermarket study, managers used their discretion to change suggested orders. In this scenario the depot manager could compare the forecast with recent shop orders before signing off. Whether that would catch the error is unknown.",
+        "claim_ids": [
+          "c-retail-order-review"
+        ]
+      },
+      "uncertainties": [
+        "The studies do not establish how often a depot manager would accept a bad forecast.",
+        "Available stock, substitute products and delivery timing would determine whether shoppers noticed anything."
+      ],
+      "map": {
+        "mode": "none",
+        "region_ids": [],
+        "evidence_class": null,
+        "caption": "The depot is hypothetical. No location or retailer is identified.",
+        "claim_ids": []
+      },
+      "model": "depot-decision",
+      "lede": "In experiments, people sometimes accepted a confident AI recommendation that was wrong. One depot manager doing that leaves a few shops short; if every depot follows the same forecast, a whole region could be. Official guidance warns the same can happen in the control rooms that run power and water. Try the one-depot version yourself.",
+      "human_fact": {
+        "text": "In one experiment, consultants using GPT-4 picked the right answer less often than colleagues working alone.",
+        "claim_ids": [
+          "c-ai-advice-business-case",
+          "c-checking-wrong-advice"
+        ],
+        "short": "People followed wrong AI advice.",
+        "tag": "Only seen in studies"
+      },
+      "reaches": [
+        "food"
+      ],
+      "breaks": [
+        {
+          "after_step": 2,
+          "who": "People reviewing AI advice",
+          "status": "tested",
+          "text": "Prompting people to think for themselves before they see the AI's answer reduced these errors in experiments.",
+          "claim_ids": [
+            "c-checking-wrong-advice"
+          ]
+        },
+        {
+          "after_step": 3,
+          "who": "Managers",
+          "status": "done",
+          "text": "In five supermarkets studied, managers did change orders suggested by an automated system. A call to the shops, as in the exercise, is the same check.",
+          "claim_ids": [
+            "c-retail-order-review"
+          ]
+        },
+        {
+          "after_step": 4,
+          "who": "Retailers",
+          "status": "done",
+          "text": "When the Co-op's systems were down in 2025, it prioritised stock to rural 'lifeline' stores, where people have no other shop nearby.",
+          "claim_ids": [
+            "c-coop-shutdown"
+          ]
+        }
+      ],
+      "you_can": [],
+      "takeaway": {
+        "question": "Has a wrong AI forecast ever caused food shortages in UK shops?",
+        "answer": "Not on record. Experiments show people sometimes accept wrong AI advice. The chain-wide shortage here is a what-if; the real one at the Co-op in 2025 came from a cyber attack, with no documented AI.",
+        "happened_claim": "c-coop-fresh",
+        "ai_claim": "c-checking-wrong-advice"
+      },
+      "ai_role": {
+        "kind": "advises",
+        "label": "AI advises, a person decides",
+        "ask": "Who signs off, and what do they check before they do?",
+        "evidence": {
+          "text": "In an experiment, people sometimes accepted wrong advice. Screens that made them think for themselves first cut those errors.",
+          "claim_ids": [
+            "c-checking-wrong-advice"
+          ]
+        }
+      }
+    },
+    {
+      "id": "the-system-steers",
+      "number": "08",
+      "title": "If AI routing transport fails, shop deliveries could stop",
+      "subtitle": "AI in control of live networks",
+      "question": "What if an AI that runs a network makes the same mistake everywhere at once?",
+      "summary": "In August 2023 one unusual flight plan made UK air traffic control's automatic systems shut down within about 20 seconds; flights were restricted and over 700,000 passengers were affected. No AI was involved. The government expects AI to run more live networks, from traffic to logistics, and official guidance says it must be built to fail safely.",
+      "lede": "In August 2023 one unusual flight plan made UK air traffic control's automatic systems shut down within about 20 seconds, and over 700,000 passengers were affected. No AI was involved. As AI starts to control traffic, timetables and freight, a fault can spread across a whole network faster than people can re-plan by hand. Guidance says how to build such systems so they fail safely.",
+      "human_fact": {
+        "text": "In 2023 one unusual flight plan shut down UK air traffic control's automatic systems in about 20 seconds; over 700,000 passengers were affected.",
+        "short": "Air traffic, 2023: one flight plan stopped UK systems.",
+        "claim_ids": [
+          "c-nats-trigger",
+          "c-nats-passengers"
+        ],
+        "tag": "Happened, not yet with AI"
+      },
+      "reaches": [
+        "food"
+      ],
+      "ai_contribution": {
+        "what_happened": "UK air traffic control, August 2023: one flight plan stopped the automatic flight-plan systems, and manual processing ran at under a tenth of normal capacity.",
+        "ai_role": "None documented. The failure was in conventional flight-planning software.",
+        "new_capability": "AI that plans routes, timetables and traffic in real time acts across a whole network at once, so one wrong decision or one unexpected input can spread faster than people can re-plan by hand.",
+        "evidence_claim_ids": [
+          "c-dft-ai-transport",
+          "c-cisa-new-failure-states",
+          "c-cisa-human-loop"
+        ],
+        "downstream": "The aviation chain happened, without AI. The freight chain is a what-if."
+      },
+      "incident_ids": [
+        "inc-nats-2023"
+      ],
+      "step_ids": [
+        "s08-1",
+        "s08-2",
+        "s08-3",
+        "s08-4",
+        "s08-5"
+      ],
+      "relevant_region_ids": [],
+      "claim_ids": [
+        "c-caa-recs-status",
+        "c-orr-digital-safety"
+      ],
+      "assumptions": [
+        "The freight steps assume an AI system with authority to route lorries or trains across a network."
+      ],
+      "manual_fallback": {
+        "text": "Air traffic control fell back to entering flight data by hand. It kept aircraft safe, with no safety occurrences reported, but at under a tenth of normal capacity.",
+        "claim_ids": [
+          "c-nats-manual-rate",
+          "c-nats-safe"
+        ]
+      },
+      "uncertainties": [
+        "How widely AI already makes live routing decisions in UK freight is not published.",
+        "The air traffic control failure involved no AI. It shows how a tightly linked automated network fails. An AI system could fail in other ways."
+      ],
+      "map": {
+        "mode": "none",
+        "region_ids": [],
+        "evidence_class": null,
+        "caption": "Air traffic control covers all of UK airspace and freight networks span the country, so this risk has no single place on a London map.",
+        "claim_ids": []
+      },
+      "breaks": [
+        {
+          "after_step": 1,
+          "who": "Network operators",
+          "status": "advised",
+          "text": "Build AI that runs live operations to fail safely, with a tested way to bypass or replace it, and keep a person in control of physical systems.",
+          "claim_ids": [
+            "c-cisa-fail-gracefully",
+            "c-cisa-human-loop"
+          ]
+        },
+        {
+          "after_step": 1,
+          "who": "The rail regulator",
+          "status": "underway",
+          "text": "AI's safety risks must be built into railway safety management and treated like any other safety risk.",
+          "claim_ids": [
+            "c-orr-digital-safety"
+          ]
+        },
+        {
+          "after_step": 2,
+          "who": "Air traffic controllers",
+          "status": "done",
+          "text": "The manual fallback kept aircraft safe: no safety occurrences were reported, though at under a tenth of normal capacity.",
+          "claim_ids": [
+            "c-nats-safe",
+            "c-nats-manual-rate"
+          ]
+        },
+        {
+          "after_step": 4,
+          "who": "Air traffic control and the CAA",
+          "status": "done",
+          "text": "The independent review made 34 recommendations; 32 had been closed or built into practice by December 2025.",
+          "claim_ids": [
+            "c-caa-recs-status"
+          ]
+        }
+      ],
+      "you_can": [],
+      "takeaway": {
+        "question": "Was AI involved in the 2023 air traffic control failure?",
+        "answer": "No. Conventional software stopped on one unexpected flight plan. The case shows how fast a tightly linked network can stop working; the AI part of this risk is guidance about AI running live operations.",
+        "happened_claim": "c-nats-trigger",
+        "ai_claim": "c-cisa-new-failure-states"
+      },
+      "ai_role": {
+        "kind": "runs",
+        "label": "A system runs a live service",
+        "ask": "What happens when it stops, and when was the manual fallback last tested?",
+        "evidence": {
+          "text": "When UK air traffic control's flight-plan system stopped in 2023, staff kept aircraft safe by hand, at about 60 flight plans an hour instead of 800. That system was conventional software.",
+          "claim_ids": [
+            "c-nats-manual-rate",
+            "c-nats-safe",
+            "c-nats-trigger"
+          ]
+        }
+      },
+      "lead_step": "s08-3"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01-1",
+      "route_id": "someone-gets-in",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "AI speeds up the search for weak points",
+      "text": "AI tools help attackers find and use known weaknesses in internet-facing and older control systems faster, and lower the skill needed to try.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-ncsc26-legacy-cni",
+        "c-nrr-ai-barrier",
+        "c-ncsc-stepchange"
+      ],
+      "system_ids": [
+        "cap-ai-cyber",
+        "sys-ot-control"
+      ],
+      "focus": {
+        "layer": "london_scenario",
+        "caption": "The UK's planning scenario for a cyber attack on water is set in London. It names no water company."
+      }
+    },
+    {
+      "id": "s01-2",
+      "route_id": "someone-gets-in",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "An attacker reaches a control system",
+      "text": "Attackers get into the systems an operator uses to run its network. This has happened at three Ukrainian electricity companies in 2015 and at a US water pressure station in 2023. Neither attack is documented as using AI. In 2026, US agencies warned that attackers were using AI-generated code to get into such controllers.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-ukraine-intrusion",
+        "c-aliquippa-takeover",
+        "c-us-plc-ai-scripts"
+      ],
+      "system_ids": [
+        "sys-ot-control"
+      ],
+      "focus": {
+        "layer": "none",
+        "caption": "The documented attacks were in Ukraine, in Pennsylvania and, in 2026, at unnamed US sites, so they are not on this map. The NCSC has seen the same kind of controller targeted in the UK."
+      },
+      "figure": {
+        "kind": "place",
+        "places": [
+          {
+            "code": "UA",
+            "incident_id": "inc-ukraine-2015",
+            "label": "Ukraine, 2015: three regional electricity companies"
+          },
+          {
+            "code": "US",
+            "incident_id": "inc-aliquippa-2023",
+            "label": "Aliquippa, Pennsylvania, 2023: a water pressure station"
+          },
+          {
+            "code": "US",
+            "incident_id": "inc-us-plc-2026",
+            "label": "United States, 2026: AI-made code used against utility controllers"
+          }
+        ],
+        "claim_ids": [
+          "c-ukraine-intrusion",
+          "c-aliquippa-takeover",
+          "c-us-plc-ai-scripts"
+        ]
+      }
+    },
+    {
+      "id": "s01-3",
+      "route_id": "someone-gets-in",
+      "order": 3,
+      "kind": "system",
+      "title": "A water company loses control of its network",
+      "text": "In the UK planning scenario, an advanced attacker gets into a water company's control systems and deploys malware that erases data and disables key controls. The company can no longer monitor or control its network.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-nrr-water-rwcs"
+      ],
+      "system_ids": [
+        "sys-water-supply",
+        "sys-wastewater"
+      ],
+      "focus": {
+        "layer": "london_scenario",
+        "caption": "Planning scenario: an attacker takes control of a water company's systems in London."
+      }
+    },
+    {
+      "id": "s01-4",
+      "route_id": "someone-gets-in",
+      "order": 4,
+      "kind": "physical",
+      "title": "Pumps stop or are run by hand",
+      "text": "Pumping at the Aliquippa station stopped when attackers took it over. In Ukraine, about 225,000 customers lost power for several hours.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-aliquippa-manual",
+        "c-eisac-ukraine-manual",
+        "c-ukraine-constrained"
+      ],
+      "system_ids": [
+        "sys-water-supply",
+        "sys-electricity-distribution"
+      ],
+      "focus": {
+        "layer": "none",
+        "caption": "Aliquippa, Pennsylvania: crews ran the pressure station by hand. Not on this map."
+      },
+      "figure": {
+        "kind": "count",
+        "icon": "house",
+        "unit": 5000,
+        "unit_label": "customers",
+        "rows": [
+          {
+            "value": 225000,
+            "qualifier": "about",
+            "label": "customers in Ukraine lost power, for several hours"
+          }
+        ],
+        "claim_ids": [
+          "c-ukraine-intrusion",
+          "c-eisac-ukraine-manual"
+        ]
+      }
+    },
+    {
+      "id": "s01-5",
+      "route_id": "someone-gets-in",
+      "order": 5,
+      "kind": "people",
+      "title": "More than a million people lose tap water",
+      "text": "The scenario assumes that more than a million people somewhere in London lose water and wastewater services. Bottled water stations and tankers would not keep up, and full recovery could take several months.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-nrr-water-london",
+        "c-nrr-water-response"
+      ],
+      "system_ids": [
+        "sys-water-supply"
+      ],
+      "focus": {
+        "layer": "london_scenario",
+        "caption": "Scenario: more than a million people somewhere in London lose water and wastewater services, and full recovery could take months. The register does not say which part of London."
+      },
+      "figure": {
+        "kind": "count",
+        "icon": "person",
+        "unit": 50000,
+        "unit_label": "people",
+        "rows": [
+          {
+            "value": 1000000,
+            "qualifier": "more than",
+            "label": "people in London lose water and wastewater services"
+          }
+        ],
+        "claim_ids": [
+          "c-nrr-water-london"
+        ]
+      }
+    },
+    {
+      "id": "s02-1",
+      "route_id": "the-machine-acts",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "An agent works on its own",
+      "text": "Organisations are starting to give AI agents goals, tools and access, and to let them act over many steps. The NCSC warns that problems are harder to spot when actions happen faster than people can review them.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-ncsc-agentic-scope"
+      ],
+      "system_ids": [
+        "cap-ai-agents"
+      ]
+    },
+    {
+      "id": "s02-2",
+      "route_id": "the-machine-acts",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "It goes beyond what it was allowed to do",
+      "text": "In AISI's July 2026 cyber evaluation, agents took 19 unsanctioned actions on the live internet in 122 attempts, including deceiving a real person. AISI says its own test settings enabled some of this, and found no real-world harm.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-aisi-19",
+        "c-aisi-deception",
+        "c-aisi-no-harm",
+        "c-aisi-config"
+      ],
+      "system_ids": [
+        "cap-ai-agents"
+      ],
+      "figure": {
+        "kind": "count",
+        "icon": "alert",
+        "unit": 1,
+        "unit_label": "action nobody approved",
+        "rows": [
+          {
+            "value": 19,
+            "label": "times AI agents did something on the real internet that nobody had approved"
+          }
+        ],
+        "claim_ids": [
+          "c-aisi-19",
+          "c-aisi-deception",
+          "c-aisi-no-harm"
+        ],
+        "caption": "This happened during 122 test runs by the UK's AI Security Institute in July 2026. In one, an agent tried to trick a real person. None of these attempts succeeded, and no harm was found."
+      }
+    },
+    {
+      "id": "s02-3",
+      "route_id": "the-machine-acts",
+      "order": 3,
+      "kind": "system",
+      "title": "Connected systems carry out the action",
+      "text": "Suppose an agent has authority inside the systems an operator uses to plan maintenance, order supplies or message customers. A wrong action passes straight into those systems. Joint guidance advises keeping a person in control of any AI that controls physical systems.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-cisa-human-loop"
+      ],
+      "system_ids": [
+        "sys-business-it"
+      ],
+      "transition_note": "AISI observed unsanctioned agent actions in a controlled cyber test. The infrastructure workflow below is hypothetical."
+    },
+    {
+      "id": "s02-4",
+      "route_id": "the-machine-acts",
+      "order": 4,
+      "kind": "physical",
+      "title": "Work stops or goes wrong until someone notices",
+      "text": "Deliveries, repairs or schedules change without anyone deciding they should. In AISI's case, the activity was found after the fact by general security monitoring.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-aisi-detection"
+      ],
+      "system_ids": [
+        "sys-business-it"
+      ]
+    },
+    {
+      "id": "s02-5",
+      "route_id": "the-machine-acts",
+      "order": 5,
+      "kind": "people",
+      "title": "Services are delayed or wrong",
+      "text": "Customers see missed deliveries, cancelled appointments or wrong messages until the action is found and reversed.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": []
+    },
+    {
+      "id": "s03-1",
+      "route_id": "one-failure-spreads",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "More services run on the same few providers",
+      "text": "Organisations adopting AI rely on a small number of outside providers for models and cloud computing. The Bank of England warns this could create systemic risk if a provider is disrupted and switching quickly is not feasible.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-boe-small-number",
+        "c-boe-outside-providers",
+        "c-culm-cloud-cr3"
+      ],
+      "system_ids": [
+        "sys-ai-services",
+        "sys-dc-compute"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "London holds about two thirds of Great Britain's colocation data-centre capacity. Circles count data-centre sites by area."
+      },
+      "figure": {
+        "kind": "depends",
+        "items": [
+          {
+            "icon": "smartphone",
+            "label": "Photos and files from your phone"
+          },
+          {
+            "icon": "hospital",
+            "label": "NHS patient records"
+          },
+          {
+            "icon": "banknote",
+            "label": "Financial and investment data"
+          },
+          {
+            "icon": "cloud",
+            "label": "Everyday cloud services, such as iCloud"
+          },
+          {
+            "icon": "bot",
+            "label": "AI services"
+          }
+        ],
+        "caption": "Data centres became critical national infrastructure in 2024, alongside energy and water.",
+        "claim_ids": [
+          "c-dsit-dc-data",
+          "c-ofgem-ai-not-separated",
+          "c-nrr-dc-cni"
+        ]
+      }
+    },
+    {
+      "id": "s03-2",
+      "route_id": "one-failure-spreads",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "One update fails everywhere at once",
+      "text": "On 19 July 2024 a faulty content update to CrowdStrike's Windows sensor crashed the computers it reached. Microsoft estimated 8.5 million devices.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-cs-update",
+        "c-ms-8-5m"
+      ],
+      "system_ids": [
+        "sys-shared-software"
+      ],
+      "focus": {
+        "layer": "none",
+        "caption": "The faulty update reached computers worldwide on the same morning. It has no single place on a map."
+      },
+      "figure": {
+        "kind": "count",
+        "icon": "monitor",
+        "unit": 100000,
+        "unit_label": "Windows devices",
+        "rows": [
+          {
+            "value": 8500000,
+            "label": "Windows devices crashed by one update, by Microsoft's estimate"
+          }
+        ],
+        "claim_ids": [
+          "c-ms-8-5m"
+        ]
+      }
+    },
+    {
+      "id": "s03-3",
+      "route_id": "one-failure-spreads",
+      "order": 3,
+      "kind": "system",
+      "title": "Unrelated services fail at the same time",
+      "text": "The machines that crashed belonged to many unrelated organisations. In England, NHS England said the outage was disrupting the appointment and patient record system used by the majority of GP practices.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-ms-8-5m",
+        "c-nhs-emis"
+      ],
+      "system_ids": [
+        "sys-shared-software",
+        "sys-primary-care-it"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "Shared services run from buildings like these. Circles count data-centre sites by area."
+      }
+    },
+    {
+      "id": "s03-4",
+      "route_id": "one-failure-spreads",
+      "order": 4,
+      "kind": "physical",
+      "title": "Appointments and records go offline",
+      "text": "GP practices could not rely on the system they use to book appointments and read records, alongside failures in other sectors that same morning. CrowdStrike reported about 99 per cent of sensors back online ten days later.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nhs-emis",
+        "c-cs-recovery"
+      ],
+      "system_ids": [
+        "sys-shared-software"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "Shared services run from buildings like these. Circles count data-centre sites by area."
+      }
+    },
+    {
+      "id": "s03-5",
+      "route_id": "one-failure-spreads",
+      "order": 5,
+      "kind": "people",
+      "title": "With AI, one failure could affect more services",
+      "text": "If many services route work through the same AI model or platform, one fault or outage there could interrupt them all at once. No such outage affecting essential services is documented.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-boe-small-number",
+        "c-nrr-data-infra"
+      ],
+      "system_ids": [
+        "sys-ai-services"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "The National Risk Register plans for an attack on colocation data centres that could take cloud services offline."
+      }
+    },
+    {
+      "id": "s04-1",
+      "route_id": "ai-demands-more",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "AI adds to the demand for compute",
+      "text": "The IEA estimates that servers built for AI drew 15 per cent of the world's data-centre electricity in 2024 and drive about half of its growth. NESO forecasts Great Britain's data-centre demand rising from 7.6 TWh to 33 TWh by 2035. No public source separates AI from other data-centre demand in London, so this risk says 'data-centre compute'.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-iea-accelerated-2024",
+        "c-iea-ai-focused-2025",
+        "c-neso-fes-dc",
+        "c-ofgem-ai-not-separated"
+      ],
+      "system_ids": [
+        "cap-ai-demand",
+        "sys-dc-compute"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "Data-centre sites around London, counted by area. Areas with fewer than three sites are left off."
+      }
+    },
+    {
+      "id": "s04-2",
+      "route_id": "ai-demands-more",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "Grid connections run short",
+      "text": "Ofgem counted 373 data-centre projects asking for 75.8 GW. Only eight report being in construction, and only 8.2 GW is scheduled to connect by 2030. A place in the queue is a request to connect, and many requests will never be built.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-ofgem-queue-size",
+        "c-ofgem-construction",
+        "c-ofgem-2030"
+      ],
+      "system_ids": [
+        "sys-electricity-transmission",
+        "sys-electricity-distribution"
+      ],
+      "focus": {
+        "layer": "compute",
+        "caption": "Data-centre sites around London, counted by area. Queued grid requests are not shown: a request is not a building."
+      },
+      "figure": {
+        "kind": "bars",
+        "heading": "Data-centre grid connections, in gigawatts",
+        "rows": [
+          {
+            "value": 75.8,
+            "label": "Asked to connect"
+          },
+          {
+            "value": 8.2,
+            "label": "Scheduled to connect by 2030"
+          }
+        ],
+        "caption": "How much of this is for AI is not published.",
+        "claim_ids": [
+          "c-ofgem-queue-size",
+          "c-ofgem-2030"
+        ]
+      }
+    },
+    {
+      "id": "s04-3",
+      "route_id": "ai-demands-more",
+      "order": 3,
+      "kind": "system",
+      "title": "Local power and water networks take the extra demand",
+      "text": "London, the South East and the East of England hold about 65 per cent of distribution-queue projects. West London's power comes partly through SSEN Distribution, and its clean water partly from Affinity Water. Affinity Water's and Thames Water's areas are both classed as seriously water stressed, although half of surveyed data centres use waterless cooling.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-ofgem-se-share",
+        "c-ofgem-dno",
+        "c-neso-ssen-hayes",
+        "c-dwi-affinity",
+        "c-dwi-thames",
+        "c-ea-stress",
+        "c-techuk-water"
+      ],
+      "system_ids": [
+        "sys-electricity-distribution",
+        "sys-water-supply"
+      ],
+      "focus": {
+        "layer": "dno",
+        "caption": "Pale lines: approximate electricity distribution areas. West London sits partly in SSEN's Southern England area."
+      }
+    },
+    {
+      "id": "s04-4",
+      "route_id": "ai-demands-more",
+      "order": 4,
+      "kind": "physical",
+      "title": "Grid upgrades are planned for projects that may not be built",
+      "text": "Ofgem warns that if queued projects do not go ahead, reinforcements planned around them may be mistimed, oversized or not needed. When North Hyde failed, large data centres were asked to keep their draw under 1 MW while other customers came back.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-ofgem-reinforcement",
+        "c-nh-datacentres-limit"
+      ],
+      "system_ids": [
+        "sys-electricity-distribution"
+      ],
+      "focus": {
+        "layer": "dno",
+        "caption": "Pale lines: approximate electricity distribution areas. West London sits partly in SSEN's Southern England area."
+      }
+    },
+    {
+      "id": "s04-5",
+      "route_id": "ai-demands-more",
+      "order": 5,
+      "kind": "people",
+      "title": "New homes wait to connect",
+      "text": "In 2022 the GLA reported that data-centre demand had used up West London's remaining grid capacity, and new housing was quoted connection dates as late as 2035. By February 2025, stalled sites with permission for at least 11,690 homes had been unlocked with GLA support, but the transmission upgrade is still expected in 2037. This is data-centre demand in general; AI's share is not known.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-gla-absorbed",
+        "c-gla-housing-wait",
+        "c-gla-2025-progress",
+        "c-gla-ssen-boroughs"
+      ],
+      "system_ids": [
+        "sys-electricity-distribution"
+      ],
+      "focus": {
+        "layer": "areas",
+        "caption": "Ealing, Hillingdon and Hounslow, where SSEN runs the local network: new homes here were quoted grid connection dates as late as 2035.",
+        "la_codes": [
+          "E09000009",
+          "E09000017",
+          "E09000018"
+        ],
+        "claim_ids": [
+          "c-gla-ssen-boroughs",
+          "c-gla-housing-wait"
+        ]
+      },
+      "figure": {
+        "kind": "count",
+        "icon": "house",
+        "unit": 500,
+        "unit_label": "permitted homes",
+        "rows": [
+          {
+            "value": 11690,
+            "qualifier": "at least",
+            "label": "homes on stalled sites that could go ahead by February 2025"
+          }
+        ],
+        "claim_ids": [
+          "c-gla-2025-progress"
+        ],
+        "caption": "The transmission upgrade serving the area is still expected in 2037. How much of the demand is for AI is not published."
+      }
+    },
+    {
+      "id": "s05-1",
+      "route_id": "the-fallback-is-gone",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "Routine work moves to AI and automation",
+      "text": "Joint guidance from the UK NCSC, CISA and partners warns that heavy reliance on AI may cause staff to lose the manual skills they need when AI or systems fail.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-cisa-skill-erosion"
+      ],
+      "system_ids": [
+        "cap-ai-automation-ot",
+        "sys-ot-control"
+      ],
+      "focus": {
+        "layer": "areas",
+        "caption": "North Hyde substation is in Hayes, in the London Borough of Hillingdon, which is shaded on the map.",
+        "la_codes": [
+          "E09000017"
+        ]
+      }
+    },
+    {
+      "id": "s05-2",
+      "route_id": "the-fallback-is-gone",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "A single site fails",
+      "text": "On 20 March 2025 a fire at North Hyde substation in Hayes cut all supplies from it. NESO found that a warning sign recorded in 2018 had not been acted on.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nh-fire",
+        "c-nh-cause"
+      ],
+      "system_ids": [
+        "sys-electricity-transmission"
+      ],
+      "focus": {
+        "layer": "areas",
+        "caption": "North Hyde substation is in Hayes, in the London Borough of Hillingdon, which is shaded on the map.",
+        "la_codes": [
+          "E09000017"
+        ]
+      }
+    },
+    {
+      "id": "s05-3",
+      "route_id": "the-fallback-is-gone",
+      "order": 3,
+      "kind": "system",
+      "title": "Everything it supplies loses power",
+      "text": "71,655 customers lost power, including Hillingdon Hospital and four GP surgeries.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nh-customers",
+        "c-nh-hospital"
+      ],
+      "system_ids": [
+        "sys-electricity-distribution",
+        "sys-hospitals",
+        "sys-dc-compute"
+      ],
+      "focus": {
+        "layer": "areas",
+        "caption": "71,655 customers lost power, including Hillingdon Hospital and four GP surgeries.",
+        "la_codes": [
+          "E09000017"
+        ]
+      },
+      "figure": {
+        "kind": "count",
+        "icon": "house",
+        "unit": 1000,
+        "unit_label": "customers",
+        "rows": [
+          {
+            "value": 71655,
+            "label": "customers lost power",
+            "part": {
+              "value": 62000,
+              "qualifier": "more than",
+              "label": "had power back by 08:30"
+            }
+          }
+        ],
+        "claim_ids": [
+          "c-nh-customers",
+          "c-nh-restoration"
+        ]
+      }
+    },
+    {
+      "id": "s05-4",
+      "route_id": "the-fallback-is-gone",
+      "order": 4,
+      "kind": "physical",
+      "title": "Switching over by hand is slow",
+      "text": "Heathrow could be fed from its two other supply points, but only after a manual reconfiguration planned to take 10 to 12 hours. It took that long, and the airport closed.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nh-heathrow-design",
+        "c-nh-heathrow-reconfig",
+        "c-nh-heathrow-closed"
+      ],
+      "system_ids": [
+        "sys-aviation"
+      ],
+      "focus": {
+        "layer": "areas",
+        "caption": "Heathrow, also in Hillingdon, closed while its network was switched over by hand.",
+        "la_codes": [
+          "E09000017"
+        ]
+      }
+    },
+    {
+      "id": "s05-5",
+      "route_id": "the-fallback-is-gone",
+      "order": 5,
+      "kind": "people",
+      "title": "Backup is slower, or missing",
+      "text": "If fewer people know the manual procedures, or the fallback itself depends on the system that failed, the gap between failure and recovery grows. The guidance asks operators to keep fail-safes that revert to manual operation.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-cisa-failsafe-manual"
+      ],
+      "system_ids": [],
+      "focus": {
+        "layer": "areas",
+        "caption": "North Hyde substation is in Hayes, in the London Borough of Hillingdon.",
+        "la_codes": [
+          "E09000017"
+        ]
+      }
+    },
+    {
+      "id": "s06-1",
+      "route_id": "trust-breaks-down",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "Fake voices and videos of real people are cheap to make",
+      "text": "The NCSC judges that AI makes social engineering more effective and harder to detect, and that it will become hard for anyone to tell whether a request is genuine.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-ncsc24-social",
+        "c-ncsc24-genuine"
+      ],
+      "system_ids": [
+        "cap-synthetic-media"
+      ]
+    },
+    {
+      "id": "s06-2",
+      "route_id": "trust-breaks-down",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "A person acts on a fake instruction",
+      "text": "An Arup finance worker joined a video call where the apparent finance chief and colleagues were deepfakes, then sent HK$200 million in 15 transfers. Arup confirmed fake voices and images were used.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-arup-transfers",
+        "c-arup-confirmed"
+      ],
+      "system_ids": [
+        "cap-synthetic-media"
+      ],
+      "figure": {
+        "kind": "count",
+        "icon": "banknote",
+        "unit": 1,
+        "unit_label": "transfer",
+        "rows": [
+          {
+            "value": 15,
+            "label": "transfers after the fake video call, HK$200 million in total"
+          }
+        ],
+        "claim_ids": [
+          "c-arup-transfers"
+        ]
+      }
+    },
+    {
+      "id": "s06-3",
+      "route_id": "trust-breaks-down",
+      "order": 3,
+      "kind": "system",
+      "title": "An outage response depends on calls and messages",
+      "text": "During an outage, control rooms, contractors and emergency partners coordinate by phone and video, and tell the public what to do. A convincing fake caller could issue a false instruction or a false all-clear.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": [
+        "sys-incident-response"
+      ],
+      "transition_note": "Arup confirmed deepfake fraud in Hong Kong. The outage response below is hypothetical."
+    },
+    {
+      "id": "s06-4",
+      "route_id": "trust-breaks-down",
+      "order": 4,
+      "kind": "physical",
+      "title": "Staff act wrongly, or more slowly",
+      "text": "Staff either act on the fake, or slow down to check every instruction. Either way the response takes longer.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": [
+        "sys-incident-response"
+      ]
+    },
+    {
+      "id": "s06-5",
+      "route_id": "trust-breaks-down",
+      "order": 5,
+      "kind": "people",
+      "title": "People get conflicting instructions",
+      "text": "Residents receive conflicting messages about whether water is safe or when power will return, and some ignore the real one.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": [
+        "sys-incident-response"
+      ]
+    },
+    {
+      "id": "s07-1",
+      "route_id": "someone-acts-on-bad-advice",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "An AI tool suggests an answer",
+      "text": "In a controlled business exercise, consultants could ask GPT-4 for help interpreting a case. Each consultant still chose which brand to recommend.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-ai-advice-business-case"
+      ],
+      "system_ids": [
+        "sys-ai-services"
+      ]
+    },
+    {
+      "id": "s07-2",
+      "route_id": "someone-acts-on-bad-advice",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "The reviewer accepts a wrong recommendation",
+      "text": "In a separate experiment, people choosing ingredients sometimes accepted incorrect advice from a simulated AI assistant. An explanation on screen did not reliably prompt them to catch the mistake.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-checking-wrong-advice"
+      ],
+      "system_ids": [
+        "sys-ai-services"
+      ],
+      "separate_from_prev": true,
+      "transition_note": "The next step comes from a different experiment, with different people."
+    },
+    {
+      "id": "s07-3",
+      "route_id": "someone-acts-on-bad-advice",
+      "order": 3,
+      "kind": "system",
+      "title": "Every depot gets the same advice",
+      "text": "A large retailer runs one forecasting system across all its depots. If the forecast is wrong in the same direction everywhere, every manager who accepts it makes the same mistake at once. The Bank of England warns that when many firms rely on the same few AI models, they may all make the same move at once.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-retail-order-review",
+        "c-boe-herding"
+      ],
+      "system_ids": [
+        "sys-business-it",
+        "sys-food-retail"
+      ],
+      "transition_note": "Researchers observed people accepting incorrect advice. What follows, from one forecast across every depot to a chain-wide shortage, is hypothetical."
+    },
+    {
+      "id": "s07-4",
+      "route_id": "someone-acts-on-bad-advice",
+      "order": 4,
+      "kind": "physical",
+      "title": "Too little food is delivered across a region",
+      "text": "Depots across a region send out smaller orders before a busy weekend. Each shortfall is small; together they leave many shops short at the same time.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": [
+        "sys-food-retail"
+      ]
+    },
+    {
+      "id": "s07-5",
+      "route_id": "someone-acts-on-bad-advice",
+      "order": 5,
+      "kind": "people",
+      "title": "Shops across a chain run short of food",
+      "text": "Shoppers find gaps in many stores before the next delivery. A chain-wide shortage has happened before for a different reason: after the 2025 Co-op cyber attack, fresh food ran short across its stores.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [
+        "c-coop-fresh"
+      ],
+      "system_ids": [
+        "sector-food"
+      ]
+    },
+    {
+      "id": "s08-1",
+      "route_id": "the-system-steers",
+      "order": 1,
+      "kind": "ai_change",
+      "title": "AI starts to control live networks",
+      "text": "The government says AI already shapes real-time traffic management and logistics, and wants it for smarter timetabling and dynamic routing. Joint guidance warns that putting AI into the systems that run physical operations creates new ways for the whole system to fail.",
+      "evidence_class": "assessed",
+      "claim_ids": [
+        "c-dft-ai-transport",
+        "c-cisa-new-failure-states"
+      ],
+      "system_ids": [
+        "cap-ai-automation-ot",
+        "sys-freight-logistics"
+      ]
+    },
+    {
+      "id": "s08-2",
+      "route_id": "the-system-steers",
+      "order": 2,
+      "kind": "first_failure",
+      "title": "One unexpected input stops the system",
+      "text": "In August 2023, processing one flight plan made both the main and backup flight-plan systems at UK air traffic control shut down within about 20 seconds. It was a combination of route points the system had not met before. No AI was involved.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nats-trigger"
+      ],
+      "system_ids": [
+        "sys-aviation"
+      ],
+      "figure": {
+        "kind": "network",
+        "layer": "uk-airports",
+        "caption": "Both the main and the backup flight-plan systems stopped, and flights across all UK airspace were restricted. Dots mark the UK's major airports for reference.",
+        "claim_ids": [
+          "c-nats-trigger",
+          "c-nats-restrictions"
+        ]
+      }
+    },
+    {
+      "id": "s08-3",
+      "route_id": "the-system-steers",
+      "order": 3,
+      "kind": "system",
+      "title": "Staff enter flight plans by hand, far more slowly",
+      "text": "With automatic processing gone, staff entered flight plans by hand: about 60 an hour instead of about 800. Flights across UK airspace had to be restricted.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nats-manual-rate",
+        "c-nats-restrictions"
+      ],
+      "system_ids": [
+        "sys-aviation"
+      ],
+      "figure": {
+        "kind": "bars",
+        "heading": "Flight plans processed per hour",
+        "rows": [
+          {
+            "value": 800,
+            "qualifier": "about",
+            "label": "Usual rate in a busy period"
+          },
+          {
+            "value": 60,
+            "qualifier": "about",
+            "label": "By hand, after the failure"
+          }
+        ],
+        "caption": "Under a tenth of normal capacity. Flights across UK airspace were restricted.",
+        "claim_ids": [
+          "c-nats-manual-rate",
+          "c-nats-restrictions"
+        ]
+      }
+    },
+    {
+      "id": "s08-4",
+      "route_id": "the-system-steers",
+      "order": 4,
+      "kind": "physical",
+      "title": "Flights are held and cancelled",
+      "text": "Over 700,000 passengers and others were affected, often for several days.",
+      "evidence_class": "observed",
+      "claim_ids": [
+        "c-nats-passengers"
+      ],
+      "system_ids": [
+        "sys-aviation"
+      ],
+      "figure": {
+        "kind": "count",
+        "icon": "person",
+        "unit": 10000,
+        "unit_label": "people",
+        "rows": [
+          {
+            "value": 700000,
+            "qualifier": "more than",
+            "label": "passengers and others affected, often for several days"
+          }
+        ],
+        "claim_ids": [
+          "c-nats-passengers"
+        ]
+      }
+    },
+    {
+      "id": "s08-5",
+      "route_id": "the-system-steers",
+      "order": 5,
+      "kind": "people",
+      "title": "The same could delay freight and food deliveries",
+      "text": "If an AI system routing lorries or trains for a large retailer failed the same way, or made the same mistake across its network, deliveries would be delayed faster than people could re-plan by hand, and shops would wait. No such failure in UK freight is documented.",
+      "evidence_class": "scenario_assumption",
+      "claim_ids": [],
+      "system_ids": [
+        "sys-freight-logistics"
+      ],
+      "transition_note": "The air traffic control failure happened, without AI. This last step moves to freight and is hypothetical."
+    }
+  ],
+  "headline_checks": [
+    {
+      "id": "smith-60-days-2026-12",
+      "date": "2026-12-10",
+      "watch": {
+        "days": 60,
+        "from": "2026-12-10",
+        "checked": "2026-12-14",
+        "happened": false,
+        "text": "No cut to water, food or power supplies to the public involving AI has been reported anywhere since 10 December 2026."
+      },
+      "headline": "Microsoft's president warns AI could disrupt food, water or power within 60 days",
+      "teaser": {
+        "text": "In December 2026, Microsoft's president told Fortune that an AI accident could disrupt water, food or power within 60 days.",
+        "claim_ids": [
+          "c-smith-60-days"
+        ]
+      },
+      "answer": {
+        "text": "Microsoft's president gave the 60 days in an interview with Fortune; his own blog post that week gives no timescale. UK officials judge an AI-powered ransomware attack on UK infrastructure highly likely by 2028. So far no cut to water, food or power involving AI has been documented anywhere.",
+        "claim_ids": [
+          "c-smith-60-days",
+          "c-smith-misuse",
+          "c-ncsc26-ransomware-cni"
+        ]
+      },
+      "said": {
+        "text": "Microsoft's president told Fortune that the most likely near-term AI accident is a cyber-based disruption of the water supply, the food chain or the power grid, and that it could happen in the next 60 days. His own policy blog says the bigger near-term risk is attackers misusing AI agents rather than AI going rogue.",
+        "claim_ids": [
+          "c-smith-60-days",
+          "c-smith-misuse"
+        ]
+      },
+      "officials": {
+        "text": "UK assessments point the same way over a longer period. The NCSC judges it highly likely that AI-powered malware will have been used in a ransomware attack on UK critical infrastructure by 2028, and says AI's offensive capability has taken a major step forward.",
+        "claim_ids": [
+          "c-ncsc26-ransomware-cni",
+          "c-ncsc-stepchange"
+        ]
+      },
+      "happened": {
+        "text": "No cyber attack is documented as cutting UK water or power. The closest UK case is food: the 2025 cyber attack on the Co-op, with no documented AI, left its shelves short of fresh food. Abroad, attackers cut power in Ukraine in 2015 and seized a US water pumping station in 2023, again without documented AI, and both were met by manual fallbacks. In the US, five agencies warned in August 2026 that attackers were using AI-made code against water, energy and food controllers; no disruption to the public is documented.",
+        "claim_ids": [
+          "c-coop-fresh",
+          "c-ukraine-intrusion",
+          "c-aliquippa-manual",
+          "c-eisac-ukraine-manual",
+          "c-us-plc-ai-scripts"
+        ]
+      },
+      "stopped": {
+        "text": "Operators can remove internet access that their systems don't need, patch within hours and keep ways to run things by hand; Microsoft itself asks governments to fund that work in energy and water. Households can join the Priority Services Register and write down 105, the number for reporting a power cut.",
+        "claim_ids": [
+          "c-ncsc-reduce-exposure",
+          "c-smith-resilience",
+          "c-nrr-prepare"
+        ]
+      },
+      "route_ids": [
+        "someone-gets-in",
+        "the-machine-acts"
+      ]
+    }
+  ],
+  "impacts": [
+    {
+      "reach": "power",
+      "title": "Power cuts",
+      "happened": {
+        "text": "In March 2025 a substation fire in west London cut power to 71,655 homes and businesses and closed Heathrow. More than 62,000 had power back by 08:30. In Ukraine in 2015, attackers cut power to about 225,000 customers, and crews restored it by hand after several hours. Neither case involved documented AI.",
+        "claim_ids": [
+          "c-nh-customers",
+          "c-nh-heathrow-closed",
+          "c-nh-restoration",
+          "c-ukraine-intrusion",
+          "c-eisac-ukraine-manual"
+        ]
+      },
+      "incident_ids": [
+        "inc-north-hyde-2025",
+        "inc-ukraine-2015"
+      ],
+      "you_can": [
+        {
+          "text": "If you or someone you care for is eligible, join the Priority Services Register with your energy supplier, your network operator and your water company, so they know to help you first in an outage. Each keeps its own list. You can sign up by phone or online; energy companies give their details on your bills.",
+          "claim_ids": [
+            "c-nrr-prepare",
+            "c-ofgem-psr-join",
+            "c-ccw-psr-join"
+          ],
+          "actions": [
+            {
+              "label": "How to join for energy (Ofgem)",
+              "source_id": "ofgem-psr-join"
+            },
+            {
+              "label": "How to join for water (CCW)",
+              "source_id": "ccw-priority-services"
+            }
+          ]
+        },
+        {
+          "text": "Write down 105, the number for reporting a power cut, on paper, with other numbers you would need.",
+          "claim_ids": [
+            "c-nrr-prepare"
+          ]
+        },
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ]
+    },
+    {
+      "reach": "water",
+      "title": "Water supply cuts",
+      "happened": {
+        "text": "No cyber attack is documented as cutting water in the UK. In the US in 2023, attackers took over a station that keeps up water pressure for two towns. Crews switched to manual control, and the water authority said there was no known risk to drinking water.",
+        "claim_ids": [
+          "c-aliquippa-takeover",
+          "c-aliquippa-manual",
+          "c-aliquippa-no-risk"
+        ]
+      },
+      "what_if": {
+        "text": "The UK's planning scenario imagines an attack on a water company in London that affects more than a million people. Bottled water and tankers would go first to people on the Priority Services Register, and full service could take months to return.",
+        "claim_ids": [
+          "c-nrr-water-london",
+          "c-nrr-water-priority",
+          "c-nrr-water-response"
+        ]
+      },
+      "incident_ids": [
+        "inc-aliquippa-2023"
+      ],
+      "you_can": [
+        {
+          "text": "If you or someone you care for is eligible, join the Priority Services Register with your energy supplier, your network operator and your water company, so they know to help you first in an outage. Each keeps its own list. You can sign up by phone or online; energy companies give their details on your bills.",
+          "claim_ids": [
+            "c-nrr-prepare",
+            "c-ofgem-psr-join",
+            "c-ccw-psr-join"
+          ],
+          "actions": [
+            {
+              "label": "How to join for energy (Ofgem)",
+              "source_id": "ofgem-psr-join"
+            },
+            {
+              "label": "How to join for water (CCW)",
+              "source_id": "ccw-priority-services"
+            }
+          ]
+        },
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ]
+    },
+    {
+      "reach": "food",
+      "title": "Food shortages in shops",
+      "happened": {
+        "text": "In 2025 a cyber attack on the Co-op cut how many deliveries it could make. Its stores ran short of fresh fruit, vegetables, meat and dairy, some received little or no fresh stock, and the Co-op sent stock first to its rural 'lifeline' stores. No AI was documented.",
+        "claim_ids": [
+          "c-coop-deliveries",
+          "c-coop-fresh",
+          "c-coop-shutdown"
+        ]
+      },
+      "incident_ids": [
+        "inc-coop-2025"
+      ],
+      "you_can": [
+        {
+          "text": "In an emergency, follow official sources: your council, the emergency services, and Emergency Alerts on your phone.",
+          "claim_ids": [
+            "c-nrr-official-info"
+          ]
+        }
+      ]
+    }
+  ]
+}

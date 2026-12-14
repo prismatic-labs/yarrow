@@ -1,0 +1,18 @@
+{"type":"FeatureCollection","yarrow":{"generated_by":"scripts/build-world.mjs","source":"natural-earth-airports","decimals":2},"features":[
+{"type":"Feature","properties":{"id":"BFS","name":"Belfast Int'l","type":"major","scalerank":5},"geometry":{"type":"Point","coordinates":[-6.22,54.66]}},
+{"type":"Feature","properties":{"id":"BHX","name":"Birmingham Int'l","type":"major","scalerank":6},"geometry":{"type":"Point","coordinates":[-1.73,52.45]}},
+{"type":"Feature","properties":{"id":"BRS","name":"Bristol Int'l","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-2.71,51.39]}},
+{"type":"Feature","properties":{"id":"CWL","name":"Cardiff","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-3.34,51.4]}},
+{"type":"Feature","properties":{"id":"EDI","name":"Edinburgh Int'l","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-3.36,55.95]}},
+{"type":"Feature","properties":{"id":"GLA","name":"Glasgow Int'l","type":"major","scalerank":4},"geometry":{"type":"Point","coordinates":[-4.43,55.86]}},
+{"type":"Feature","properties":{"id":"INV","name":"Inverness","type":"mid","scalerank":8},"geometry":{"type":"Point","coordinates":[-4.06,57.54]}},
+{"type":"Feature","properties":{"id":"KOI","name":"Kirkwall","type":"mid","scalerank":8},"geometry":{"type":"Point","coordinates":[-2.9,58.95]}},
+{"type":"Feature","properties":{"id":"LBA","name":"Leeds Bradford","type":"major","scalerank":7},"geometry":{"type":"Point","coordinates":[-1.66,53.87]}},
+{"type":"Feature","properties":{"id":"LGW","name":"London Gatwick","type":"major","scalerank":6},"geometry":{"type":"Point","coordinates":[-0.16,51.16]}},
+{"type":"Feature","properties":{"id":"LHR","name":"London Heathrow","type":"major","scalerank":2},"geometry":{"type":"Point","coordinates":[-0.45,51.47]}},
+{"type":"Feature","properties":{"id":"LPL","name":"Liverpool John Lennon","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-2.86,53.34]}},
+{"type":"Feature","properties":{"id":"LTN","name":"London Luton","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-0.38,51.88]}},
+{"type":"Feature","properties":{"id":"MAN","name":"Manchester Int'l","type":"major","scalerank":6},"geometry":{"type":"Point","coordinates":[-2.27,53.36]}},
+{"type":"Feature","properties":{"id":"NCL","name":"Newcastle Int'l","type":"major","scalerank":8},"geometry":{"type":"Point","coordinates":[-1.71,55.04]}},
+{"type":"Feature","properties":{"id":"PIK","name":"Glasgow Prestwick","type":"mid","scalerank":7},"geometry":{"type":"Point","coordinates":[-4.61,55.51]}}
+]}

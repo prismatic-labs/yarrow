@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import { entities, sourceById } from "../lib/data";
+
+const order = ["itl-scotland", "itl-north-east", "itl-north-west", "itl-yorkshire", "itl-northern-ireland", "itl-east-midlands", "itl-west-midlands", "itl-east", "itl-wales", "itl-south-west", "itl-london", "itl-south-east"];
+const regions = order.map((id) => entities.find((e) => e.id === id)!).filter(Boolean);
+const LEVEL: Record<string, string> = { meaningful: "Researched in detail", partial: "Partly researched", outstanding: "Not yet researched" };
+const dsit = sourceById.get("dsit-capacity-2024")!;
+const counts = { meaningful: 0, partial: 0, outstanding: 0 } as Record<string, number>;
+for (const r of regions) counts[String(r.attributes.coverage)]++;
+---
+<Base title="Research coverage · Yarrow" current="coverage" description="Where Prismatic Labs has detailed research, partial coverage and research still to do.">
+  <div class="page">
+    <span class="kicker">UK research coverage</span>
+    <h1>London first, then outwards</h1>
+    <p class="lede">
+      Yarrow starts where Prismatic Labs has the deepest research: London and the M25. Its risks and evidence apply across the UK, but its map and model only cover places where the underlying research exists. This page shows where that is.
+    </p>
+
+    <div class="cov-grid" role="list">
+      {regions.map((r) => (
+        <div class={`cov ${r.attributes.coverage}`} role="listitem">
+          <div class="cn">{r.name}</div>
+          <div class="cl">{LEVEL[String(r.attributes.coverage)]}</div>
+          <p>{String(r.attributes.coverage_note)}</p>
+          {r.attributes.dsit_colocation_it_mw != null ? (
+            <p class="mono" style="color:var(--ivory-2)">{Number(r.attributes.dsit_colocation_it_mw).toLocaleString("en-GB")} MW colocation IT (DSIT)</p>
+          ) : <p class="mono">Outside DSIT's Great Britain estimate</p>}
+        </div>
+      ))}
+    </div>
+    <p style="margin-top:16px;font-size:0.82rem" class="faint">
+      {counts.meaningful} region researched in detail, {counts.partial} partly, {counts.outstanding} not yet. Capacity figures: <a href={dsit.url} target="_blank" rel="noopener">{dsit.title}</a>, {dsit.publisher}: maximum rated IT load of colocation data centres, autumn 2024. Enterprise data centres are excluded.
+    </p>
+
+    <h2>What "researched" means</h2>
+    <p><strong style="color:var(--ivory);font-weight:500">In detail</strong>: the atlas includes area-level compute figures, local electricity baselines and a documented local incident.</p>
+    <p><strong style="color:var(--ivory);font-weight:500">Partly</strong>: some of the region falls inside an existing Prismatic dataset, or a separate Prismatic map covers it and has not been added here yet.</p>
+    <p><strong style="color:var(--ivory);font-weight:500">Not yet</strong>: only national figures apply. The risks still apply there; the map and model do not.</p>
+
+    <h2>Next in line</h2>
+    <p>The East of England holds the largest concentration of queued data-centre grid requests in Ofgem's December 2026 analysis, and Yorkshire and the Humber already has a Prismatic site map. Those are the natural next areas.</p>
+  </div>
+</Base>

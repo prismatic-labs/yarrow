@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prismatic-labs.github.io/yarrow/schema/v1/incidents.schema.json",
+  "title": "Yarrow incidents and evaluations",
+  "type": "object",
+  "required": [
+    "version",
+    "incidents"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "incidents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "record_type",
+          "event_date",
+          "date_precision",
+          "country",
+          "sector_ids",
+          "route_ids",
+          "what_failed_first",
+          "physical_effect",
+          "public_experience",
+          "fallback",
+          "ai_involvement",
+          "claim_ids",
+          "source_ids",
+          "limitations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "record_type": {
+            "enum": [
+              "incident",
+              "controlled_evaluation"
+            ]
+          },
+          "event_date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+          },
+          "date_precision": {
+            "enum": [
+              "day",
+              "month",
+              "year"
+            ]
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^([A-Z]{2}|GLOBAL)$"
+          },
+          "sector_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "route_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "what_failed_first": {
+            "type": "string"
+          },
+          "physical_effect": {
+            "type": "string"
+          },
+          "public_experience": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "note"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "documented",
+                  "partial",
+                  "not_documented",
+                  "varied",
+                  "not_applicable"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          },
+          "ai_involvement": {
+            "enum": [
+              "none_documented",
+              "assisted",
+              "largely_automated",
+              "not_established"
+            ]
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "limitations": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

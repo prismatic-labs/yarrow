@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+data/raw/*
+!data/raw/MANIFEST.json
+public/data/
+.DS_Store
+# Internal product notes stay on this machine only
+docs/

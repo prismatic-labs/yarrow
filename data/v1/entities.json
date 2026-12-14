@@ -1,0 +1,922 @@
+{
+  "version": "1.0.0",
+  "note": "Entities are systems, capabilities, regions and organisations. No entity is a single facility. Geometry is referenced, never embedded.",
+  "entities": [
+    {
+      "id": "sector-energy",
+      "type": "sector",
+      "name": "Energy",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-water",
+      "type": "sector",
+      "name": "Water",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-food",
+      "type": "sector",
+      "name": "Food",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-digital",
+      "type": "sector",
+      "name": "Digital and data",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-health",
+      "type": "sector",
+      "name": "Health",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-transport",
+      "type": "sector",
+      "name": "Transport",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sector-finance",
+      "type": "sector",
+      "name": "Finance",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sys-ot-control",
+      "type": "system",
+      "name": "Control systems at utilities (operational technology)",
+      "sector_ids": [
+        "sector-energy",
+        "sector-water"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "The computers and controllers that run pumps, valves and switches."
+      }
+    },
+    {
+      "id": "sys-electricity-transmission",
+      "type": "system",
+      "name": "Electricity transmission",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "region_ids": [
+        "region-gb"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "The high-voltage national grid."
+      }
+    },
+    {
+      "id": "sys-electricity-distribution",
+      "type": "system",
+      "name": "Electricity distribution",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "region_ids": [
+        "region-gb"
+      ],
+      "geometry_ref": "geo/dno.geojson",
+      "geometry_level": "licence_area",
+      "attributes": {
+        "plain": "The local networks that carry power to homes and businesses, run by distribution network operators (DNOs)."
+      }
+    },
+    {
+      "id": "sys-water-supply",
+      "type": "system",
+      "name": "Clean water supply",
+      "sector_ids": [
+        "sector-water"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "Treatment and pumping that keep taps running.",
+        "geometry_note": "No open boundary dataset of supply areas was found; supply is listed by local authority from the Drinking Water Inspectorate."
+      }
+    },
+    {
+      "id": "sys-wastewater",
+      "type": "system",
+      "name": "Wastewater",
+      "sector_ids": [
+        "sector-water"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "Sewers and sewage treatment.",
+        "geometry_note": "Wastewater areas differ from clean water supply areas and are not mapped in this version."
+      }
+    },
+    {
+      "id": "sys-food-retail",
+      "type": "system",
+      "name": "Food retail and distribution",
+      "sector_ids": [
+        "sector-food"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "Ordering, depots, lorries and shops.",
+        "geometry_note": "Food has no map layer in this version. It is covered through the risks and the evidence."
+      }
+    },
+    {
+      "id": "sys-business-it",
+      "type": "system",
+      "name": "Business and ordering systems",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "The IT an organisation uses to order, schedule and pay."
+      }
+    },
+    {
+      "id": "sys-shared-software",
+      "type": "system",
+      "name": "Shared software and cloud services",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "Software and platforms that many unrelated organisations use at once."
+      }
+    },
+    {
+      "id": "sys-ai-services",
+      "type": "system",
+      "name": "AI models and services",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "AI models offered by a small number of providers, often through the cloud."
+      }
+    },
+    {
+      "id": "sys-dc-compute",
+      "type": "system",
+      "name": "Data-centre compute",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json",
+      "geometry_level": "aggregate_group",
+      "attributes": {
+        "plain": "Buildings full of servers. Some of this capacity runs AI; the share is not published for London.",
+        "label_rule": "Always 'data-centre compute', never 'AI compute', unless a source separates the two."
+      }
+    },
+    {
+      "id": "sys-primary-care-it",
+      "type": "system",
+      "name": "GP practice systems",
+      "sector_ids": [
+        "sector-health"
+      ],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "Appointment and patient record systems used by GP surgeries."
+      }
+    },
+    {
+      "id": "sys-hospitals",
+      "type": "system",
+      "name": "Hospitals and GP surgeries",
+      "sector_ids": [
+        "sector-health"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sys-aviation",
+      "type": "system",
+      "name": "Airport operations",
+      "sector_ids": [
+        "sector-transport"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sys-telecoms",
+      "type": "system",
+      "name": "Mobile and internet networks",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "sys-incident-response",
+      "type": "system",
+      "name": "Incident response and public messages",
+      "sector_ids": [
+        "sector-energy",
+        "sector-water"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "How control rooms, contractors, emergency partners and the public share instructions during an outage."
+      }
+    },
+    {
+      "id": "cap-ai-cyber",
+      "type": "capability",
+      "name": "AI applied to cyber intrusion",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "cap-ai-agents",
+      "type": "capability",
+      "name": "AI agents acting over many steps",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "cap-synthetic-media",
+      "type": "capability",
+      "name": "AI-generated voices, faces and messages",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "cap-ai-automation-ot",
+      "type": "capability",
+      "name": "AI in the running of physical systems",
+      "sector_ids": [
+        "sector-energy",
+        "sector-water"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "cap-ai-demand",
+      "type": "capability",
+      "name": "AI workloads' demand for compute",
+      "sector_ids": [
+        "sector-digital",
+        "sector-energy"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {}
+    },
+    {
+      "id": "region-uk",
+      "type": "region",
+      "name": "United Kingdom",
+      "sector_ids": [],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "uk",
+      "attributes": {}
+    },
+    {
+      "id": "region-gb",
+      "type": "region",
+      "name": "Great Britain",
+      "sector_ids": [],
+      "region_ids": [
+        "region-uk"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "uk",
+      "attributes": {}
+    },
+    {
+      "id": "region-england",
+      "type": "region",
+      "name": "England",
+      "sector_ids": [],
+      "region_ids": [
+        "region-uk"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "uk",
+      "attributes": {}
+    },
+    {
+      "id": "region-greater-london",
+      "type": "region",
+      "name": "Greater London",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": "geo/london.geojson#greater-london",
+      "geometry_level": "region",
+      "attributes": {}
+    },
+    {
+      "id": "region-study-area",
+      "type": "region",
+      "name": "London and the M25",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": "geo/areas.geojson",
+      "geometry_level": "region",
+      "attributes": {
+        "plain": "The 33 London boroughs and the authorities around the M25 where Prismatic has site-level research."
+      }
+    },
+    {
+      "id": "region-hillingdon",
+      "type": "region",
+      "name": "London Borough of Hillingdon",
+      "sector_ids": [],
+      "region_ids": [
+        "region-greater-london",
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/areas.geojson#E09000017",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E09000017",
+        "water_supply_listed": [
+          "org-affinity-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-affinity",
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-ealing",
+      "type": "region",
+      "name": "London Borough of Ealing",
+      "sector_ids": [],
+      "region_ids": [
+        "region-greater-london",
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/areas.geojson#E09000009",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E09000009",
+        "water_supply_listed": [
+          "org-affinity-water",
+          "org-thames-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-affinity",
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-hounslow",
+      "type": "region",
+      "name": "London Borough of Hounslow",
+      "sector_ids": [],
+      "region_ids": [
+        "region-greater-london",
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/areas.geojson#E09000018",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E09000018",
+        "water_supply_listed": [
+          "org-thames-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-slough",
+      "type": "region",
+      "name": "Slough",
+      "sector_ids": [],
+      "region_ids": [
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/areas.geojson#E06000039",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E06000039",
+        "water_supply_listed": [
+          "org-thames-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-buckinghamshire",
+      "type": "region",
+      "name": "Buckinghamshire",
+      "sector_ids": [],
+      "region_ids": [
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/areas.geojson#E06000060",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E06000060",
+        "water_supply_listed": [
+          "org-affinity-water",
+          "org-thames-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-affinity",
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-harrow",
+      "type": "region",
+      "name": "London Borough of Harrow",
+      "sector_ids": [],
+      "region_ids": [
+        "region-greater-london"
+      ],
+      "geometry_ref": "geo/areas.geojson#E09000015",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E09000015",
+        "water_supply_listed": [
+          "org-affinity-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-affinity",
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "region-brent",
+      "type": "region",
+      "name": "London Borough of Brent",
+      "sector_ids": [],
+      "region_ids": [
+        "region-greater-london"
+      ],
+      "geometry_ref": "geo/areas.geojson#E09000005",
+      "geometry_level": "local_authority",
+      "attributes": {
+        "la_code": "E09000005",
+        "water_supply_listed": [
+          "org-affinity-water",
+          "org-thames-water"
+        ],
+        "water_claim_ids": [
+          "c-dwi-affinity",
+          "c-dwi-thames"
+        ]
+      }
+    },
+    {
+      "id": "corridor-west",
+      "type": "region",
+      "name": "West: Slough, Heathrow and Park Royal",
+      "sector_ids": [],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json#west",
+      "geometry_level": "aggregate_group",
+      "attributes": {}
+    },
+    {
+      "id": "corridor-east",
+      "type": "region",
+      "name": "East: Docklands and the Thames estuary",
+      "sector_ids": [],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json#east",
+      "geometry_level": "aggregate_group",
+      "attributes": {}
+    },
+    {
+      "id": "corridor-north",
+      "type": "region",
+      "name": "North fringe: Hertfordshire and Essex",
+      "sector_ids": [],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json#north",
+      "geometry_level": "aggregate_group",
+      "attributes": {}
+    },
+    {
+      "id": "corridor-south",
+      "type": "region",
+      "name": "South fringe",
+      "sector_ids": [],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json#south",
+      "geometry_level": "aggregate_group",
+      "attributes": {}
+    },
+    {
+      "id": "corridor-inner",
+      "type": "region",
+      "name": "Inner London",
+      "sector_ids": [],
+      "region_ids": [
+        "region-study-area"
+      ],
+      "geometry_ref": "derived/compute-areas.json#inner",
+      "geometry_level": "aggregate_group",
+      "attributes": {}
+    },
+    {
+      "id": "org-ssen-distribution",
+      "type": "organisation",
+      "name": "SSEN Distribution",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "region_ids": [
+        "corridor-west"
+      ],
+      "geometry_ref": "geo/dno.geojson#ssen-southern",
+      "geometry_level": "licence_area",
+      "attributes": {
+        "role": "Distribution network operator (Southern England licence area)"
+      }
+    },
+    {
+      "id": "org-ukpn",
+      "type": "organisation",
+      "name": "UK Power Networks",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "region_ids": [
+        "region-greater-london"
+      ],
+      "geometry_ref": "geo/dno.geojson#ukpn-london",
+      "geometry_level": "licence_area",
+      "attributes": {
+        "role": "Distribution network operator (London, Eastern and South Eastern licence areas)"
+      }
+    },
+    {
+      "id": "org-affinity-water",
+      "type": "organisation",
+      "name": "Affinity Water",
+      "sector_ids": [
+        "sector-water"
+      ],
+      "region_ids": [
+        "corridor-west"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "role": "Water supply company (clean water only)"
+      }
+    },
+    {
+      "id": "org-thames-water",
+      "type": "organisation",
+      "name": "Thames Water",
+      "sector_ids": [
+        "sector-water"
+      ],
+      "region_ids": [
+        "region-greater-london"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "role": "Water and wastewater company"
+      }
+    },
+    {
+      "id": "itl-london",
+      "type": "region",
+      "name": "London",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLI",
+        "coverage": "meaningful",
+        "coverage_note": "The London Compute Ring supplies aggregate capacity figures. Local electricity records and the North Hyde incident supply additional evidence for London.",
+        "dsit_colocation_it_mw": 1048,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-south-east",
+      "type": "region",
+      "name": "South East",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLJ",
+        "coverage": "partial",
+        "coverage_note": "Partial: the M25 fringe (Slough, Buckinghamshire, Crawley, Woking) is in the London Compute Ring. The rest of the region is not yet researched.",
+        "dsit_colocation_it_mw": 128,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-east",
+      "type": "region",
+      "name": "East of England",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLH",
+        "coverage": "partial",
+        "coverage_note": "Partial: the M25 fringe in Hertfordshire and Essex is in the London Compute Ring. Ofgem reports the largest concentration of queued data-centre capacity here; Yarrow has not yet researched the rest of the region.",
+        "dsit_colocation_it_mw": 44,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-yorkshire",
+      "type": "region",
+      "name": "Yorkshire and the Humber",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLE",
+        "coverage": "partial",
+        "coverage_note": "Partial: the Yorkshire Compute Belt holds 11 site dossiers (December 2026). Not yet connected to Yarrow's risks.",
+        "dsit_colocation_it_mw": 16,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-north-east",
+      "type": "region",
+      "name": "North East",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLC",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding. Teesside sites appear in the Yorkshire Compute Belt's wider area but are not researched for Yarrow.",
+        "dsit_colocation_it_mw": 17,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-north-west",
+      "type": "region",
+      "name": "North West",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLD",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding.",
+        "dsit_colocation_it_mw": 52,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-east-midlands",
+      "type": "region",
+      "name": "East Midlands",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLF",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding.",
+        "dsit_colocation_it_mw": 9,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-west-midlands",
+      "type": "region",
+      "name": "West Midlands",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLG",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding.",
+        "dsit_colocation_it_mw": 15,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-south-west",
+      "type": "region",
+      "name": "South West",
+      "sector_ids": [],
+      "region_ids": [
+        "region-england"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLK",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding.",
+        "dsit_colocation_it_mw": 53,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-wales",
+      "type": "region",
+      "name": "Wales",
+      "sector_ids": [],
+      "region_ids": [
+        "region-uk"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLL",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding.",
+        "dsit_colocation_it_mw": 154,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-scotland",
+      "type": "region",
+      "name": "Scotland",
+      "sector_ids": [],
+      "region_ids": [
+        "region-uk"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLM",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding. Ofgem reports substantial queued data-centre capacity here.",
+        "dsit_colocation_it_mw": 30,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "itl-northern-ireland",
+      "type": "region",
+      "name": "Northern Ireland",
+      "sector_ids": [],
+      "region_ids": [
+        "region-uk"
+      ],
+      "geometry_ref": null,
+      "geometry_level": "region",
+      "attributes": {
+        "itl1": "TLN",
+        "coverage": "outstanding",
+        "coverage_note": "Outstanding. Northern Ireland's grid is separate from Great Britain's and outside Ofgem's queue analysis.",
+        "dsit_colocation_it_mw": null,
+        "dsit_source_id": "dsit-capacity-2024"
+      }
+    },
+    {
+      "id": "sys-freight-logistics",
+      "type": "system",
+      "name": "Freight and logistics networks",
+      "sector_ids": [
+        "sector-transport",
+        "sector-food"
+      ],
+      "region_ids": [],
+      "geometry_ref": null,
+      "geometry_level": "none",
+      "attributes": {
+        "plain": "The lorries, trains, depots and planning systems that move goods, including food, to shops."
+      }
+    }
+  ]
+}

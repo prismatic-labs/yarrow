@@ -1,0 +1,68 @@
+---
+import "../styles/global.css";
+import { withBase } from "../lib/format";
+
+interface Props {
+  title: string;
+  description?: string;
+  current?: "atlas" | "evidence" | "coverage" | "method";
+}
+const { title, description = "Eight ways AI could affect the power, water and food people depend on, with the evidence for every step. UK, London first.", current = "atlas" } = Astro.props;
+// Link previews: absolute URLs, so a shared link shows the title, description and card image.
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(withBase("og.png"), Astro.site).href;
+const nav = [
+  { id: "atlas", label: "Risks", href: withBase("") },
+  { id: "evidence", label: "Evidence", href: withBase("evidence/") },
+  { id: "coverage", label: "Coverage", href: withBase("coverage/") },
+  { id: "method", label: "Method", href: withBase("method/") },
+];
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#070d18" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yarrow" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yarrow: how could AI disrupt the power, water and food people depend on? Eight risks, with the evidence for every step. Beta." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href={withBase("favicon.svg")} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href={withBase("")} aria-label="Yarrow, home">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g fill="none" stroke="#93bb9e" stroke-width="1.2" stroke-linecap="round">
+            <path d="M12 22V12" /><path d="M12 12L6.5 7.5" /><path d="M12 12L17.5 7.5" /><path d="M12 12L12 6" /><path d="M12 15L4 10" /><path d="M12 15L20 10" />
+          </g>
+          <g fill="#ece7dc"><circle cx="6.5" cy="7" r="1.5" /><circle cx="12" cy="5.5" r="1.5" /><circle cx="17.5" cy="7" r="1.5" /><circle cx="4" cy="9.6" r="1.2" /><circle cx="20" cy="9.6" r="1.2" /></g>
+        </svg>
+        <span>YARROW</span>
+      </a>
+      <a class="beta-pill" href={withBase("method/")} title="Yarrow is in beta: wording and figures may change">Beta</a>
+      <nav class="site-nav" aria-label="Main">
+        {nav.map((n) => <a href={n.href} class={n.id === "atlas" ? "nav-home" : undefined} aria-current={current === n.id ? "page" : undefined}>{n.label}</a>)}
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <span><b class="beta-note">Beta, December 2026.</b> Wording and figures may still change. Spotted a mistake? <a href="https://github.com/prismatic-labs/yarrow/issues" target="_blank" rel="noopener">Tell us on GitHub</a>.</span>
+      <span>Yarrow is open research by <a href="https://prismaticlabs.ai" target="_blank" rel="noopener">Prismatic Labs</a>. Public sources only.</span>
+      <span><a href={withBase("method/")}>How Yarrow works</a> · <a href={withBase("data/v1/routes.json")}>Data</a></span>
+    </footer>
+  </body>
+</html>

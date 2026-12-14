@@ -1,0 +1,76 @@
+---
+import Base from "../layouts/Base.astro";
+import Precedents from "../components/Precedents";
+import { incidents, sources, claims, routes } from "../lib/data";
+import { AI_INVOLVEMENT, formatDate, withBase } from "../lib/format";
+
+const routeTitle = new Map(routes.map((r) => [r.id, `${r.number} ${r.title}`]));
+const cites = new Map<string, number>();
+for (const c of claims) for (const s of c.source_ids) cites.set(s, (cites.get(s) ?? 0) + 1);
+
+const TYPE_LABEL: Record<string, string> = {
+  official_report: "Official reports",
+  official_assessment: "Official assessments",
+  official_scenario: "Official scenarios",
+  regulator: "Regulators",
+  government_guidance: "Government guidance",
+  controlled_evaluation: "Controlled evaluations",
+  technical_report: "Technical reports",
+  company_statement: "Company statements",
+  news: "News reporting",
+  prismatic_research: "Prismatic Labs research",
+  dataset: "Datasets",
+  peer_reviewed: "Peer-reviewed",
+};
+const order = Object.keys(TYPE_LABEL);
+const grouped = order
+  .map((t) => ({ t, list: sources.filter((s) => s.source_type === t).sort((a, b) => (b.published ?? "").localeCompare(a.published ?? "")) }))
+  .filter((g) => g.list.length);
+const sorted = [...incidents].sort((a, b) => a.event_date.localeCompare(b.event_date));
+---
+<Base title="Evidence · Yarrow" current="evidence" description="The incidents, evaluations and sources behind Yarrow's eight risks.">
+  <div class="page">
+    <span class="kicker">Evidence library</span>
+    <h1>What already happened, and what it shows</h1>
+    <p class="lede">
+      Each incident is a full record with its own sources. Most of them involved no AI at all: they show what already happens when a system fails, so the risks can show what AI might change. Each record says whether AI played a part: without AI, with AI, done by AI, or maybe with AI.
+    </p>
+
+    <h2>Incidents and evaluations</h2>
+    <table>
+      <thead><tr><th>Date</th><th>Record</th><th>AI involvement</th><th>Risks</th></tr></thead>
+      <tbody>
+        {sorted.map((i) => (
+          <tr>
+            <td class="mono">{formatDate(i.event_date, i.date_precision)}</td>
+            <td><a href={`#p-${i.id}`}>{i.title}</a>{i.record_type === "controlled_evaluation" ? " (controlled test)" : ""}</td>
+            <td>{AI_INVOLVEMENT[i.ai_involvement]}</td>
+            <td>{i.route_ids.map((r) => <a href={withBase(`risks/${r}/`)} style="display:block">{routeTitle.get(r)}</a>)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <div style="margin-top:28px">
+      <Precedents incidents={sorted} />
+    </div>
+
+    <h2>Sources ({sources.length})</h2>
+    <p>Every source was opened and read on its retrieval date. Where a publisher refused automated reading, the record names the copy that was read. A source's URL appears once in the data; claims point to it by id.</p>
+    {grouped.map((g) => (
+      <>
+        <h3>{TYPE_LABEL[g.t]}</h3>
+        <table>
+          <tbody>
+            {g.list.map((s) => (
+              <tr id={`src-${s.id}`}>
+                <td style="width:62%"><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a><div class="faint" style="font-size:0.78rem;margin-top:2px">{s.publisher}{s.method_note ? `. ${s.method_note}` : ""}</div></td>
+                <td class="mono" style="white-space:nowrap">{formatDate(s.published)}</td>
+                <td class="faint" style="font-size:0.78rem">{cites.get(s.id) ?? 0} {cites.get(s.id) === 1 ? "claim" : "claims"}<br />{s.licence}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </>
+    ))}
+  </div>
+</Base>

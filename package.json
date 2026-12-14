@@ -1,0 +1,41 @@
+{
+  "name": "yarrow",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Yarrow: how AI could reach the power, water and food people depend on. A route-based atlas, London first.",
+  "scripts": {
+    "dev": "npm run sync:data && astro dev",
+    "build": "npm run validate:data && npm run sync:data && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "test": "vitest run",
+    "check": "astro check",
+    "validate:data": "node scripts/validate-data.mjs",
+    "sync:data": "node scripts/sync-public-data.mjs",
+    "build:geo": "node scripts/build-geo.mjs",
+    "derive:compute": "node scripts/derive-compute.mjs",
+    "clock": "node scripts/clock.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "@fontsource/ibm-plex-sans": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.10",
+    "astro": "^7.0.9",
+    "lucide-react": "^1.91.0",
+    "maplibre-gl": "^5.24.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.9",
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "ajv": "^8.20.0",
+    "mapshaper": "^0.6.113",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.10"
+  }
+}

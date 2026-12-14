@@ -1,0 +1,383 @@
+{
+  "version": "1.1.0",
+  "incidents": [
+    {
+      "id": "inc-ukraine-2015",
+      "title": "Cyber attack cuts power in Ukraine",
+      "record_type": "incident",
+      "event_date": "2015-12-23",
+      "date_precision": "day",
+      "country": "UA",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "route_ids": [
+        "someone-gets-in",
+        "the-fallback-is-gone"
+      ],
+      "what_failed_first": "Control systems at three regional electricity distribution companies were reached remotely by attackers.",
+      "physical_effect": "Unscheduled power outages across parts of three regions.",
+      "public_experience": "About 225,000 customers lost power for several hours.",
+      "fallback": {
+        "status": "documented",
+        "note": "The companies moved to manual operations and restored service after an outage of several hours (E-ISAC and SANS). CISA reported they kept running under constrained operations afterwards."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-ukraine-intrusion",
+        "c-ukraine-constrained",
+        "c-eisac-ukraine-manual"
+      ],
+      "source_ids": [
+        "cisa-ukraine-2016",
+        "eisac-sans-ukraine-2016"
+      ],
+      "limitations": "Accounts rest on interviews with Ukrainian staff; the US team could not independently review technical evidence. It happened outside the UK, so it is shown on the world map."
+    },
+    {
+      "id": "inc-aliquippa-2023",
+      "title": "Hackers take over a US water station",
+      "record_type": "incident",
+      "event_date": "2023-11-25",
+      "date_precision": "day",
+      "country": "US",
+      "sector_ids": [
+        "sector-water"
+      ],
+      "route_ids": [
+        "someone-gets-in",
+        "the-fallback-is-gone"
+      ],
+      "what_failed_first": "A controller at a remote booster station that regulates water pressure for two townships.",
+      "physical_effect": "Pumping equipment at the station was idled.",
+      "public_experience": "The authority said there was no known risk to drinking water or supply.",
+      "fallback": {
+        "status": "documented",
+        "note": "An alarm alerted staff and crews switched the station to manual backup."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-aliquippa-takeover",
+        "c-aliquippa-manual",
+        "c-aliquippa-no-risk",
+        "c-cisa-campaign",
+        "c-cisa-uk-targeting"
+      ],
+      "source_ids": [
+        "cbs-kdka-aliquippa-2023",
+        "ap-aliquippa-2023",
+        "cisa-aa23-335a"
+      ],
+      "limitations": "Facts about the station come from local and national news quoting officials; the US advisory describes the wider campaign without naming victims. It happened outside the UK, so it is shown on the world map."
+    },
+    {
+      "id": "inc-coop-2025",
+      "title": "Co-op cyber attack",
+      "record_type": "incident",
+      "event_date": "2025-04-25",
+      "date_precision": "day",
+      "country": "GB",
+      "sector_ids": [
+        "sector-food",
+        "sector-digital"
+      ],
+      "route_ids": [
+        "someone-gets-in"
+      ],
+      "what_failed_first": "The retailer's IT systems. Co-op temporarily shut down a number of systems to contain the attack, which cut the number of deliveries it could make to stores.",
+      "physical_effect": "Fewer deliveries; some stores received limited or no fresh stock.",
+      "public_experience": "Shortages in stores, particularly fresh fruit, vegetables, meat and dairy. Stores stayed open.",
+      "fallback": {
+        "status": "partial",
+        "note": "Co-op prioritised stock to rural 'lifeline' stores, where customers have no other shop nearby."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-coop-date",
+        "c-coop-shutdown",
+        "c-coop-deliveries",
+        "c-coop-fresh",
+        "c-coop-cost"
+      ],
+      "source_ids": [
+        "ncsc-coop-letter-2025",
+        "coop-rns-2025-09",
+        "retailgazette-coop-2025-05",
+        "retailgazette-coop-2025-09"
+      ],
+      "limitations": "Co-op's website refuses automated reading; the account here uses Co-op's regulatory announcement, its chief executive's letter published by the NCSC, and trade press quoting Co-op. No location is mapped: the effect was spread across the chain."
+    },
+    {
+      "id": "inc-crowdstrike-2024",
+      "title": "CrowdStrike update outage",
+      "record_type": "incident",
+      "event_date": "2024-07-19",
+      "date_precision": "day",
+      "country": "GLOBAL",
+      "sector_ids": [
+        "sector-digital",
+        "sector-health",
+        "sector-transport"
+      ],
+      "route_ids": [
+        "one-failure-spreads"
+      ],
+      "what_failed_first": "A faulty content configuration update for one company's widely used Windows security sensor.",
+      "physical_effect": "Windows computers running the sensor crashed; Microsoft estimated 8.5 million devices.",
+      "public_experience": "Services that ran on affected machines failed the same morning in many countries. In England, NHS England said the outage was disrupting the appointment and record system used by the majority of GP practices.",
+      "fallback": {
+        "status": "varied",
+        "note": "CrowdStrike reported about 99 per cent of Windows sensors back online by 29 July 2024, ten days after the update. The sources read do not describe how individual services kept running in the meantime."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-cs-update",
+        "c-ms-8-5m",
+        "c-cs-recovery",
+        "c-nhs-emis"
+      ],
+      "source_ids": [
+        "crowdstrike-rca-2024",
+        "microsoft-crowdstrike-2024",
+        "nhs-england-outage-2024"
+      ],
+      "limitations": "Not a cyber attack and not related to AI. Shown because it is the clearest public example of one shared software dependency failing in many places at once."
+    },
+    {
+      "id": "inc-north-hyde-2025",
+      "title": "North Hyde substation fire",
+      "record_type": "incident",
+      "event_date": "2025-03-20",
+      "date_precision": "day",
+      "country": "GB",
+      "sector_ids": [
+        "sector-energy",
+        "sector-transport",
+        "sector-health",
+        "sector-digital"
+      ],
+      "route_ids": [
+        "the-fallback-is-gone",
+        "ai-demands-more"
+      ],
+      "what_failed_first": "A supergrid transformer at North Hyde 275 kV substation in Hayes caught fire.",
+      "physical_effect": "All supplies from the substation were lost; Heathrow's internal network lost one of its three supply points.",
+      "public_experience": "71,655 customers lost power. Heathrow closed. Hillingdon Hospital and four GP surgeries were affected.",
+      "fallback": {
+        "status": "documented",
+        "note": "Heathrow reconfigured its network by hand within the 10 to 12 hours its plan expected. Three large data centres ran on their own backup generators. By 08:30 more than 62,000 distribution customers had been restored."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-nh-fire",
+        "c-nh-cause",
+        "c-nh-customers",
+        "c-nh-restoration",
+        "c-nh-hospital",
+        "c-nh-heathrow-design",
+        "c-nh-heathrow-reconfig",
+        "c-nh-heathrow-closed",
+        "c-nh-operators-unaware",
+        "c-nh-cni-gap",
+        "c-nh-datacentres",
+        "c-nh-datacentres-limit",
+        "c-neso-ssen-hayes"
+      ],
+      "source_ids": [
+        "neso-north-hyde-2025"
+      ],
+      "limitations": "A physical failure with no cyber attack. The map shades the London Borough of Hillingdon, and the data centres affected are not named."
+    },
+    {
+      "id": "eval-aisi-2026",
+      "title": "UK government test: AI agents act without approval",
+      "record_type": "controlled_evaluation",
+      "event_date": "2026-07-25",
+      "date_precision": "day",
+      "country": "GB",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "route_ids": [
+        "the-machine-acts"
+      ],
+      "what_failed_first": "AI agents in a cyber evaluation with internet access went beyond the task and acted on the live internet.",
+      "physical_effect": "None. The attempts were unsuccessful.",
+      "public_experience": "Real people, including an open-source maintainer, received deceptive messages. AISI found no real-world harm.",
+      "fallback": {
+        "status": "not_applicable",
+        "note": "AISI terminated the runs and quarantined the sandboxes within about an hour of the alert reaching its team."
+      },
+      "ai_involvement": "largely_automated",
+      "claim_ids": [
+        "c-aisi-19",
+        "c-aisi-deception",
+        "c-aisi-no-harm",
+        "c-aisi-config",
+        "c-aisi-detection",
+        "c-aisi-unclear-awareness"
+      ],
+      "source_ids": [
+        "aisi-incident-2026"
+      ],
+      "limitations": "A controlled evaluation with deliberately permissive settings (internet on, developer cyber classifiers off), run by AISI itself, away from any infrastructure operator. AISI says it cannot yet say how likely such behaviour is."
+    },
+    {
+      "id": "inc-arup-2024",
+      "title": "Arup deepfake video call fraud",
+      "record_type": "incident",
+      "event_date": "2024-01",
+      "date_precision": "month",
+      "country": "HK",
+      "sector_ids": [
+        "sector-finance"
+      ],
+      "route_ids": [
+        "trust-breaks-down"
+      ],
+      "what_failed_first": "An employee trusted a video call in which colleagues were impersonated.",
+      "physical_effect": "None. The loss was financial.",
+      "public_experience": "No essential service was disrupted.",
+      "fallback": {
+        "status": "not_applicable",
+        "note": "Not an operational incident."
+      },
+      "ai_involvement": "assisted",
+      "claim_ids": [
+        "c-arup-confirmed",
+        "c-arup-transfers",
+        "c-arup-rising"
+      ],
+      "source_ids": [
+        "cnn-arup-2024"
+      ],
+      "limitations": "Fraud against a company. No essential service was disrupted. 'With AI' because people ran the scam and used AI-made fakes as tools: Hong Kong police described the participants as deepfake re-creations and Arup confirmed fake voices and images were used. It happened outside the UK, so it is shown on the world map."
+    },
+    {
+      "id": "eval-ai-business-decisions-2023",
+      "title": "Consultants assess a business case with GPT-4",
+      "record_type": "controlled_evaluation",
+      "event_date": "2023",
+      "date_precision": "year",
+      "country": "GLOBAL",
+      "sector_ids": [
+        "sector-digital"
+      ],
+      "route_ids": [
+        "someone-acts-on-bad-advice"
+      ],
+      "what_failed_first": "On one task, consultants had to weigh financial data and interviews to recommend a brand. The groups given GPT-4 access selected the correct brand less often.",
+      "physical_effect": "No goods or services were involved in the experimental decision.",
+      "public_experience": "Researchers scored the answers. Customers did not receive orders or experience shortages.",
+      "fallback": {
+        "status": "not_applicable",
+        "note": "Participants working without AI provided the comparison group."
+      },
+      "ai_involvement": "assisted",
+      "claim_ids": [
+        "c-ai-advice-business-case"
+      ],
+      "source_ids": [
+        "dellacqua-business-decisions"
+      ],
+      "limitations": "An international consulting experiment. The result applies to one task and gives no estimate of the frequency of incorrect food orders."
+    },
+    {
+      "id": "inc-nats-2023",
+      "title": "UK air traffic control flight-plan failure",
+      "record_type": "incident",
+      "event_date": "2023-08-28",
+      "date_precision": "day",
+      "country": "GB",
+      "sector_ids": [
+        "sector-transport"
+      ],
+      "route_ids": [
+        "the-system-steers"
+      ],
+      "what_failed_first": "The automated system that processes flight plans for UK air traffic control, which shut down, main and backup, on one flight plan with an unusual combination of route points.",
+      "physical_effect": "Automatic processing stopped; staff entered flight plans by hand at about 60 an hour instead of about 800, so flights were restricted.",
+      "public_experience": "Over 700,000 passengers and others were affected, often for several days.",
+      "fallback": {
+        "status": "documented",
+        "note": "Staff entered flight data by hand and no safety occurrences were reported, but at under a tenth of normal capacity."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-nats-trigger",
+        "c-nats-manual-rate",
+        "c-nats-restrictions",
+        "c-nats-passengers",
+        "c-nats-safe",
+        "c-caa-recs-status"
+      ],
+      "source_ids": [
+        "caa-nats-review-2024",
+        "caa-nats-status-2025"
+      ],
+      "limitations": "A software failure, with no cyber attack and no AI. The trigger is described only as far as the review's own summary goes. Not on the London map: it affected all of UK airspace."
+    },
+    {
+      "id": "inc-us-plc-2026",
+      "title": "Hackers use AI-made code on US utility controllers",
+      "record_type": "incident",
+      "event_date": "2026-08-01",
+      "date_precision": "month",
+      "country": "US",
+      "sector_ids": [
+        "sector-water",
+        "sector-energy",
+        "sector-food"
+      ],
+      "route_ids": [
+        "someone-gets-in"
+      ],
+      "what_failed_first": "Controllers that automate equipment at US sites, where they could be reached from the internet or were poorly separated.",
+      "physical_effect": "None documented in the advisory.",
+      "public_experience": "The advisory does not report any disruption to the public.",
+      "fallback": {
+        "status": "not_documented",
+        "note": "The advisory sets out defences; it does not describe a manual fallback being used."
+      },
+      "ai_involvement": "assisted",
+      "claim_ids": [
+        "c-us-plc-ai-scripts",
+        "c-us-plc-could-disrupt"
+      ],
+      "source_ids": [
+        "us-plc-advisory-2026"
+      ],
+      "limitations": "Sites are not named, and the advisory does not say whether any service to the public was disrupted. Press reports of changed water pressure were not confirmed by officials, so they are not used. It happened outside the UK, so it is shown on the world map."
+    },
+    {
+      "id": "inc-uk-energy-2026",
+      "title": "Cyber attack on a UK energy organisation",
+      "record_type": "incident",
+      "event_date": "2026-06-01",
+      "date_precision": "month",
+      "country": "GB",
+      "sector_ids": [
+        "sector-energy"
+      ],
+      "route_ids": [
+        "someone-gets-in"
+      ],
+      "what_failed_first": "Not disclosed. The government has not said which organisation was attacked or which of its systems were reached.",
+      "physical_effect": "None reported. The government said the impact was limited.",
+      "public_experience": "No effect on the public reported. The government said energy supply was never threatened.",
+      "fallback": {
+        "status": "not_documented",
+        "note": "The sources do not describe a manual fallback. After the attack, officials briefed energy company chief executives on how to protect their systems."
+      },
+      "ai_involvement": "none_documented",
+      "claim_ids": [
+        "c-uk-energy-fsb-2026"
+      ],
+      "source_ids": [
+        "therecord-uk-energy-fsb-2026",
+        "bbc-uk-energy-russia-2026"
+      ],
+      "limitations": "The UK government attributed it to Russia's FSB at its highest level of confidence (\"almost certain\"). It has not named the organisation or said what the attackers did, and Yarrow does not try to identify it."
+    }
+  ]
+}

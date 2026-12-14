@@ -1,0 +1,8 @@
+---
+import Base from "../layouts/Base.astro";
+import Atlas from "../components/Atlas";
+import { atlasData } from "../lib/data";
+---
+<Base title="Yarrow · How could AI disrupt the power, water and food people depend on?">
+  <Atlas client:load data={atlasData} initialRouteId={null} />
+</Base>

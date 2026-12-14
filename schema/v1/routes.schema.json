@@ -1,0 +1,1227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prismatic-labs.github.io/yarrow/schema/v1/routes.schema.json",
+  "title": "Yarrow routes",
+  "type": "object",
+  "required": [
+    "version",
+    "routes",
+    "steps"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "number",
+          "title",
+          "subtitle",
+          "question",
+          "summary",
+          "ai_contribution",
+          "incident_ids",
+          "step_ids",
+          "relevant_region_ids",
+          "claim_ids",
+          "assumptions",
+          "manual_fallback",
+          "uncertainties",
+          "map",
+          "lede",
+          "human_fact",
+          "reaches",
+          "breaks",
+          "you_can",
+          "takeaway"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "number": {
+            "type": "string",
+            "pattern": "^0[1-9]$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "ai_contribution": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "what_happened",
+              "ai_role",
+              "new_capability",
+              "evidence_claim_ids",
+              "downstream"
+            ],
+            "properties": {
+              "what_happened": {
+                "type": "string"
+              },
+              "ai_role": {
+                "type": "string"
+              },
+              "new_capability": {
+                "type": "string"
+              },
+              "evidence_claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "downstream": {
+                "type": "string"
+              }
+            }
+          },
+          "incident_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "step_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 4,
+            "maxItems": 5
+          },
+          "relevant_region_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manual_fallback": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "map": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "mode",
+              "region_ids",
+              "evidence_class",
+              "caption",
+              "claim_ids"
+            ],
+            "properties": {
+              "mode": {
+                "enum": [
+                  "none",
+                  "scenario_area",
+                  "incident_area",
+                  "compute"
+                ]
+              },
+              "region_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true
+              },
+              "evidence_class": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "enum": [
+                      "observed",
+                      "assessed",
+                      "scenario_assumption"
+                    ]
+                  }
+                ]
+              },
+              "caption": {
+                "type": "string"
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "lead_step": {
+            "description": "The step whose figure the stage shows before the reader reaches any step, and in the home preview.",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "model": {
+            "type": "string"
+          },
+          "lede": {
+            "type": "string",
+            "minLength": 40,
+            "maxLength": 420
+          },
+          "human_fact": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids",
+              "short",
+              "tag"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 10
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "short": {
+                "type": "string",
+                "minLength": 20,
+                "maxLength": 72
+              },
+              "tag": {
+                "description": "For the route as a whole: has this kind of thing happened, and has AI been part of it yet?",
+                "enum": [
+                  "Happened, not yet with AI",
+                  "Happened, with AI",
+                  "Happened, maybe with AI",
+                  "Only seen in a test",
+                  "Only seen in studies"
+                ]
+              }
+            }
+          },
+          "reaches": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "power",
+                "water",
+                "food"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "breaks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "after_step",
+                "who",
+                "status",
+                "text",
+                "claim_ids"
+              ],
+              "properties": {
+                "after_step": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "who": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "done",
+                    "underway",
+                    "planned",
+                    "advised",
+                    "tested"
+                  ]
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 20
+                },
+                "claim_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          "you_can": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "claim_ids"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 10
+                },
+                "claim_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "actions": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "source_id"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 5,
+                        "maxLength": 60
+                      },
+                      "source_id": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "takeaway": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "question",
+              "answer",
+              "happened_claim",
+              "ai_claim"
+            ],
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 10
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 20
+              },
+              "happened_claim": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "ai_claim": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              }
+            }
+          },
+          "ai_role": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "label",
+              "ask",
+              "evidence"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "advises",
+                  "acts",
+                  "runs"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 5,
+                "maxLength": 48
+              },
+              "ask": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 110
+              },
+              "evidence": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "text",
+                  "claim_ids"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 20
+                  },
+                  "claim_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "ruleset_version": {
+      "type": "string"
+    },
+    "step_kinds": {
+      "type": "object"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "route_id",
+          "order",
+          "kind",
+          "title",
+          "text",
+          "evidence_class",
+          "claim_ids",
+          "system_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s\\d{2}-\\d$"
+          },
+          "route_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "kind": {
+            "enum": [
+              "ai_change",
+              "first_failure",
+              "system",
+              "physical",
+              "people"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "text": {
+            "type": "string",
+            "minLength": 20
+          },
+          "evidence_class": {
+            "enum": [
+              "observed",
+              "assessed",
+              "scenario_assumption"
+            ]
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "system_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "separate_from_prev": {
+            "type": "boolean"
+          },
+          "transition_note": {
+            "type": "string",
+            "minLength": 10
+          },
+          "focus": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "layer",
+              "caption"
+            ],
+            "properties": {
+              "layer": {
+                "enum": [
+                  "london_scenario",
+                  "areas",
+                  "compute",
+                  "dno",
+                  "none"
+                ]
+              },
+              "caption": {
+                "type": "string"
+              },
+              "la_codes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^E0[6-9]\\d{6}$"
+                }
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "figure": {
+            "description": "What the stage shows for this step: a pictogram count, a local map of where it happened, or a network map. Every number cites its claims.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "claim_ids"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "count",
+                  "place",
+                  "network",
+                  "depends",
+                  "bars"
+                ]
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "caption": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 240
+              },
+              "icon": {
+                "enum": [
+                  "plane",
+                  "house",
+                  "person",
+                  "monitor",
+                  "bot",
+                  "banknote",
+                  "plug",
+                  "alert",
+                  "smartphone",
+                  "hospital",
+                  "cloud"
+                ]
+              },
+              "unit": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "unit_label": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 40
+              },
+              "rows": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 3,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "value",
+                    "label"
+                  ],
+                  "properties": {
+                    "value": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "qualifier": {
+                      "enum": [
+                        "about",
+                        "more than",
+                        "at least"
+                      ]
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 3,
+                      "maxLength": 140
+                    },
+                    "icon": {
+                      "description": "Overrides the figure's icon for this row, when the rows count different things.",
+                      "enum": [
+                        "plane",
+                        "house",
+                        "person",
+                        "monitor",
+                        "bot",
+                        "banknote",
+                        "plug",
+                        "alert",
+                        "smartphone",
+                        "hospital",
+                        "cloud"
+                      ]
+                    },
+                    "unit_label": {
+                      "type": "string",
+                      "minLength": 2,
+                      "maxLength": 40
+                    },
+                    "tone": {
+                      "description": "muted draws the row faintly, for context.",
+                      "enum": [
+                        "muted"
+                      ]
+                    },
+                    "part": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "value",
+                        "label"
+                      ],
+                      "properties": {
+                        "value": {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "about",
+                            "more than",
+                            "at least"
+                          ]
+                        },
+                        "label": {
+                          "type": "string",
+                          "minLength": 3,
+                          "maxLength": 140
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "places": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "code",
+                    "label"
+                  ],
+                  "properties": {
+                    "code": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{2}$"
+                    },
+                    "incident_id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 3,
+                      "maxLength": 140
+                    }
+                  }
+                }
+              },
+              "layer": {
+                "enum": [
+                  "uk-airports"
+                ]
+              },
+              "items": {
+                "description": "For kind depends: what relies on the thing the step is about, each with an icon.",
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 8,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "icon",
+                    "label"
+                  ],
+                  "properties": {
+                    "icon": {
+                      "enum": [
+                        "plane",
+                        "house",
+                        "person",
+                        "monitor",
+                        "bot",
+                        "banknote",
+                        "plug",
+                        "alert",
+                        "smartphone",
+                        "hospital",
+                        "cloud"
+                      ]
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 3,
+                      "maxLength": 60
+                    }
+                  }
+                }
+              },
+              "heading": {
+                "type": "string",
+                "minLength": 5,
+                "maxLength": 60
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "count"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "icon",
+                    "unit",
+                    "unit_label",
+                    "rows"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "place"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "places"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "network"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "layer",
+                    "caption"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "depends"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "items",
+                    "caption"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "bars"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "rows",
+                    "heading"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "headline_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "date",
+          "headline",
+          "teaser",
+          "answer",
+          "said",
+          "officials",
+          "happened",
+          "stopped",
+          "route_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "watch": {
+            "description": "The clock on the home page: how many days of a predicted window have passed, and whether the prediction has come true as of the date it was last checked.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "days",
+              "from",
+              "checked",
+              "happened",
+              "text"
+            ],
+            "properties": {
+              "days": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "from": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?Z)?$"
+              },
+              "happened": {
+                "type": "boolean"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 20,
+                "maxLength": 200
+              }
+            }
+          },
+          "headline": {
+            "type": "string"
+          },
+          "teaser": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "answer": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "said": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "officials": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "happened": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "stopped": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "route_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "impacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reach",
+          "title",
+          "happened",
+          "incident_ids",
+          "you_can"
+        ],
+        "properties": {
+          "reach": {
+            "enum": [
+              "power",
+              "water",
+              "food"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 40
+          },
+          "happened": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "what_if": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "claim_ids"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 20
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            }
+          },
+          "incident_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "you_can": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "claim_ids"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 10
+                },
+                "claim_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "actions": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "source_id"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 5,
+                        "maxLength": 60
+                      },
+                      "source_id": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prismatic-labs.github.io/yarrow/schema/v1/edges.schema.json",
+  "title": "Yarrow edges",
+  "type": "object",
+  "required": [
+    "version",
+    "edges"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_id",
+          "target_id",
+          "relation_type",
+          "direction",
+          "claim_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "target_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "relation_type": {
+            "enum": [
+              "supplies",
+              "powers",
+              "controls",
+              "hosts",
+              "runs",
+              "draws_on"
+            ]
+          },
+          "direction": {
+            "enum": [
+              "forward",
+              "mutual"
+            ]
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "relation_types": {
+      "type": "object"
+    },
+    "direction_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

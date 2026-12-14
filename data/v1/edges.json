@@ -1,0 +1,194 @@
+{
+  "version": "1.0.0",
+  "relation_types": {
+    "supplies": "The source delivers a service the target needs to work.",
+    "powers": "The source provides the electricity the target runs on.",
+    "controls": "The source runs or switches the target's physical equipment.",
+    "hosts": "The target's software runs inside the source's buildings or platforms.",
+    "runs": "The target's day-to-day operation passes through the source.",
+    "draws_on": "The source places demand on the target's capacity."
+  },
+  "direction_note": "Every edge reads source -> target. 'forward' means the dependency or demand runs one way only.",
+  "edges": [
+    {
+      "id": "e-transmission-distribution",
+      "source_id": "sys-electricity-transmission",
+      "target_id": "sys-electricity-distribution",
+      "relation_type": "supplies",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nh-fire",
+        "c-nh-customers"
+      ]
+    },
+    {
+      "id": "e-distribution-compute",
+      "source_id": "sys-electricity-distribution",
+      "target_id": "sys-dc-compute",
+      "relation_type": "powers",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nh-datacentres",
+        "c-nh-datacentres-limit"
+      ]
+    },
+    {
+      "id": "e-distribution-hospitals",
+      "source_id": "sys-electricity-distribution",
+      "target_id": "sys-hospitals",
+      "relation_type": "powers",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nh-hospital"
+      ]
+    },
+    {
+      "id": "e-distribution-aviation",
+      "source_id": "sys-electricity-distribution",
+      "target_id": "sys-aviation",
+      "relation_type": "powers",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nh-heathrow-design",
+        "c-nh-heathrow-closed"
+      ]
+    },
+    {
+      "id": "e-transmission-water",
+      "source_id": "sys-electricity-transmission",
+      "target_id": "sys-water-supply",
+      "relation_type": "powers",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nrr-npo-secondary"
+      ]
+    },
+    {
+      "id": "e-transmission-telecoms",
+      "source_id": "sys-electricity-transmission",
+      "target_id": "sys-telecoms",
+      "relation_type": "powers",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nrr-npo-secondary"
+      ]
+    },
+    {
+      "id": "e-ot-water",
+      "source_id": "sys-ot-control",
+      "target_id": "sys-water-supply",
+      "relation_type": "controls",
+      "direction": "forward",
+      "claim_ids": [
+        "c-aliquippa-takeover",
+        "c-nrr-water-rwcs"
+      ]
+    },
+    {
+      "id": "e-ot-wastewater",
+      "source_id": "sys-ot-control",
+      "target_id": "sys-wastewater",
+      "relation_type": "controls",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nrr-water-rwcs"
+      ]
+    },
+    {
+      "id": "e-ot-distribution",
+      "source_id": "sys-ot-control",
+      "target_id": "sys-electricity-distribution",
+      "relation_type": "controls",
+      "direction": "forward",
+      "claim_ids": [
+        "c-ukraine-intrusion"
+      ]
+    },
+    {
+      "id": "e-businessit-food",
+      "source_id": "sys-business-it",
+      "target_id": "sys-food-retail",
+      "relation_type": "runs",
+      "direction": "forward",
+      "claim_ids": [
+        "c-coop-deliveries",
+        "c-coop-fresh"
+      ]
+    },
+    {
+      "id": "e-compute-shared",
+      "source_id": "sys-dc-compute",
+      "target_id": "sys-shared-software",
+      "relation_type": "hosts",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nrr-data-infra",
+        "c-culm-cloud-cr3"
+      ]
+    },
+    {
+      "id": "e-compute-ai",
+      "source_id": "sys-dc-compute",
+      "target_id": "sys-ai-services",
+      "relation_type": "hosts",
+      "direction": "forward",
+      "claim_ids": [
+        "c-boe-cloud"
+      ]
+    },
+    {
+      "id": "e-ai-shared",
+      "source_id": "sys-ai-services",
+      "target_id": "sys-shared-software",
+      "relation_type": "supplies",
+      "direction": "forward",
+      "claim_ids": [
+        "c-boe-small-number",
+        "c-boe-outside-providers"
+      ]
+    },
+    {
+      "id": "e-compute-transmission",
+      "source_id": "sys-dc-compute",
+      "target_id": "sys-electricity-transmission",
+      "relation_type": "draws_on",
+      "direction": "forward",
+      "claim_ids": [
+        "c-ofgem-queue-size",
+        "c-ofgem-construction"
+      ]
+    },
+    {
+      "id": "e-compute-distribution",
+      "source_id": "sys-dc-compute",
+      "target_id": "sys-electricity-distribution",
+      "relation_type": "draws_on",
+      "direction": "forward",
+      "claim_ids": [
+        "c-ofgem-dno",
+        "c-ofgem-se-share",
+        "c-gla-absorbed"
+      ]
+    },
+    {
+      "id": "e-shared-primarycare",
+      "source_id": "sys-shared-software",
+      "target_id": "sys-primary-care-it",
+      "relation_type": "runs",
+      "direction": "forward",
+      "claim_ids": [
+        "c-nhs-emis"
+      ]
+    },
+    {
+      "id": "e-compute-water",
+      "source_id": "sys-dc-compute",
+      "target_id": "sys-water-supply",
+      "relation_type": "draws_on",
+      "direction": "forward",
+      "claim_ids": [
+        "c-techuk-water"
+      ]
+    }
+  ]
+}

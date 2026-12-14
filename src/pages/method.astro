@@ -1,0 +1,95 @@
+---
+import Base from "../layouts/Base.astro";
+import { sources, claims, incidents, routes, steps, ruleset } from "../lib/data";
+import { withBase } from "../lib/format";
+const files = ["routes", "claims", "incidents", "sources", "entities", "edges"];
+const byClass = { observed: 0, assessed: 0, scenario_assumption: 0 } as Record<string, number>;
+for (const s of steps) byClass[s.evidence_class]++;
+---
+<Base title="Method · Yarrow" current="method" description="How Yarrow sets out its risks, grades its evidence, models compute growth and decides what not to publish.">
+  <div class="page">
+    <span class="kicker">Method</span>
+    <h1>How Yarrow works, and what it leaves out</h1>
+    <p class="lede">
+      Yarrow sets out eight risks: ways artificial intelligence could disrupt the systems people depend on. Every step of every risk is graded by how strong its evidence is, and every claim points to a public source. No part of the site calls an AI model, and Yarrow does not score or rank how likely any risk is.
+    </p>
+
+    <p style="margin-top:14px"><b style="color:var(--amber);font-weight:500">This is a beta.</b> Risks, wording and figures may change as sources are checked and readers point out mistakes. Corrections are welcome on <a href="https://github.com/prismatic-labs/yarrow/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+
+    <p>AI is also used to defend these systems, for example by helping operators spot attacks sooner. Yarrow maps how AI could add to disruption and where that can be stopped, so the defensive side is outside its scope for now.</p>
+
+    <h2>A risk</h2>
+    <p>Each risk runs through up to five steps: what AI changes, what fails first, which system is affected, what physically stops or changes, and what people experience. The first step is always the one AI changes, and it must rest on an official assessment, official guidance, a regulator or a controlled evaluation, never on the precedent alone. The other steps are anchored in a real incident, an official planning scenario or a controlled evaluation.</p>
+    <p>Across the eight risks there are {steps.length} steps: {byClass.observed} observed, {byClass.assessed} assessed and {byClass.scenario_assumption} scenario steps.</p>
+
+    <h2>How strong is each step?</h2>
+    <p>Pages use plain words. The data and this table use the technical names.</p>
+    <table>
+      <thead><tr><th>Line</th><th>Class</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><span class="evline observed"></span></td><td>Happened <span class="faint">(observed)</span></td><td>It happened and is publicly documented, or it was measured in a controlled evaluation.</td></tr>
+        <tr><td><span class="evline assessed"></span></td><td>Expert judgement <span class="faint">(assessed)</span></td><td>An official or expert judgement about what is likely, such as an NCSC assessment.</td></tr>
+        <tr><td><span class="evline scenario_assumption"></span></td><td>What if <span class="faint">(scenario)</span></td><td>A planning assumption (for example a National Risk Register worst case) or a hypothetical step. Not demonstrated.</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px">Confidence is separate: it says how directly a source supports a statement as worded (high for a primary or official source, medium for secondary reporting or market estimates). Freshness is shown through publication and retrieval dates.</p>
+    <p>A demonstrated step does not make the whole risk demonstrated. Where a risk moves from an observed step to a scenario step, the line changes style at that point.</p>
+
+    <h2>How much AI was involved</h2>
+    <p>Every real case says whether AI played a part, in one of four answers: <em>without AI</em> (none is documented), <em>with AI</em> (people used AI, for example to make fakes), <em>done by AI</em> (an AI system took the actions itself) or <em>maybe with AI</em> (the sources do not say). On the home page, each risk says whether that kind of thing has happened and whether AI has been part of it yet: <em>happened, not yet with AI</em>; <em>happened, with AI</em>; <em>happened, maybe with AI</em>; or <em>only seen in a test</em> or <em>in studies</em>.</p>
+    <p>Most of the cases here happened without AI. They show what already happens when a system fails, and the risks show what AI could change. A past case is never relabelled as an AI case.</p>
+
+    <h2>Where it can be stopped</h2>
+    <p>Every risk marks, on its line, the places where someone can stop it: who it is, what they do, and how far along it is. Each mark has its own sources, like any step. The labels are:</p>
+    <table>
+      <tbody>
+        <tr><td>Already done</td><td>The source documents it happening, such as crews switching a pumping station to manual or a supplier changing how it releases updates.</td></tr>
+        <tr><td>Under way</td><td>Committed or in progress: a consultation, a bill, an organisation's stated plan.</td></tr>
+        <tr><td>In emergency plans</td><td>Part of an official response plan, such as bottled water and tankers in the National Risk Register.</td></tr>
+        <tr><td>Official advice</td><td>Guidance from a body such as the NCSC, NESO or the government.</td></tr>
+        <tr><td>Shown in tests</td><td>An intervention that worked in a published experiment.</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px">Where a household can act, the page for that risk ends with "What you can do", taken from the government's own preparedness advice in the National Risk Register.</p>
+
+    <h2>The 60-day clock</h2>
+    <p>The clock on the home page counts the days since Microsoft's president warned, on 10 December 2026, that an AI accident could disrupt water, food or power within 60 days. It answers <em>yes</em> if a credible public report shows AI involved, either used by attackers or failing itself, in cutting water, food or power supplies to the public, anywhere in the world. Until then it says <em>not so far</em>, with when it was last checked. A check is a person reading the news and official notices; it is not automatic.</p>
+    <p>Some reports come close without meeting that test. In August 2026, five US agencies warned that attackers were using AI-made code to get into controllers at water, energy and food sites, but they reported no disruption to the public.</p>
+
+    <h2>The panel beside each risk</h2>
+    <p>As you read a risk, the panel beside it shows the evidence for the step you are on. Where a step happened in a particular place, it shows a map. Where a step has a measured number, it shows a picture count: each icon stands for a fixed number, stated under the picture, and a cut-off icon is part of one. Solid icons are things that happened; dotted icons are what-ifs. Every number comes from a sourced claim, and on a phone the picture sits inside its step.</p>
+
+    <h2>Colour</h2>
+    <p>Blue is digital systems and AI. Amber is physical disruption and pressure. A risk's steps shade from blue to amber as they move from the digital to the physical. Sage is Yarrow's own colour, and it marks the places where someone can stop what happens next. Evidence strength is never shown by colour, only by line style.</p>
+
+    <h2>The compute model (risk 04)</h2>
+    <p>The model takes the IT capacity stated for data-centre sites in Prismatic's London Compute Ring and lets you choose how much of the approved and proposed pipeline gets built, the share of capacity in use, and the building's overhead (PUE).</p>
+    <p class="mono" style="font-size:0.84rem;color:var(--ivory)">IT MW = operating + a × approved + p × proposed<br />GWh a year = IT MW × utilisation × PUE × 8,760 ÷ 1,000</p>
+    <p>Operating capacity is the stated IT load of sites in service. Approved and proposed capacity is the maximum stated in planning or operator documents. The model uses published group totals. It excludes sites without a figure for their group’s measure and groups whose totals are withheld. Utilisation (40 to 70 per cent) and PUE (1.2 to 1.6) are the Cloud Kettle Index's stated assumptions. The model does not assign dates, probabilities or thresholds, does not treat queued grid requests as connections, and does not estimate water use, because no verified water-use rate for London sites was found.</p>
+    <p>Capacity is not consumption, a planning application is not a building, a queue position is not a connection, data-centre compute is not all AI, and a water-stress classification is not the water available at a site. The model keeps each of these apart.</p>
+
+    <h2>The depot decision exercise (risk 07)</h2>
+    <p>Risk 07 has no geographic overlay, so its stage holds an illustrative Friday depot sign-off exercise instead of a dimmed map. Visitors inspect an AI forecast and recent shop orders that disagree, choose whether to approve the smaller order or call the shops, and test how the shelf outcome depends on weekend demand, spare stock and delivery timing. Case counts are illustrative only: the exercise uses no named retailer, no location and no measured shortage rate.</p>
+
+    <h2>What Yarrow will not publish</h2>
+    <ul>
+      <li>A specific facility's link to a particular substation, or any spare capacity figure.</li>
+      <li>A named, live operator linked to an operational weakness, or a hypothetical scenario set against a named operator.</li>
+      <li>Operational technology configurations, network topology, or any description of how to get into a system. Mechanisms are described at the same level as the public reporting.</li>
+      <li>Restricted or privately shared information, including anything shared with the GLA under data-sharing agreements.</li>
+      <li>Exact data-centre locations. Sites appear only as totals by local authority, and only where an authority has at least three sites. Totals are also checked so that none can be worked out by subtraction.</li>
+    </ul>
+    <p>The review checks what datasets reveal when combined, as well as each one on its own. Electricity distribution areas, for example, are shown only as the approximate licence areas NESO publishes, which are far too coarse to locate any site's connection.</p>
+
+    <h2>Data</h2>
+    <p>The canonical data is static, versioned JSON with a JSON Schema for every file, validated on every build ({routes.length} risks, {claims.length} claims, {incidents.length} incident and evaluation records, {sources.length} sources).</p>
+    <ul>
+      {files.map((f) => <li><a href={withBase(`data/v1/${f}.json`)}>{f}.json</a> · <a href={withBase(`data/schema/v1/${f}.schema.json`)}>schema</a></li>)}
+      <li><a href={withBase("data/v1/derived/compute-areas.json")}>derived/compute-areas.json</a> (area totals) and <a href={withBase("data/v1/derived/electricity-consumption-2024.json")}>derived/electricity-consumption-2024.json</a> (DESNZ)</li>
+    </ul>
+    <p>Ruleset version {ruleset}.</p>
+
+    <h2>Credits</h2>
+    <p>Marco Zaccaria Di Fraia, research director, Prismatic Labs; Claude Code as research lead. Boundaries from the Office for National Statistics (OGL v3; contains OS data © Crown copyright 2024). Electricity distribution areas: supported by National Energy SO Open Data. M25 and Thames: © OpenStreetMap contributors (ODbL). Country outlines and airports: Natural Earth (public domain). Icons: Lucide (ISC licence).</p>
+  </div>
+</Base>

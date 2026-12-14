@@ -1,0 +1,14 @@
+---
+import Base from "../../layouts/Base.astro";
+import Atlas from "../../components/Atlas";
+import { atlasData, routes } from "../../lib/data";
+
+export function getStaticPaths() {
+  return routes.map((r) => ({ params: { id: r.id }, props: { id: r.id } }));
+}
+const { id } = Astro.props;
+const route = routes.find((r) => r.id === id)!;
+---
+<Base title={`${route.number} ${route.title} · Yarrow`} description={route.question}>
+  <Atlas client:load data={atlasData} initialRouteId={id} />
+</Base>

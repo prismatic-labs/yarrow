@@ -1,0 +1,323 @@
+{
+  "areas": [
+    {
+      "domestic_gwh": 252.4,
+      "la_code": "E06000034",
+      "la_name": "Thurrock",
+      "non_domestic_gwh": 601.7,
+      "total_gwh": 854
+    },
+    {
+      "domestic_gwh": 198.6,
+      "la_code": "E06000039",
+      "la_name": "Slough",
+      "non_domestic_gwh": 1786.3,
+      "total_gwh": 1984.9
+    },
+    {
+      "domestic_gwh": 968.3,
+      "la_code": "E06000060",
+      "la_name": "Buckinghamshire",
+      "non_domestic_gwh": 959.5,
+      "total_gwh": 1927.8
+    },
+    {
+      "domestic_gwh": 236.1,
+      "la_code": "E07000072",
+      "la_name": "Epping Forest",
+      "non_domestic_gwh": 185.6,
+      "total_gwh": 421.6
+    },
+    {
+      "domestic_gwh": 123.3,
+      "la_code": "E07000073",
+      "la_name": "Harlow",
+      "non_domestic_gwh": 243,
+      "total_gwh": 366.4
+    },
+    {
+      "domestic_gwh": 149.8,
+      "la_code": "E07000095",
+      "la_name": "Broxbourne",
+      "non_domestic_gwh": 202.1,
+      "total_gwh": 351.9
+    },
+    {
+      "domestic_gwh": 247,
+      "la_code": "E07000096",
+      "la_name": "Dacorum",
+      "non_domestic_gwh": 486.6,
+      "total_gwh": 733.6
+    },
+    {
+      "domestic_gwh": 176.8,
+      "la_code": "E07000098",
+      "la_name": "Hertsmere",
+      "non_domestic_gwh": 243,
+      "total_gwh": 419.8
+    },
+    {
+      "domestic_gwh": 155.4,
+      "la_code": "E07000102",
+      "la_name": "Three Rivers",
+      "non_domestic_gwh": 173.1,
+      "total_gwh": 328.5
+    },
+    {
+      "domestic_gwh": 169.4,
+      "la_code": "E07000217",
+      "la_name": "Woking",
+      "non_domestic_gwh": 324.9,
+      "total_gwh": 494.3
+    },
+    {
+      "domestic_gwh": 147.8,
+      "la_code": "E07000226",
+      "la_name": "Crawley",
+      "non_domestic_gwh": 425.4,
+      "total_gwh": 573.2
+    },
+    {
+      "domestic_gwh": 26.7,
+      "la_code": "E09000001",
+      "la_name": "City of London",
+      "non_domestic_gwh": 1526,
+      "total_gwh": 1552.7
+    },
+    {
+      "domestic_gwh": 248.6,
+      "la_code": "E09000002",
+      "la_name": "Barking and Dagenham",
+      "non_domestic_gwh": 328.9,
+      "total_gwh": 577.5
+    },
+    {
+      "domestic_gwh": 595.7,
+      "la_code": "E09000003",
+      "la_name": "Barnet",
+      "non_domestic_gwh": 470.1,
+      "total_gwh": 1065.8
+    },
+    {
+      "domestic_gwh": 338.6,
+      "la_code": "E09000004",
+      "la_name": "Bexley",
+      "non_domestic_gwh": 400.3,
+      "total_gwh": 739
+    },
+    {
+      "domestic_gwh": 409.7,
+      "la_code": "E09000005",
+      "la_name": "Brent",
+      "non_domestic_gwh": 740,
+      "total_gwh": 1149.7
+    },
+    {
+      "domestic_gwh": 494.7,
+      "la_code": "E09000006",
+      "la_name": "Bromley",
+      "non_domestic_gwh": 371.1,
+      "total_gwh": 865.8
+    },
+    {
+      "domestic_gwh": 320.2,
+      "la_code": "E09000007",
+      "la_name": "Camden",
+      "non_domestic_gwh": 1133.4,
+      "total_gwh": 1453.7
+    },
+    {
+      "domestic_gwh": 547.1,
+      "la_code": "E09000008",
+      "la_name": "Croydon",
+      "non_domestic_gwh": 560.4,
+      "total_gwh": 1107.5
+    },
+    {
+      "domestic_gwh": 465.1,
+      "la_code": "E09000009",
+      "la_name": "Ealing",
+      "non_domestic_gwh": 909.3,
+      "total_gwh": 1374.4
+    },
+    {
+      "domestic_gwh": 442.3,
+      "la_code": "E09000010",
+      "la_name": "Enfield",
+      "non_domestic_gwh": 461.4,
+      "total_gwh": 903.7
+    },
+    {
+      "domestic_gwh": 355.6,
+      "la_code": "E09000011",
+      "la_name": "Greenwich",
+      "non_domestic_gwh": 430.4,
+      "total_gwh": 786.1
+    },
+    {
+      "domestic_gwh": 330.9,
+      "la_code": "E09000012",
+      "la_name": "Hackney",
+      "non_domestic_gwh": 509.7,
+      "total_gwh": 840.6
+    },
+    {
+      "domestic_gwh": 269.8,
+      "la_code": "E09000013",
+      "la_name": "Hammersmith and Fulham",
+      "non_domestic_gwh": 608.1,
+      "total_gwh": 877.9
+    },
+    {
+      "domestic_gwh": 338.9,
+      "la_code": "E09000014",
+      "la_name": "Haringey",
+      "non_domestic_gwh": 397.4,
+      "total_gwh": 736.3
+    },
+    {
+      "domestic_gwh": 329.3,
+      "la_code": "E09000015",
+      "la_name": "Harrow",
+      "non_domestic_gwh": 196.5,
+      "total_gwh": 525.7
+    },
+    {
+      "domestic_gwh": 364.7,
+      "la_code": "E09000016",
+      "la_name": "Havering",
+      "non_domestic_gwh": 353.2,
+      "total_gwh": 717.9
+    },
+    {
+      "domestic_gwh": 409.9,
+      "la_code": "E09000017",
+      "la_name": "Hillingdon",
+      "non_domestic_gwh": 1496.7,
+      "total_gwh": 1906.5
+    },
+    {
+      "domestic_gwh": 375.2,
+      "la_code": "E09000018",
+      "la_name": "Hounslow",
+      "non_domestic_gwh": 815.8,
+      "total_gwh": 1190.9
+    },
+    {
+      "domestic_gwh": 290.7,
+      "la_code": "E09000019",
+      "la_name": "Islington",
+      "non_domestic_gwh": 668.7,
+      "total_gwh": 959.4
+    },
+    {
+      "domestic_gwh": 327.5,
+      "la_code": "E09000020",
+      "la_name": "Kensington and Chelsea",
+      "non_domestic_gwh": 849.3,
+      "total_gwh": 1176.7
+    },
+    {
+      "domestic_gwh": 241.5,
+      "la_code": "E09000021",
+      "la_name": "Kingston upon Thames",
+      "non_domestic_gwh": 274.6,
+      "total_gwh": 516.1
+    },
+    {
+      "domestic_gwh": 408,
+      "la_code": "E09000022",
+      "la_name": "Lambeth",
+      "non_domestic_gwh": 557.4,
+      "total_gwh": 965.4
+    },
+    {
+      "domestic_gwh": 386.5,
+      "la_code": "E09000023",
+      "la_name": "Lewisham",
+      "non_domestic_gwh": 255.2,
+      "total_gwh": 641.7
+    },
+    {
+      "domestic_gwh": 291.9,
+      "la_code": "E09000024",
+      "la_name": "Merton",
+      "non_domestic_gwh": 422.1,
+      "total_gwh": 714
+    },
+    {
+      "domestic_gwh": 384.2,
+      "la_code": "E09000025",
+      "la_name": "Newham",
+      "non_domestic_gwh": 940,
+      "total_gwh": 1324.2
+    },
+    {
+      "domestic_gwh": 375.7,
+      "la_code": "E09000026",
+      "la_name": "Redbridge",
+      "non_domestic_gwh": 223.7,
+      "total_gwh": 599.4
+    },
+    {
+      "domestic_gwh": 302.4,
+      "la_code": "E09000027",
+      "la_name": "Richmond upon Thames",
+      "non_domestic_gwh": 286.5,
+      "total_gwh": 588.9
+    },
+    {
+      "domestic_gwh": 423.2,
+      "la_code": "E09000028",
+      "la_name": "Southwark",
+      "non_domestic_gwh": 805.6,
+      "total_gwh": 1228.8
+    },
+    {
+      "domestic_gwh": 292.1,
+      "la_code": "E09000029",
+      "la_name": "Sutton",
+      "non_domestic_gwh": 317.1,
+      "total_gwh": 609.2
+    },
+    {
+      "domestic_gwh": 434,
+      "la_code": "E09000030",
+      "la_name": "Tower Hamlets",
+      "non_domestic_gwh": 1922.2,
+      "total_gwh": 2356.2
+    },
+    {
+      "domestic_gwh": 322.5,
+      "la_code": "E09000031",
+      "la_name": "Waltham Forest",
+      "non_domestic_gwh": 286.7,
+      "total_gwh": 609.2
+    },
+    {
+      "domestic_gwh": 481.2,
+      "la_code": "E09000032",
+      "la_name": "Wandsworth",
+      "non_domestic_gwh": 473.9,
+      "total_gwh": 955.1
+    },
+    {
+      "domestic_gwh": 460.1,
+      "la_code": "E09000033",
+      "la_name": "Westminster",
+      "non_domestic_gwh": 2724.3,
+      "total_gwh": 3184.4
+    }
+  ],
+  "source": {
+    "id": "desnz-subnational-electricity-2024",
+    "licence": "Open Government Licence v3.0",
+    "note": "Metered electricity consumption for calendar year 2024, from the DESNZ local authority stacked table (2005 to 2024 edition). Total is domestic plus non-domestic. Each figure is rounded to 0.1 GWh on its own, so a total can differ from the sum of its parts by 0.1.",
+    "page": "https://www.gov.uk/government/statistical-data-sets/stacked-electricity-consumption-statistics-data",
+    "publisher": "Department for Energy Security and Net Zero (DESNZ)",
+    "retrieved": "2026-12-13",
+    "url": "https://assets.publishing.service.gov.uk/media/694295bd9273c48f554cf4ef/elec_LA_stacked_2005-2024.csv"
+  },
+  "unit": "GWh",
+  "year": 2024
+}

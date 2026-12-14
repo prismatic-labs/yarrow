@@ -1,0 +1,665 @@
+{
+  "areas": [
+    {
+      "corridor": "east",
+      "la_code": "E06000034",
+      "la_name": "Thurrock",
+      "suppressed": true
+    },
+    {
+      "corridor": "west",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 1
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 20,
+            "sum": 308.4
+          },
+          "sites": 24
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 3,
+            "sum": 87.5
+          },
+          "sites": 5
+        }
+      },
+      "la_code": "E06000039",
+      "la_name": "Slough",
+      "sites_by_status": {
+        "approved": 1,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 24,
+        "proposed": 5
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "west",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 2
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 3
+        }
+      },
+      "la_code": "E06000060",
+      "la_name": "Buckinghamshire",
+      "sites_by_status": {
+        "approved": 2,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 0,
+        "proposed": 3
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "north",
+      "la_code": "E07000072",
+      "la_name": "Epping Forest",
+      "suppressed": true
+    },
+    {
+      "corridor": "north",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 2,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 2
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 2,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 2
+        }
+      },
+      "la_code": "E07000073",
+      "la_name": "Harlow",
+      "sites_by_status": {
+        "approved": 0,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 2,
+        "proposed": 2
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "north",
+      "la_code": "E07000095",
+      "la_name": "Broxbourne",
+      "suppressed": true
+    },
+    {
+      "corridor": "north",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 4,
+            "sum": 39.8
+          },
+          "sites": 4
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        }
+      },
+      "la_code": "E07000096",
+      "la_name": "Dacorum",
+      "sites_by_status": {
+        "approved": 0,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 4,
+        "proposed": 0
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "north",
+      "la_code": "E07000098",
+      "la_name": "Hertsmere",
+      "suppressed": true
+    },
+    {
+      "corridor": "north",
+      "la_code": "E07000102",
+      "la_name": "Three Rivers",
+      "suppressed": true
+    },
+    {
+      "corridor": "south",
+      "la_code": "E07000217",
+      "la_name": "Woking",
+      "suppressed": true
+    },
+    {
+      "corridor": "south",
+      "la_code": "E07000226",
+      "la_name": "Crawley",
+      "suppressed": true
+    },
+    {
+      "corridor": "east",
+      "la_code": "E09000002",
+      "la_name": "Barking and Dagenham",
+      "suppressed": true
+    },
+    {
+      "corridor": "north",
+      "la_code": "E09000003",
+      "la_name": "Barnet",
+      "suppressed": true
+    },
+    {
+      "corridor": "west",
+      "la_code": "E09000005",
+      "la_name": "Brent",
+      "suppressed": true
+    },
+    {
+      "corridor": "south",
+      "la_code": "E09000008",
+      "la_name": "Croydon",
+      "suppressed": true
+    },
+    {
+      "corridor": "west",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 2,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 3
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 3
+        }
+      },
+      "la_code": "E09000009",
+      "la_name": "Ealing",
+      "sites_by_status": {
+        "approved": 0,
+        "decommissioned": 0,
+        "in_planning": 1,
+        "operating": 3,
+        "proposed": 2
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "north",
+      "la_code": "E09000010",
+      "la_name": "Enfield",
+      "suppressed": true
+    },
+    {
+      "corridor": "east",
+      "la_code": "E09000011",
+      "la_name": "Greenwich",
+      "suppressed": true
+    },
+    {
+      "corridor": "east",
+      "la_code": "E09000016",
+      "la_name": "Havering",
+      "suppressed": true
+    },
+    {
+      "corridor": "west",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 1
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 7,
+            "sum": 137.9
+          },
+          "sites": 8
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        }
+      },
+      "la_code": "E09000017",
+      "la_name": "Hillingdon",
+      "sites_by_status": {
+        "approved": 1,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 8,
+        "proposed": 0
+      },
+      "suppressed": false
+    },
+    {
+      "corridor": "west",
+      "la_code": "E09000018",
+      "la_name": "Hounslow",
+      "suppressed": true
+    },
+    {
+      "corridor": "inner",
+      "la_code": "E09000019",
+      "la_name": "Islington",
+      "suppressed": true
+    },
+    {
+      "corridor": "east",
+      "la_code": "E09000025",
+      "la_name": "Newham",
+      "suppressed": true
+    },
+    {
+      "corridor": "inner",
+      "la_code": "E09000028",
+      "la_name": "Southwark",
+      "suppressed": true
+    },
+    {
+      "corridor": "east",
+      "corridor_note": "Sites in this area carry more than one corridor tag in the source (east, inner). The area and all its sites are counted in east, which holds most of them.",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 1
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 3,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 10
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 2,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 2
+        }
+      },
+      "la_code": "E09000030",
+      "la_name": "Tower Hamlets",
+      "sites_by_status": {
+        "approved": 1,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 10,
+        "proposed": 2
+      },
+      "suppressed": false
+    }
+  ],
+  "attribution_checks": [
+    {
+      "attributed_la_code": "E06000039",
+      "point_la_code": "E07000213"
+    },
+    {
+      "attributed_la_code": "E09000008",
+      "point_la_code": "E09000029"
+    },
+    {
+      "attributed_la_code": "E09000009",
+      "point_la_code": "E09000005"
+    },
+    {
+      "attributed_la_code": "E09000017",
+      "point_la_code": "E09000018"
+    }
+  ],
+  "corridors": [
+    {
+      "corridor": "east",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 1
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 4,
+            "sum": 74
+          },
+          "sites": 11
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 6,
+            "sum": 1143
+          },
+          "sites": 7
+        }
+      },
+      "sites_by_status": {
+        "approved": 1,
+        "decommissioned": 0,
+        "in_planning": 2,
+        "operating": 11,
+        "proposed": 5
+      }
+    },
+    {
+      "corridor": "inner",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 1,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 1
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        }
+      },
+      "sites_by_status": {
+        "approved": 0,
+        "decommissioned": 1,
+        "in_planning": 0,
+        "operating": 1,
+        "proposed": 0
+      }
+    },
+    {
+      "corridor": "north",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 2,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 2
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 8,
+            "sum": 81.6
+          },
+          "sites": 9
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 4,
+            "sum": 503.6
+          },
+          "sites": 5
+        }
+      },
+      "sites_by_status": {
+        "approved": 2,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 9,
+        "proposed": 5
+      }
+    },
+    {
+      "corridor": "south",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 3,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 4
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 0,
+            "sum": null,
+            "suppressed": true
+          },
+          "sites": 0
+        }
+      },
+      "sites_by_status": {
+        "approved": 0,
+        "decommissioned": 0,
+        "in_planning": 0,
+        "operating": 4,
+        "proposed": 0
+      }
+    },
+    {
+      "corridor": "west",
+      "groups": {
+        "approved": {
+          "max_proposed_mw": {
+            "disclosed": 3,
+            "sum": 272
+          },
+          "sites": 4
+        },
+        "operating": {
+          "it_load_mw": {
+            "disclosed": 30,
+            "sum": 505.2
+          },
+          "sites": 36
+        },
+        "proposed": {
+          "max_proposed_mw": {
+            "disclosed": 7,
+            "sum": 327
+          },
+          "sites": 13
+        }
+      },
+      "sites_by_status": {
+        "approved": 4,
+        "decommissioned": 0,
+        "in_planning": 1,
+        "operating": 36,
+        "proposed": 12
+      }
+    }
+  ],
+  "measures": {
+    "approved": "max_proposed_mw",
+    "operating": "it_load_mw",
+    "proposed": "max_proposed_mw"
+  },
+  "mw_groups": {
+    "approved": [
+      "approved"
+    ],
+    "operating": [
+      "operating"
+    ],
+    "proposed": [
+      "in_planning",
+      "proposed"
+    ]
+  },
+  "ring_total": {
+    "basis_counts": {
+      "it_load_mw": {
+        "estimated": 2,
+        "measured": 0,
+        "not_disclosed": 31,
+        "planning_doc": 4,
+        "stated": 57
+      },
+      "max_proposed_mw": {
+        "estimated": 2,
+        "measured": 0,
+        "not_disclosed": 22,
+        "planning_doc": 4,
+        "stated": 66
+      }
+    },
+    "groups": {
+      "approved": {
+        "max_proposed_mw": {
+          "disclosed": 6,
+          "sum": 422
+        },
+        "sites": 7
+      },
+      "operating": {
+        "it_load_mw": {
+          "disclosed": 46,
+          "sum": 698.5
+        },
+        "sites": 61
+      },
+      "proposed": {
+        "max_proposed_mw": {
+          "disclosed": 17,
+          "sum": 1973.6
+        },
+        "sites": 25
+      }
+    },
+    "sites_by_status": {
+      "approved": 7,
+      "decommissioned": 1,
+      "in_planning": 3,
+      "operating": 61,
+      "proposed": 22
+    }
+  },
+  "rule": {
+    "min_sites_for_area_figures": 3,
+    "min_sites_for_mw_cells": 3,
+    "note": "Each site is counted in the local authority district named as its planning authority. Where the planning authority is a development corporation, the site is counted in the district that contains its mapped point. An area is shown only when it has at least 3 sites that are not decommissioned. Other areas are listed by name only, and their sites still count in their corridor and in the ring total. Site counts are shown by status. Megawatts are summed in three groups: operating, approved, and proposed (which includes applications still in planning). Operating uses IT load. Approved and proposed use maximum proposed capacity. Counts by measurement basis are shown for the whole ring only. Decommissioned sites are counted but never summed. A megawatt total is shown only when its group has at least 3 sites and at least 3 of them disclose a figure. If subtracting the shown totals from a larger total would give a figure for one or two sites, more totals are hidden until no such figure can be worked out. Campus records that repeat their individually listed halls are left out."
+  },
+  "source": {
+    "commit": "187ca39",
+    "excluded_aggregates": 3,
+    "id": "prismatic-ldn-compute-2026-12",
+    "la_boundaries": "ons-lad-2024-bgc",
+    "last_reviewed_range": [
+      "2026-10-05",
+      "2026-12-07"
+    ],
+    "repo": "prismatic-labs/ldn-compute",
+    "sites_itemised": 94,
+    "sites_total": 97
+  },
+  "statuses": [
+    "operating",
+    "approved",
+    "in_planning",
+    "proposed",
+    "decommissioned"
+  ]
+}
