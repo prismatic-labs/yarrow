@@ -5,17 +5,19 @@ import sourcesFile from "../../data/v1/sources.json";
 import incidentsFile from "../../data/v1/incidents.json";
 import entitiesFile from "../../data/v1/entities.json";
 import edgesFile from "../../data/v1/edges.json";
+import logFile from "../../data/v1/log.json";
 import computeFile from "../../data/v1/derived/compute-areas.json";
 import electricityFile from "../../data/v1/derived/electricity-consumption-2024.json";
-import { applyClockOverride } from "../../scripts/lib/clock.mjs";
-import type { Claim, ComputeAreas, Edge, ElectricityArea, Entity, HeadlineCheck, Impact, Incident, Route, Source, Step } from "./types";
+import { applyClockOverride, watchFromLog } from "../../scripts/lib/clock.mjs";
+import type { Claim, ComputeAreas, Edge, ElectricityArea, Entity, HeadlineCheck, Impact, Incident, LogEntry, Route, Source, Step } from "./types";
 
 export const routes = routesFile.routes as Route[];
 export const steps = routesFile.steps as Step[];
-// The clock's last check can come from the build environment (GitHub repository variables), not a commit.
+export const log = logFile.entries as LogEntry[];
+// The clock takes its answer from the newest log entry. A later check can come from the build environment (GitHub repository variables), not a commit.
 const buildEnv: Record<string, string | undefined> = typeof process !== "undefined" ? process.env : {};
 export const headlineChecks = (((routesFile as { headline_checks?: unknown[] }).headline_checks ?? []) as HeadlineCheck[]).map((h) =>
-  h.watch ? { ...h, watch: applyClockOverride(h.watch, buildEnv) } : h,
+  h.watch ? { ...h, watch: applyClockOverride(watchFromLog(h.watch, log), buildEnv) } : h,
 );
 export const impacts = ((routesFile as { impacts?: unknown[] }).impacts ?? []) as Impact[];
 export const ruleset = routesFile.ruleset_version;

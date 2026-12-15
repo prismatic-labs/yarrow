@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "date": "2026-12-15",
+      "checked": "2026-12-15T13:54Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. Cyber attacks on the Australian supermarket chain Woolworths on 4 and 8 December left shelves short of fresh food, but AI use has not been confirmed.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Fresh food is still running short at Woolworths in Australia",
+          "what": "Woolworths Group, which runs Australia's biggest supermarket chain, reported cyber attacks on 4 and 8 December. It took some of its own systems offline to protect customers, and that disrupted its distribution centres and stores in Australia and New Zealand. All stores were open on 15 December, but fruit, vegetables, milk and meat were the products most likely to be missing. Online shopping was still closed. The company said the attacks had reduced its sales by about A$180 million by 13 December.",
+          "ai": "Not confirmed. The Associated Press reported that there was no suggestion so far that the attack used AI. A former head of Australia's cyber security agency said its speed and scale indicate that AI was involved, but that is an inference, and the company had not confirmed it.",
+          "counts": "No. Food did run short, but AI has not been confirmed. The attacks also began before the warning on 10 December.",
+          "source_ids": [
+            "ap-woolworths-2026",
+            "woolworths-asx-2026-12-14",
+            "abc-noble-2026"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "New findings on the July attacks on US water utilities",
+          "what": "On 26 and 27 July 2026, attackers locked staff out of nearly 2,000 controllers (the small computers that run pumps and valves) at more than 100 US water utilities. The FBI said the effects reported to it included loss of pressure and flooding. Some utilities ran equipment by hand, told residents to boil water or shut down plants. In Braham, Minnesota, the water plant went offline and residents were asked to use less water for part of a day.\nOn 9 December, the security firm Dragos reported a second wave from 28 to 31 July, against about 300 controllers. It said the group's targets that month included water, wastewater, oil and gas, and manufacturing sites.",
+          "ai": "Possibly, in the second wave. Dragos has low confidence that the attackers used AI to prepare it. The sources used here do not report AI in the first wave, which is the one that locked out the water utilities.",
+          "counts": "No. It happened in July, before the warning, and AI is not confirmed. No new cut to water supplies involving AI was found.",
+          "source_ids": [
+            "fbi-epa-water-plc-2026",
+            "dragos-turntag-2026",
+            "securityweek-turntag-2026",
+            "mpr-braham-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "No power cut involving AI was found",
+          "what": "The closest news is from the UK. On 14 December, the government said Russia's security service, the FSB, was almost certainly behind a cyber attack on a British energy organisation in June 2026. It said the impact was limited and energy supply was never threatened. Russia rejects the accusation. The organisation has not been named.",
+          "ai": "None reported.",
+          "counts": "No. Power was not cut, and no part played by AI was reported.",
+          "source_ids": [
+            "bbc-uk-energy-russia-2026",
+            "therecord-uk-energy-fsb-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Sainsbury's told customers that names, addresses, emails and phone numbers may have been taken from its food-to-order website. Orders are going ahead as normal, so food supply is not affected.",
+          "source_ids": [
+            "cityam-sainsburys-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

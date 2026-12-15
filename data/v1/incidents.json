@@ -347,7 +347,7 @@
       "source_ids": [
         "us-plc-advisory-2026"
       ],
-      "limitations": "Sites are not named, and the advisory does not say whether any service to the public was disrupted. Press reports of changed water pressure were not confirmed by officials, so they are not used. It happened outside the UK, so it is shown on the world map."
+      "limitations": "Sites are not named, and the advisory does not say whether any service to the public was disrupted. The loss of water pressure that the FBI reported in July 2026 came from a separate campaign, so it is not counted here. It happened outside the UK, so it is shown on the world map."
     },
     {
       "id": "inc-uk-energy-2026",

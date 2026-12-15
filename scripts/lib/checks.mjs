@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import Ajv2020 from "ajv/dist/2020.js";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
-export const FILES = ["sources", "claims", "incidents", "entities", "edges", "routes"];
+export const FILES = ["sources", "claims", "incidents", "entities", "edges", "routes", "log"];
 
 // Source types strong enough to carry the "what AI changes" step on their own.
 export const AUTHORITATIVE_TYPES = new Set([
@@ -170,6 +170,18 @@ export function integrityProblems(d) {
     if (h.watch && h.watch.checked < h.watch.from) out.push(`headline check ${h.id}: watch checked (${h.watch.checked}) before it started (${h.watch.from})`);
   }
 
+  // The daily log: one entry a day, newest first, each inside the window and checked on its own day.
+  const watch = d.routes.headline_checks?.[0]?.watch;
+  const last = watch ? new Date(Date.parse(watch.from) + watch.days * 86_400_000).toISOString().slice(0, 10) : null;
+  d.log.entries.forEach((e, i) => {
+    const next = d.log.entries[i + 1];
+    if (next && next.date >= e.date) out.push(`log ${e.date}: entries must be newest first, one a day`);
+    if (watch && (e.date < watch.from || e.date > last)) out.push(`log ${e.date}: outside the ${watch.days}-day window`);
+    if (e.checked.slice(0, 10) !== e.date) out.push(`log ${e.date}: checked on a different day (${e.checked})`);
+    for (const x of [...e.items, ...(e.also ?? [])])
+      for (const id of x.source_ids) if (!sources.has(id)) out.push(`log ${e.date}: unknown source ${id}`);
+  });
+
   for (const s of d.routes.steps) {
     for (const c of s.claim_ids) if (!claims.has(c)) out.push(`step ${s.id}: unknown claim ${c}`);
     for (const e of s.system_ids) if (!entities.has(e)) out.push(`step ${s.id}: unknown entity ${e}`);
@@ -242,6 +254,7 @@ export function securityProblems(d) {
     ...d.routes.steps.filter((s) => s.figure).map((s) => [`step ${s.id} figure`, [s.figure.caption ?? "", ...(s.figure.rows ?? []).flatMap((r) => [r.label, r.part?.label ?? ""]), ...(s.figure.places ?? []).map((p) => p.label), ...(s.figure.items ?? []).map((i) => i.label)].join(" ")]),
     ...d.routes.steps.map((s) => [`step ${s.id}`, s.text]),
     ...d.routes.routes.flatMap((r) => [[`route ${r.id}`, `${r.summary} ${r.lede ?? ""} ${r.ai_contribution.new_capability} ${(r.breaks ?? []).map((b) => b.text).join(" ")}`]]),
+    ...d.log.entries.map((e) => [`log ${e.date}`, [e.summary, ...e.items.flatMap((x) => [x.title, x.what, x.ai, x.counts]), ...(e.also ?? []).map((x) => x.text)].join(" ")]),
     ...d.claims.claims.map((c) => [`claim ${c.id}`, `${c.statement} ${c.quote ?? ""}`]),
     ...d.incidents.incidents.map((i) => [`incident ${i.id}`, `${i.what_failed_first} ${i.physical_effect}`]),
   ];

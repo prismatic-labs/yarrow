@@ -206,6 +206,24 @@ export interface HeadlineCheck {
   route_ids: string[];
 }
 
+// One day's check of the 60-day warning. The newest entry is the clock's answer.
+export interface LogItem {
+  reach: "power" | "water" | "food";
+  title: string;
+  what: string;
+  ai: string;
+  counts: string;
+  source_ids: string[];
+}
+export interface LogEntry {
+  date: string;
+  checked: string;
+  happened: boolean;
+  summary: string;
+  items: LogItem[];
+  also?: { text: string; source_ids: string[] }[];
+}
+
 // A household action, with optional links to the official page that explains how.
 export interface HouseholdAction extends ClaimedText {
   actions?: { label: string; source_id: string }[];

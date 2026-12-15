@@ -7,20 +7,22 @@
 //
 // A check sets GitHub repository variables (CLOCK_CHECKED, CLOCK_HAPPENED, CLOCK_TEXT) and starts the deploy
 // workflow, which builds the page with them. Nothing is committed, so the repository's history stays as it is.
-// The committed data (headline_checks[0].watch in data/v1/routes.json) is the fallback when the variables are empty.
+// The committed answer is the newest entry in data/v1/log.json; the variables win only when their check is later.
 // The day count on the page is worked out in each reader's browser.
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT } from "./lib/checks.mjs";
-import { applyClockOverride } from "./lib/clock.mjs";
+import { applyClockOverride, watchFromLog } from "./lib/clock.mjs";
 
 const args = process.argv.slice(2);
 const dry = args.includes("--dry-run");
 const [cmd, text] = args.filter((a) => a !== "--dry-run");
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "v1", "routes.json"), "utf8"));
-const base = data.headline_checks?.[0]?.watch;
+const { entries } = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "v1", "log.json"), "utf8"));
+const watch = data.headline_checks?.[0]?.watch;
+const base = watch && watchFromLog(watch, entries);
 if (!base) {
   console.error("No headline check with a clock in data/v1/routes.json");
   process.exit(1);

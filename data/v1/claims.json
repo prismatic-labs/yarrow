@@ -2023,6 +2023,40 @@
       "methodology_note": "Government statement."
     },
     {
+      "id": "c-us-water-july-2026",
+      "statement": "In July 2026, water and wastewater utilities in at least seven US states reported cyber attacks on their controllers. The FBI said the effects reported to it included loss of pressure and flooding.",
+      "subject_id": "sys-ot-control",
+      "predicate": "disrupted",
+      "object_id": "sys-water-supply",
+      "evidence_class": "observed",
+      "source_ids": [
+        "fbi-epa-water-plc-2026"
+      ],
+      "confidence": "high",
+      "published_at": "2026-07-30",
+      "observation_date": "2026-07",
+      "locator": "Introduction and Threat landscape",
+      "quote": "Operational effects reported to the FBI have included loss of pressure and flooding.",
+      "methodology_note": "Official alert. It names no utilities, does not say how many customers were affected and does not mention AI."
+    },
+    {
+      "id": "c-us-water-july-2026-ai",
+      "statement": "The security firm Dragos has low confidence that the attackers used AI in the second wave of the July 2026 attacks on US controllers.",
+      "subject_id": "sys-ot-control",
+      "predicate": "targeted_by",
+      "object_id": "sys-water-supply",
+      "evidence_class": "assessed",
+      "source_ids": [
+        "securityweek-turntag-2026"
+      ],
+      "confidence": "low",
+      "published_at": "2026-12-10",
+      "observation_date": null,
+      "locator": "Article body",
+      "quote": "assesses with low confidence that the threat actor used AI",
+      "methodology_note": "Dragos's judgement as reported by SecurityWeek."
+    },
+    {
       "id": "c-us-plc-ai-scripts",
       "statement": "In August 2026, five US agencies warned that attackers were using AI-generated code to get into controllers that automate equipment at US sites, in sectors including energy, water and wastewater, and food and agriculture. They called it an active threat, not a theoretical risk.",
       "subject_id": "sys-ot-control",

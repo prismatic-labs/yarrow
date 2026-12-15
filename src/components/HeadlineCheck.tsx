@@ -30,7 +30,7 @@ export default function HeadlineCheck({ check, claimById, sourceById, routes, go
         {check.watch ? (
           <div className="hc-row since">
             <dt><span className="hc-dot" aria-hidden="true" />Since the warning</dt>
-            <dd>{check.watch.happened ? "It has happened. " : ""}{check.watch.text} Last checked {formatDate(check.watch.checked.slice(0, 10))}.</dd>
+            <dd>{check.watch.happened ? "It has happened. " : ""}{check.watch.text} Last checked {formatDate(check.watch.checked.slice(0, 10))}. <a href={withBase("log/")}>Read the daily log</a></dd>
           </div>
         ) : null}
       </dl>

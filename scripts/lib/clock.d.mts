@@ -6,3 +6,4 @@ export interface Watch {
   text: string;
 }
 export function applyClockOverride<T extends Watch>(watch: T, env: Record<string, string | undefined>): T;
+export function watchFromLog<T extends Watch>(watch: T, entries: { checked: string; happened: boolean; summary: string }[]): T;

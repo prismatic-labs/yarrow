@@ -2043,12 +2043,14 @@
         ]
       },
       "happened": {
-        "text": "No cyber attack is documented as cutting UK water or power. The closest UK case is food: the 2025 cyber attack on the Co-op, with no documented AI, left its shelves short of fresh food. Abroad, attackers cut power in Ukraine in 2015 and seized a US water pumping station in 2023, again without documented AI, and both were met by manual fallbacks. In the US, five agencies warned in August 2026 that attackers were using AI-made code against water, energy and food controllers; no disruption to the public is documented.",
+        "text": "No cyber attack is documented as cutting UK water or power. The closest UK case is food: the 2025 cyber attack on the Co-op, with no documented AI, left its shelves short of fresh food. Abroad, attackers cut power in Ukraine in 2015 and seized a US water pumping station in 2023, again without documented AI, and both were met by manual fallbacks. In July 2026, cyber attacks on US water utilities caused loss of pressure and flooding; whether AI was used has not been established. In August 2026, five US agencies warned of separate attacks using AI-made code against water, energy and food controllers; they reported no disruption to the public.",
         "claim_ids": [
           "c-coop-fresh",
           "c-ukraine-intrusion",
           "c-aliquippa-manual",
           "c-eisac-ukraine-manual",
+          "c-us-water-july-2026",
+          "c-us-water-july-2026-ai",
           "c-us-plc-ai-scripts"
         ]
       },

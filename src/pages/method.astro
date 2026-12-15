@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { sources, claims, incidents, routes, steps, ruleset } from "../lib/data";
 import { withBase } from "../lib/format";
-const files = ["routes", "claims", "incidents", "sources", "entities", "edges"];
+const files = ["routes", "claims", "incidents", "sources", "entities", "edges", "log"];
 const byClass = { observed: 0, assessed: 0, scenario_assumption: 0 } as Record<string, number>;
 for (const s of steps) byClass[s.evidence_class]++;
 ---
@@ -52,8 +52,8 @@ for (const s of steps) byClass[s.evidence_class]++;
     </table>
     <p style="margin-top:14px">Where a household can act, the page for that risk ends with "What you can do", taken from the government's own preparedness advice in the National Risk Register.</p>
 
-    <h2>The 60-day clock</h2>
-    <p>The clock on the home page counts the days since Microsoft's president warned, on 10 December 2026, that an AI accident could disrupt water, food or power within 60 days. It answers <em>yes</em> if a credible public report shows AI involved, either used by attackers or failing itself, in cutting water, food or power supplies to the public, anywhere in the world. Until then it says <em>not so far</em>, with when it was last checked. A check is a person reading the news and official notices; it is not automatic.</p>
+    <h2 id="clock">The 60-day clock</h2>
+    <p>The clock on the home page counts the days since Microsoft's president warned, on 10 December 2026, that an AI accident could disrupt water, food or power within 60 days. It answers <em>yes</em> if a credible public report shows AI involved, either used by attackers or failing itself, in cutting water, food or power supplies to the public, anywhere in the world. Until then it says <em>not so far</em>, with when it was last checked. Claude Code searches the news and official notices and drafts each check, and a person reviews it before it is published. The <a href={withBase("log/")}>daily log</a> keeps every check, with what was found, whether AI was involved and why it does or does not count.</p>
     <p>Some reports come close without meeting that test. In August 2026, five US agencies warned that attackers were using AI-made code to get into controllers at water, energy and food sites, but they reported no disruption to the public.</p>
 
     <h2>The panel beside each risk</h2>

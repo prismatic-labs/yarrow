@@ -645,6 +645,94 @@
       "method_note": "Government press release announcing that data centres would be designated critical national infrastructure."
     },
     {
+      "id": "fbi-epa-water-plc-2026",
+      "title": "Malicious Cyber Actors Targeting Water and Wastewater Sector Internet-Facing Programmable Logic Controllers, Causing Operational Disruptions",
+      "publisher": "FBI and US Environmental Protection Agency (public service announcement I-073026-PSA)",
+      "url": "https://www.ic3.gov/psa/2026/psa260730.pdf",
+      "published": "2026-07-30",
+      "retrieved": "2026-12-15",
+      "licence": "US government publication",
+      "source_type": "official_report",
+      "method_note": "Reports effects on water operations without naming utilities. It does not mention AI. A different campaign from the one in the August 2026 joint advisory."
+    },
+    {
+      "id": "securityweek-turntag-2026",
+      "title": "10th Known ICS Malware 'Turntag' Hit Hundreds of PLCs",
+      "publisher": "SecurityWeek",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Reports the security firm Dragos's findings on the July 2026 attacks on US water utilities, including its confidence that AI was used."
+    },
+    {
+      "id": "ap-woolworths-2026",
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "publisher": "Associated Press, carried by Ideastream Public Media",
+      "url": "https://www.ideastream.org/2026-12-15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Says there was no suggestion so far that the Woolworths attack used AI."
+    },
+    {
+      "id": "woolworths-asx-2026-12-14",
+      "title": "Woolworths Group provides further update on criminal cyber incidents",
+      "publisher": "Woolworths Group (announcement to the Australian Securities Exchange)",
+      "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03174199-2A1716747",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's own account of the effect on stores and sales. It does not mention AI."
+    },
+    {
+      "id": "abc-noble-2026",
+      "title": "Experts warn of more hacks to come after Woolworths and Australia Post cyber attacks",
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-cyber-attacks-ai/107481486",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Interview with Rachel Noble, a former head of the Australian Signals Directorate. The view that AI was involved is an inference from the speed and scale of the attack."
+    },
+    {
+      "id": "dragos-turntag-2026",
+      "title": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do",
+      "publisher": "Dragos",
+      "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "technical_report",
+      "method_note": "Used for the timeline, the sectors hit and the effects reported by utilities. Yarrow reproduces none of its technical detail."
+    },
+    {
+      "id": "mpr-braham-2026",
+      "title": "Officials in Minnesota cities say cyberattacks targeted water systems",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2026/07/27/braham-cyberattack-knocked-water-system-offline",
+      "published": "2026-07-27",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Quotes the cities' own statements about the effect on residents."
+    },
+    {
+      "id": "cityam-sainsburys-2026",
+      "title": "Sainsbury's food-to-order site hit by cyberattack",
+      "publisher": "City AM",
+      "url": "https://www.cityam.com/sainsburys-food-to-order-site-hit-by-cyber-attack/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Quotes the company's statement to customers."
+    },
+    {
       "id": "us-plc-advisory-2026",
       "title": "Defending Against an Active Threat to Siemens S7 Series PLCs",
       "publisher": "NSA, CISA, FBI, Department of Energy and EPA (joint cybersecurity advisory)",
@@ -653,7 +741,7 @@
       "retrieved": "2026-12-14",
       "licence": "TLP:CLEAR; may be shared without restriction",
       "source_type": "official_report",
-      "method_note": "Joint US government advisory, version 1.0, August 2026. It describes an active campaign without naming affected sites or reporting effects on the public. Press reports of changed water pressure were not confirmed by officials and are not used."
+      "method_note": "Joint US government advisory, version 1.0, August 2026. It describes an active campaign without naming affected sites or reporting effects on the public. The loss of water pressure that the FBI reported in July 2026 came from a separate campaign."
     },
     {
       "id": "therecord-uk-energy-fsb-2026",

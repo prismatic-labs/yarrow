@@ -10,6 +10,16 @@
 const WHEN = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?Z)?$/;
 
 /**
+ * The clock's answer is the newest entry in the daily log (data/v1/log.json).
+ * @param {{ days: number, from: string, checked: string, happened: boolean, text: string }} watch
+ * @param {{ checked: string, happened: boolean, summary: string }[]} entries newest first
+ */
+export function watchFromLog(watch, entries) {
+  const e = entries[0];
+  return e && e.checked >= watch.checked ? { ...watch, checked: e.checked, happened: e.happened, text: e.summary } : watch;
+}
+
+/**
  * @param {{ days: number, from: string, checked: string, happened: boolean, text: string }} watch
  * @param {Record<string, string | undefined>} env
  */
@@ -22,6 +32,7 @@ export function applyClockOverride(watch, env) {
   if (checked) {
     if (!WHEN.test(checked)) throw new Error(`CLOCK_CHECKED "${checked}" is not a date like 2026-12-20 or 2026-12-20T09:30Z`);
     if (checked.slice(0, 10) < watch.from) throw new Error(`CLOCK_CHECKED ${checked} is before the warning (${watch.from})`);
+    if (checked < watch.checked) return watch; // the log holds a later check than the variables
     out.checked = checked;
   }
   if (happened) {

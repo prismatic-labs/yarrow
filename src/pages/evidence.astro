@@ -1,12 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
 import Precedents from "../components/Precedents";
-import { incidents, sources, claims, routes } from "../lib/data";
+import { incidents, sources, claims, routes, log } from "../lib/data";
 import { AI_INVOLVEMENT, formatDate, withBase } from "../lib/format";
 
 const routeTitle = new Map(routes.map((r) => [r.id, `${r.number} ${r.title}`]));
 const cites = new Map<string, number>();
 for (const c of claims) for (const s of c.source_ids) cites.set(s, (cites.get(s) ?? 0) + 1);
+
+const inLog = new Set(log.flatMap((e) => [...e.items, ...(e.also ?? [])].flatMap((x) => x.source_ids)));
+// A source may back claims, the daily log, or both.
+const usedIn = (id: string) => {
+  const n = cites.get(id) ?? 0;
+  return [n || !inLog.has(id) ? `${n} ${n === 1 ? "claim" : "claims"}` : "", inLog.has(id) ? "daily log" : ""].filter(Boolean).join(", ");
+};
 
 const TYPE_LABEL: Record<string, string> = {
   official_report: "Official reports",
@@ -65,7 +72,7 @@ const sorted = [...incidents].sort((a, b) => a.event_date.localeCompare(b.event_
               <tr id={`src-${s.id}`}>
                 <td style="width:62%"><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a><div class="faint" style="font-size:0.78rem;margin-top:2px">{s.publisher}{s.method_note ? `. ${s.method_note}` : ""}</div></td>
                 <td class="mono" style="white-space:nowrap">{formatDate(s.published)}</td>
-                <td class="faint" style="font-size:0.78rem">{cites.get(s.id) ?? 0} {cites.get(s.id) === 1 ? "claim" : "claims"}<br />{s.licence}</td>
+                <td class="faint" style="font-size:0.78rem">{usedIn(s.id)}<br />{s.licence}</td>
               </tr>
             ))}
           </tbody>

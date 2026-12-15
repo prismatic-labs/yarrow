@@ -144,4 +144,16 @@ describe("the checks catch what they should", () => {
     const roles = fresh().routes.routes.filter((r: { ai_role?: unknown }) => r.ai_role).map((r: { number: string; ai_role: { kind: string } }) => `${r.number}:${r.ai_role.kind}`);
     expect(roles.sort()).toEqual(["02:acts", "07:advises", "08:runs"]);
   });
+  it("flags a log entry that cites an unknown source", () => {
+    const d = fresh();
+    d.log.entries[0].items[0].source_ids = ["no-such-source"];
+    expect(integrityProblems(d).some((p: string) => p.includes("log") && p.includes("unknown source"))).toBe(true);
+  });
+  it("flags log entries out of order or outside the window", () => {
+    const d = fresh();
+    d.log.entries.push({ ...d.log.entries[0], date: "2027-03-01", checked: "2027-03-01T09:00Z" });
+    const problems = integrityProblems(d);
+    expect(problems.some((p: string) => p.includes("newest first"))).toBe(true);
+    expect(problems.some((p: string) => p.includes("outside the 60-day window"))).toBe(true);
+  });
 });

@@ -1,0 +1,56 @@
+---
+import Base from "../../layouts/Base.astro";
+import { log, sourceById } from "../../lib/data";
+import { answer, dayOf, dayPath, watch } from "../../lib/log";
+import { REACH_LABEL, formatDate, withBase } from "../../lib/format";
+import type { LogEntry, Source } from "../../lib/types";
+
+// One page a day, at log/day-5/. The log is newest first, so the next day sits one place earlier.
+export function getStaticPaths() {
+  return log.map((entry, i) => ({ params: { day: `day-${dayOf(entry.date)}` }, props: { entry, next: log[i - 1], prev: log[i + 1] } }));
+}
+interface Props {
+  entry: LogEntry;
+  next?: LogEntry;
+  prev?: LogEntry;
+}
+const { entry, next, prev } = Astro.props;
+const n = dayOf(entry.date);
+const cited = (ids: string[]) => ids.map((id) => sourceById.get(id)).filter((s): s is Source => Boolean(s));
+// "Woolworths Group (announcement to ...)" reads as "Woolworths Group" in a source line.
+const shortName = (s: Source) => s.publisher.replace(/\s*\(.*\)/, "").split(",")[0];
+---
+<Base title={`Day ${n} of ${watch.days}: has AI disrupted our power, water or food? ${answer(entry)}`} current="log" description={entry.summary}>
+  <div class="page log">
+    <a class="log-back" href={withBase("log/")}>← All {watch.days} days</a>
+    <span class="log-date">Day {n} of {watch.days} · {formatDate(entry.date)}</span>
+    <h1>Has AI disrupted our power, water or food? <span class={`log-answer ${entry.happened ? "yes" : ""}`}>{answer(entry)}.</span></h1>
+    <p class="lede">{entry.summary}</p>
+    {entry.items.map((x) => (
+      <section class="log-item">
+        <span class="kicker">{REACH_LABEL[x.reach]}</span>
+        <h2>{x.title}</h2>
+        <dl>
+          <dt>What happened</dt><dd>{x.what.split("\n").map((p) => <p>{p}</p>)}</dd>
+          <dt>Was AI involved?</dt><dd>{x.ai}</dd>
+          <dt>Does it count?</dt><dd>{x.counts}</dd>
+          <dt>Sources</dt>
+          <dd class="log-src">{cited(x.source_ids).map((s) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{shortName(s)}, {formatDate(s.published)}</a>)}</dd>
+        </dl>
+      </section>
+    ))}
+    {entry.also?.length ? (
+      <section class="log-item">
+        <span class="kicker">Also checked</span>
+        {entry.also.map((x) => (
+          <p class="log-also">{x.text} <span class="log-src">{cited(x.source_ids).map((s) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{shortName(s)}, {formatDate(s.published)}</a>)}</span></p>
+        ))}
+      </section>
+    ) : null}
+
+    <nav class="log-nav" aria-label="Other days">
+      {prev ? <a href={withBase(dayPath(prev.date))}>← Day {dayOf(prev.date)}</a> : <span />}
+      {next ? <a href={withBase(dayPath(next.date))}>Day {dayOf(next.date)} →</a> : null}
+    </nav>
+  </div>
+</Base>

@@ -23,6 +23,7 @@ The base path is `/yarrow`. Builds are static; no backend, no accounts, no AI mo
 | Path | What it is |
 |---|---|
 | `data/v1/{routes,claims,incidents,sources,entities,edges}.json` | Canonical, versioned data. Schemas in `schema/v1/`. |
+| `data/v1/log.json` | The daily log of the 60-day clock, newest entry first. The clock takes its answer from the newest entry. |
 | `data/v1/derived/compute-areas.json` | Data-centre totals by area, from Prismatic's London Compute Ring, with disclosure rules applied (`npm run derive:compute`). |
 | `data/v1/derived/electricity-consumption-2024.json` | DESNZ local electricity use, 2024. |
 | `data/geo/*.geojson` | Map layers built from cached raw files (`npm run build:geo`). |

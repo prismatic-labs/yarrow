@@ -1,0 +1,53 @@
+---
+import Base from "../../layouts/Base.astro";
+import { log } from "../../lib/data";
+import { answer, calendar, dayOf, dayPath, end, firstColumn, watch } from "../../lib/log";
+import { formatDate, withBase } from "../../lib/format";
+
+const latest = log[0];
+const short = (iso: string) => {
+  const [d, m] = formatDate(iso).split(" ");
+  return `${d} ${m.slice(0, 3)}`;
+};
+---
+<Base title="Daily log · Yarrow" current="log" description="Has AI disrupted power, water or food supplies since the 60-day warning of 10 December 2026? A calendar of every check, with sources.">
+  <div class="page log">
+    <span class="kicker">Daily log</span>
+    <h1>Has AI disrupted our power, water or food?</h1>
+    <p class="lede">
+      On {formatDate(watch.from)}, Microsoft's president warned that an AI accident could disrupt water, food or power within {watch.days} days. Until {formatDate(end)}, this calendar records what each check of the news found.
+    </p>
+
+    <a class={`cal-latest ${latest.happened ? "yes" : ""}`} href={withBase(dayPath(latest.date))}>
+      <span class="log-date">Latest check · Day {dayOf(latest.date)} of {watch.days} · {formatDate(latest.date)}</span>
+      <b>{answer(latest)}</b>
+      <span class="cal-sum">{latest.summary}</span>
+      <span class="cal-go">Read day {dayOf(latest.date)} →</span>
+    </a>
+
+    <h2 class="cal-h">All {watch.days} days</h2>
+    <div class="cal-week" aria-hidden="true">{["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((d) => <span>{d}</span>)}</div>
+    <ol class="cal" style={`--first:${firstColumn}`}>
+      {calendar.map(({ day, date, entry }) => (
+        <li>
+          {entry ? (
+            <a class={`cal-day ${entry.happened ? "yes" : "no"}`} href={withBase(dayPath(date))} aria-label={`Day ${day}, ${formatDate(date)}: ${answer(entry)}`}>
+              <span class="cal-n">{day}</span><span class="cal-d">{short(date)}</span><span class="cal-a">{answer(entry)}</span>
+            </a>
+          ) : (
+            <span class="cal-day" aria-label={`Day ${day}, ${formatDate(date)}: ${day === 0 ? "the warning" : "no entry"}`}>
+              <span class="cal-n">{day}</span><span class="cal-d">{short(date)}</span>{day === 0 ? <span class="cal-a">The warning</span> : date < latest.date ? <span class="cal-a">No entry</span> : null}
+            </span>
+          )}
+        </li>
+      ))}
+    </ol>
+    <ul class="cal-key">
+      <li><i class="no"></i>Checked: not so far</li>
+      <li><i class="yes"></i>Checked: yes, it has happened</li>
+      <li><i></i>No entry</li>
+    </ul>
+
+    <p class="log-rule">The answer becomes yes if a credible public report shows that AI was involved in cutting water, food or power supplies to the public, anywhere in the world. <a href={withBase("method/#clock")}>How the check works</a></p>
+  </div>
+</Base>

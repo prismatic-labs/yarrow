@@ -93,6 +93,7 @@ p { margin: 0; }
 .wordmark span { font-family: var(--display); font-weight: 500; letter-spacing: 0.32em; font-size: 0.95rem; }
 .wordmark svg { width: 22px; height: 22px; }
 .site-nav { display: flex; gap: 22px; font-size: 0.88rem; }
+.nav-short { display: none; }
 .site-nav a { text-decoration: none; color: var(--ivory-2); padding: 4px 0; border-bottom: 1px solid transparent; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ivory); border-bottom-color: var(--sage); }
 
@@ -901,7 +902,8 @@ p { margin: 0; }
   .wordmark span { letter-spacing: 0.12em; font-size: 0.8rem; }
   .beta-pill { margin-left: 6px; padding: 1px 6px; font-size: 0.56rem; }
   .site-nav { gap: 10px; font-size: 0.76rem; }
-  .site-nav a.nav-home { display: none; }
+  .site-nav a.nav-home, .site-nav .nav-full { display: none; }
+  .site-nav .nav-short { display: inline; }
 }
 
 /* Start from what you would notice: impacts are physical disruption, so amber */
@@ -1233,3 +1235,51 @@ p { margin: 0; }
 .map-caption.home-q { max-width: 360px; }
 .map-caption.home-q b { display: block; color: var(--ivory); font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
 .ftag.real.maybe { border-style: dashed; }
+
+/* The daily log: a calendar of 60 days, and one page for each day checked */
+.page .log-rule { margin-top: 26px; font-size: 0.9rem; max-width: 46em; }
+.log-date { display: block; font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--amber); }
+.cal-latest { display: block; margin-top: 30px; padding: 18px 20px; border: 1px solid var(--rule-2); border-radius: 10px; text-decoration: none; }
+.cal-latest:hover { border-color: var(--sage); }
+.cal-latest b { display: block; margin: 6px 0; font-family: var(--display); font-weight: 400; font-size: 1.6rem; }
+.cal-latest.yes b { color: var(--amber); }
+.cal-sum { display: block; color: var(--ivory-2); max-width: 46em; }
+.cal-go { display: inline-block; margin-top: 10px; text-decoration: underline; text-decoration-color: var(--sage); text-underline-offset: 3px; }
+.page .cal-h { margin: 40px 0 12px; }
+.cal-week, .cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.cal-week { margin-bottom: 6px; font-family: var(--mono); font-size: 0.7rem; color: var(--ivory-3); }
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li:first-child { grid-column-start: var(--first); }
+.cal-day { display: flex; flex-direction: column; min-height: 84px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 4px; color: var(--ivory-3); text-decoration: none; }
+.cal-n { font-family: var(--display); font-size: 1.3rem; line-height: 1.1; }
+.cal-d { font-size: 0.74rem; }
+.cal-a { margin-top: auto; font-size: 0.8rem; }
+.cal-day.no { background: rgba(236, 231, 220, 0.13); border-color: var(--ivory-3); color: var(--ivory); }
+.cal-day.yes { background: var(--amber); border-color: var(--amber); color: var(--bg); }
+a.cal-day:hover { border-color: var(--sage); }
+.cal-key { display: flex; flex-wrap: wrap; gap: 6px 22px; list-style: none; margin: 14px 0 0; padding: 0; font-size: 0.84rem; }
+.cal-key li { display: inline-flex; align-items: center; gap: 8px; }
+.cal-key i { width: 14px; height: 14px; border: 1px solid var(--rule-2); border-radius: 3px; }
+.cal-key i.no { background: rgba(236, 231, 220, 0.13); border-color: var(--ivory-3); }
+.cal-key i.yes { background: var(--amber); border-color: var(--amber); }
+.log-back { display: inline-block; margin-bottom: 26px; font-size: 0.88rem; }
+.page .log-answer { display: block; color: var(--ivory-2); }
+.page .log-answer.yes { color: var(--amber); }
+.log-item { margin-top: 36px; }
+.page .log-item h2 { margin: 4px 0 12px; font-size: 1.25rem; }
+.log-item dl { display: grid; grid-template-columns: 150px 1fr; gap: 10px 20px; margin: 0; }
+.log-item dt { padding-top: 3px; font-size: 0.84rem; color: var(--ivory-3); }
+.log-item dd { margin: 0; max-width: 42em; color: var(--ivory-2); }
+.log-src { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.84rem; }
+.page .log-also { margin-top: 8px; max-width: 46em; }
+.log-also .log-src { display: inline-flex; }
+.log-nav { display: flex; justify-content: space-between; margin-top: 48px; }
+@media (max-width: 640px) {
+  .log-item dl { grid-template-columns: 1fr; gap: 2px; }
+  .log-item dd { margin-bottom: 12px; }
+  .cal-week, .cal { gap: 4px; }
+  .cal-day { min-height: 54px; padding: 6px 5px; }
+  .cal-n { font-size: 1.05rem; }
+  .cal-d { font-size: 0.64rem; white-space: nowrap; }
+  .cal-a { display: none; }
+}

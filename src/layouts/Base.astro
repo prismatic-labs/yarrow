@@ -5,7 +5,7 @@ import { withBase } from "../lib/format";
 interface Props {
   title: string;
   description?: string;
-  current?: "atlas" | "evidence" | "coverage" | "method";
+  current?: "atlas" | "log" | "evidence" | "coverage" | "method";
 }
 const { title, description = "Eight ways AI could affect the power, water and food people depend on, with the evidence for every step. UK, London first.", current = "atlas" } = Astro.props;
 // Link previews: absolute URLs, so a shared link shows the title, description and card image.
@@ -13,6 +13,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(withBase("og.png"), Astro.site).href;
 const nav = [
   { id: "atlas", label: "Risks", href: withBase("") },
+  { id: "log", label: "Daily log", short: "Log", href: withBase("log/") },
   { id: "evidence", label: "Evidence", href: withBase("evidence/") },
   { id: "coverage", label: "Coverage", href: withBase("coverage/") },
   { id: "method", label: "Method", href: withBase("method/") },
@@ -53,7 +54,7 @@ const nav = [
       </a>
       <a class="beta-pill" href={withBase("method/")} title="Yarrow is in beta: wording and figures may change">Beta</a>
       <nav class="site-nav" aria-label="Main">
-        {nav.map((n) => <a href={n.href} class={n.id === "atlas" ? "nav-home" : undefined} aria-current={current === n.id ? "page" : undefined}>{n.label}</a>)}
+        {nav.map((n) => <a href={n.href} class={n.id === "atlas" ? "nav-home" : undefined} aria-current={current === n.id ? "page" : undefined}>{n.short ? <><span class="nav-full">{n.label}</span><span class="nav-short">{n.short}</span></> : n.label}</a>)}
       </nav>
     </header>
     <main id="main">
