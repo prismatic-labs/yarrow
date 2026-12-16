@@ -19,6 +19,9 @@ const n = dayOf(entry.date);
 const cited = (ids: string[]) => ids.map((id) => sourceById.get(id)).filter((s): s is Source => Boolean(s));
 // "Woolworths Group (announcement to ...)" reads as "Woolworths Group" in a source line.
 const shortName = (s: Source) => s.publisher.replace(/\s*\(.*\)/, "").split(",")[0];
+// Two sources that would read the same show their titles instead.
+const dated = (s: Source) => `${shortName(s)}, ${formatDate(s.published)}`;
+const label = (s: Source, all: Source[]) => (all.some((o) => o.id !== s.id && dated(o) === dated(s)) ? `${shortName(s)}: ${s.title}` : dated(s));
 ---
 <Base title={`Day ${n} of ${watch.days}: has AI disrupted our power, water or food? ${answer(entry)}`} current="log" description={entry.summary}>
   <div class="page log">
@@ -32,10 +35,10 @@ const shortName = (s: Source) => s.publisher.replace(/\s*\(.*\)/, "").split(",")
         <h2>{x.title}</h2>
         <dl>
           <dt>What happened</dt><dd>{x.what.split("\n").map((p) => <p>{p}</p>)}</dd>
-          <dt>Was AI involved?</dt><dd>{x.ai}</dd>
+          <dt>Was AI involved?</dt><dd>{x.ai.split("\n").map((p) => <p>{p}</p>)}</dd>
           <dt>Does it count?</dt><dd>{x.counts}</dd>
           <dt>Sources</dt>
-          <dd class="log-src">{cited(x.source_ids).map((s) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{shortName(s)}, {formatDate(s.published)}</a>)}</dd>
+          <dd class="log-src">{cited(x.source_ids).map((s, _, all) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{label(s, all)}</a>)}</dd>
         </dl>
       </section>
     ))}
@@ -43,7 +46,7 @@ const shortName = (s: Source) => s.publisher.replace(/\s*\(.*\)/, "").split(",")
       <section class="log-item">
         <span class="kicker">Also checked</span>
         {entry.also.map((x) => (
-          <p class="log-also">{x.text} <span class="log-src">{cited(x.source_ids).map((s) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{shortName(s)}, {formatDate(s.published)}</a>)}</span></p>
+          <p class="log-also">{x.text} <span class="log-src">{cited(x.source_ids).map((s, _, all) => <a href={s.url} title={s.title} target="_blank" rel="noopener noreferrer">{label(s, all)}</a>)}</span></p>
         ))}
       </section>
     ) : null}

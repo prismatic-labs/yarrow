@@ -2,6 +2,76 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-16",
+      "checked": "2026-12-16T15:02Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. Fresh food is still short in many Woolworths stores in Australia. A security researcher suspects that AI was used to hack the company, but this has not been confirmed.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Woolworths in Australia will not restart online shopping until the new year",
+          "what": "This is in today's log because the shortages are continuing. Woolworths reported cyber attacks on 4 and 8 December. On 16 December it said online shopping would not return until the new year, although some products can be ordered through the delivery service DoorDash. It said every store was open and receiving deliveries, but many had gaps in supply. Stores in Adelaide, south-east Queensland, Melbourne and Sydney were the worst affected. The Australian Associated Press said the company had struggled to supply meat, fresh produce and dairy to all its stores.\nStaff are checking stock by hand, according to staff and internal messages seen by ABC News. The chief executive told them that \"running a 2026 retail business on 1980s processes takes remarkable ingenuity and grit\". The company reported small improvements in regional Victoria.",
+          "ai": "Claimed, but not confirmed. Volodymyr Diachenko, a security researcher who says he found the stolen data online, told ABC News that it had the hallmarks of an AI-assisted hack. The article does not give his evidence, or say whether he meant the attack that disrupted deliveries. His own post about the data does not mention AI. Woolworths said the claims about the data were unverified and part of its investigation. Yesterday's entry covered a former head of Australia's cyber security agency, who also thought AI was involved.\nAustralia's prime minister said on 11 December that AI is a major factor in the rise in cyber attacks worldwide, but \"not the cause of every incident\". On 14 December the home affairs minister, asked about the AI models used in the recent attacks in Australia, said information on the specific attacks was still being held by the Australian Signals Directorate, the government's cyber security agency.",
+          "counts": "No, on the evidence so far. Food is short, but this check found no confirmation from the company or the authorities that AI was used in the attack that disrupted deliveries. Woolworths reported that attack on 8 December, before the warning.",
+          "source_ids": [
+            "woolworths-asx-2026-12-16",
+            "abc-woolworths-online-2026",
+            "abc-woolworths-data-2026",
+            "diachenko-post-2026",
+            "abc-woolworths-staff-2026",
+            "aap-origin-2026",
+            "au-press-conference-2026-12-11",
+            "burke-abc730-2026-12-14"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "Canada warns that attackers are using AI to find weak points in essential services",
+          "what": "No new cut to water supplies involving AI was found. On 15 December, Canada's cyber security agency published its threat assessment for the next two years. It said water, energy and food are among the sectors most targeted by attacks on industrial equipment connected to the internet. It also said Canada has not had a high-impact incident of this kind so far, but that the threat is increasing.\nThe government published advice for households at the same time. It includes keeping some cash, printing emergency phone numbers and planning how to manage without digital services.",
+          "ai": "Yes, in the warning. The agency said attackers are using AI, in Canada and elsewhere, to identify vulnerable devices and to make attack tools. It linked this to a rise in attacks on industrial controllers in the summer of 2026, but did not say which attacks used AI or report that any of them cut a water supply.",
+          "counts": "No. It is a warning and advice, and it does not report a cut to water supplies involving AI.",
+          "source_ids": [
+            "cccs-threat-assessment-2026",
+            "cccs-digital-disruption-2026",
+            "norfolk-canada-advice-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "New York tells energy companies to plan how to run their systems by hand",
+          "what": "No power cut involving AI was found. On 11 December, the day after the warning, New York's utility regulator ordered 11 electricity, gas and steam companies to plan how they could operate their control systems by hand, if possible. They have 60 days to report on those plans. Yesterday's entry did not cover this.\nThe same order tells the companies to move to newer encryption, which protects data and commands from being read or changed. The target for their most critical systems is 15 March 2027.",
+          "ai": "Yes, as a reason for the order. The regulator said AI is speeding up research that could break the encryption in use today. It said this is not an immediate threat, but that the risk is getting closer.",
+          "counts": "No. It is a precaution, and the order does not report a power cut.",
+          "source_ids": [
+            "ny-psc-cryptography-order-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "In Japan, the drinks company Suntory stopped shipping drinks and food within the country on 11 December because of a cyber attack, and some wholesalers said deliveries had not arrived. Shipments restarted the next morning using a replacement system. The reports used here do not mention AI or shortages in shops.",
+          "source_ids": [
+            "fnn-suntory-2026",
+            "tbs-suntory-2026",
+            "nhk-suntory-2026"
+          ]
+        },
+        {
+          "text": "Origin Energy in Australia said on 16 December that someone had gained access to customer information through its online portal. It believes names, addresses and phone numbers were exposed, and does not yet know how many customers are affected. Two days earlier it had reported unauthorised access to 1Bill, its household bills service. Origin said the two incidents were unrelated. Its statement does not mention AI or any effect on electricity supply.",
+          "source_ids": [
+            "origin-asx-2026-12-16",
+            "insurancejournal-origin-2026"
+          ]
+        },
+        {
+          "text": "The city of Asheville in North Carolina took its online water payments offline as a precaution, because of a flaw in Microsoft's web server software. It had not reported an attack linked to the flaw, and said the systems that run its water treatment plants and pipe repairs were not affected. The security firm that found the flaw said it used an AI model to do so.",
+          "source_ids": [
+            "citizen-times-asheville-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "checked": "2026-12-15T13:54Z",
       "happened": false,
