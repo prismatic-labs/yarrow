@@ -962,6 +962,116 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Used for the prime minister's attribution in the headline and opening paragraph."
+    },
+    {
+      "id": "dailymail-bardwell-2026",
+      "title": "Woolworths online shopping may not return until Easter - as cyberattack cripples its systems",
+      "publisher": "Daily Mail",
+      "url": "https://www.dailymail.com/news/article-16375365/woolworths-ceo.html",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for Amanda Bardwell's answer on Seven's Sunrise on 17 December (Australian time). 7NEWS, from the same broadcaster, reported the interview without this remark. The broadcast itself was not checked."
+    },
+    {
+      "id": "abc-woolworths-briefing-2026",
+      "title": "Inside the briefing given to Woolworths staff as supermarket deals with cyber attack fallout",
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for what the chief executive told staff and ABC News about recovery and the criminal investigation, and for the effect on farmers."
+    },
+    {
+      "id": "1news-slay-2026",
+      "title": "How a self-help tool was 'weaponised' in Woolworths hack",
+      "publisher": "1News, with Australian Associated Press",
+      "url": "https://www.1news.co.nz/2026/12/17/how-a-self-help-tool-was-weaponised-in-woolworths-hack/",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for Jill Slay's comments to the Australian Associated Press. The agency's own page was later rewritten and no longer carries them."
+    },
+    {
+      "id": "aap-hoarding-2026",
+      "title": "Data protection pleas as hoarding calls hosed down",
+      "publisher": "Australian Associated Press",
+      "url": "https://aapnews.aap.com.au/news/how-self-help-tool-was-weaponised-in-woolworths-hack",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for where fresh produce is short, and for the minister's advice not to hoard. The page was rewritten during the day; this is the version read on 17 December."
+    },
+    {
+      "id": "ncsc-ch-ai-agents-2026",
+      "title": "AI agents are changing the cyberthreat situation: NCSC urges companies to act swiftly",
+      "publisher": "National Cyber Security Centre (Switzerland)",
+      "url": "https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-17",
+      "licence": "Swiss federal government; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "Used for the sectors with confirmed cases, the number of reports and the statement on outages. It does not name the organisations attacked."
+    },
+    {
+      "id": "srf-axpo-2026",
+      "title": "Axpo von Cyberangriff betroffen – Stromversorgung läuft normal",
+      "publisher": "SRF (Switzerland)",
+      "url": "https://www.srf.ch/news/schweiz/massnahmen-eingeleitet-axpo-von-cyberangriff-betroffen-stromversorgung-laeuft-normal",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "In German. Reports the company's short statement that its grids and power plants were not affected."
+    },
+    {
+      "id": "telex-irrigation-2026",
+      "title": "The first hacker attack against a Hungarian industrial system with physical consequences",
+      "publisher": "Telex (Hungary)",
+      "url": "https://telex.hu/english/2026/12/17/the-first-hacker-attack-against-a-hungarian-industrial-system-with-physical-consequences",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Reports an analysis by Tamás Kocsis, based on screenshots and videos that the group published. No confirmation from the system's owner is reported."
+    },
+    {
+      "id": "sun-nigeria-grid-2026",
+      "title": "Nigeria's national power grid collapses, throws country in darkness",
+      "publisher": "The Sun (Nigeria)",
+      "url": "https://thesun.ng/nigerias-national-power-grid-collapses-throws-country-in-darkness/",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the grid operator's account of which lines disconnected and its statement that the cause is being investigated."
+    },
+    {
+      "id": "allafrica-nigeria-grid-2026",
+      "title": "Nigeria: Nationwide Blackout As National Grid Collapses Again, Drops to 0.5mw",
+      "publisher": "allAfrica",
+      "url": "https://allafrica.com/stories/202612170127.html",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the fall in electricity generation. Published figures for the lowest point differ."
+    },
+    {
+      "id": "sbs-preparedness-2026",
+      "title": "Other countries are preparing for the worst. What's Australia's plan?",
+      "publisher": "SBS News (Australia)",
+      "url": "https://www.sbs.com.au/news/article/australia-cyber-attack-and-preparedness-plan/6dhqkprnq",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-17",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the UK government's advice to households."
     }
   ]
 }

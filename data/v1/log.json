@@ -2,6 +2,66 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-17",
+      "checked": "2026-12-17T13:39Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. The chief executive of Woolworths in Australia has linked its cyber attacks to AI, but this check found no confirmation that AI was used in the attack that left stores short of fresh food.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Woolworths' chief executive links its cyber attacks to AI",
+          "what": "This is in today's log because the shortages are continuing and there are new claims about AI. The Australian Associated Press reported shortages of fresh produce in south-east Queensland, Melbourne, Sydney and South Australia. Some farmers have been unable to send the company their produce.\nThe chief executive, Amanda Bardwell, told staff that \"full operational recovery will take many months\". She told ABC News that online shopping should be back in weeks rather than months, and that there is a criminal investigation.",
+          "ai": "Claimed, but not confirmed for the attack that disrupted deliveries. Woolworths reported two incidents: the theft of customer data on 4 December, and the attack on 8 December that disrupted deliveries. On 17 December a television presenter asked Bardwell why Australians should still trust the company after their data was exposed. She replied that \"we're in a completely new era of AI powered cyber attacks and that is unfortunately what has happened here\". The Daily Mail's report of the interview does not say what evidence the company has, or whether she also meant the attack on 8 December.\nJill Slay, a cyber security expert at Adelaide University, told the Australian Associated Press that \"what I understand has happened\" is that someone used ARTEX. Australia's home affairs minister has called ARTEX the most notable of the AI tools that criminal gangs now have. The report does not say how Slay knows this, and the minister did not say ARTEX was used against Woolworths.",
+          "counts": "No, on the evidence so far. It would count if the company, the authorities or a named investigator said that AI was used in the attack on 8 December. That attack came before the warning, but the shortages are happening during the 60 days. The Method page now says that such cases count.",
+          "source_ids": [
+            "dailymail-bardwell-2026",
+            "abc-woolworths-briefing-2026",
+            "1news-slay-2026",
+            "aap-hoarding-2026",
+            "woolworths-asx-2026-12-16",
+            "au-press-conference-2026-12-11"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "Hackers start four wells at an irrigation system in Hungary",
+          "what": "No new cut to water supplies involving AI was found. On 17 December, the Hungarian news site Telex reported that a pro-Russian group called Z-Alliance had got into the controls of an irrigation system and started the pumps at four wells. The cyber security expert Tamás Kocsis, who analysed the group's screenshots and videos, described it as the first attack on an industrial system in Hungary with physical effects. The report does not mention any effect on drinking water.",
+          "ai": "None reported.",
+          "counts": "No. Water supplies to the public were not cut, and no part played by AI was reported.",
+          "source_ids": [
+            "telex-irrigation-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Switzerland confirms attacks by AI agents in sectors including energy",
+          "what": "No power cut involving AI was found. On 16 December, Switzerland's National Cyber Security Centre said it had received 101 reports of cyber attacks from operators of essential services in the first two weeks of December. Until recently it received about 40 a month. It said none of the attacks it knows of had caused an outage, and that services were interrupted only where organisations took systems offline as a precaution.\nOn the same day Axpo, Switzerland's largest electricity producer, said it had been attacked. It said its grids and power plants were not affected, and did not say which systems were.",
+          "ai": "Yes, in some of the attacks in Switzerland. The agency has confirmed cases that used AI agents (AI systems that choose and carry out the steps of an attack) in eight sectors, including energy. It did not name the organisations. The report on Axpo does not mention AI.",
+          "counts": "No. AI was involved in some attacks, but no power cut was reported.",
+          "source_ids": [
+            "ncsc-ch-ai-agents-2026",
+            "srf-axpo-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Nigeria had a nationwide power cut on 16 December. Electricity generation fell from about 2,831 megawatts to almost nothing within an hour, after several transmission lines disconnected. The grid operator is investigating the cause. The reports used here do not mention AI or a cyber attack.",
+          "source_ids": [
+            "sun-nigeria-grid-2026",
+            "allafrica-nigeria-grid-2026"
+          ]
+        },
+        {
+          "text": "Governments are giving households different advice. On 17 December, Australia's cyber security minister told people not to hoard, because supermarket supplies are under pressure. New Zealand is asking people to keep three days of essentials, and the UK has given similar advice since October.",
+          "source_ids": [
+            "aap-hoarding-2026",
+            "sbs-preparedness-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "checked": "2026-12-16T15:02Z",
       "happened": false,
