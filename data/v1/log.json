@@ -2,6 +2,75 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-18",
+      "checked": "2026-12-18T17:57Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. Two sources told the ABC that AI appeared to play a crucial role in a November cyber attack on the Australian supermarket chain Coles, but the reports describe no cut to food supplies caused by it since 10 December. Australia's home affairs minister linked Woolworths to AI-powered tools, but said he was not referring to any individual attack.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Sources say AI was likely used in a November attack on Coles",
+          "what": "This is in today's log because of new reporting on an older attack. On 18 December, the ABC reported that a cyber attack on Coles, Australia's second-largest supermarket chain, did more damage than the company disclosed at the time. The attack started late on 13 November. According to internal messages seen by the ABC, three supermarkets went offline from the Coles network but still served customers in store, the refunds system was unavailable for a time, distribution centres were disrupted, and staff had to plan deliveries by hand. Coles says its experts consider the incident to be contained.\nOn 16 December, customers and staff reported outages of Coles systems. A Coles source told the ABC that this was a separate attack that flooded the network with junk traffic. Coles did not confirm this, and said only that there had been issues with the speed of its online shop.",
+          "ai": "Reported, but not confirmed by Coles or the authorities. Two sources with knowledge of the incident told the ABC that AI appeared to play a crucial role. One of them said the speed and the tactics of the attack indicated that the attacker had used new AI tools that could speed up and automate hacking. Some staff were told at an information session last week that AI had been involved. Coles declined to comment on the specific claims.",
+          "counts": "No. The three stores kept serving customers, and the reports describe no cut to food supplies to the public since 10 December caused by this attack.",
+          "source_ids": [
+            "abc-coles-ai-2026",
+            "nightly-coles-stock-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Australia's home affairs minister links Woolworths to AI-powered tools",
+          "what": "This is in today's log because the shortages are continuing, and because of a statement on 17 December that the previous check missed. Fresh food is still short at many Woolworths stores, in all states and territories except Western Australia, Tasmania and the Northern Territory. On 17 December, the company said supplies to stores in regional Victoria, regional New South Wales and the ACT were starting to improve, and that it was sending milk, eggs and poultry straight to stores instead of through its distribution centres.\nSome farmers are throwing away produce they cannot sell. Neil Handasyde, a strawberry grower in Western Australia, told the Australian Associated Press that he had stopped picking half his farm.",
+          "ai": "Linked, but not confirmed for the attack that disrupted deliveries. At a press conference on 17 December, the home affairs minister, Tony Burke, said: \"The AI powered tools are effectively what we're looking at with Woolworths and Australia Post\". In the same sentence he said he was speaking \"without referring specifically to any individual attack\". Later he said that, because of criminal investigations, he would not say \"what technology is being used in which situation\". He did not say which of the two Woolworths attacks he meant.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries. That attack came before the warning, but the shortages are happening during the 60 days.",
+          "source_ids": [
+            "au-press-conference-2026-12-17",
+            "smartcompany-farmers-2026",
+            "nightly-coles-stock-2026"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "No cut to water supplies involving AI was found",
+          "what": "The closest news is from Kentucky in the US, reported on 16 December and found during today's check. On 13 December, Paintsville Utilities, the agency of the city of Paintsville that runs its water, wastewater and gas systems, found what it called an \"unexpected, catastrophic outage\" of its computer systems, and on 15 December it called this a cyber security incident. In a statement read by the chairman of the utilities commission, Grady Underwood, at an emergency meeting, it said water production, treatment and distribution, wastewater collection and gas service were still running. The outage disrupted credit card payments. The utility has not said what kind of incident it was.",
+          "ai": "None reported.",
+          "counts": "No. Water supplies were not cut, and no part played by AI was reported.",
+          "source_ids": [
+            "paintsville-herald-2026",
+            "kypsc-paintsville-2013"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Cyber attacks on two of Poland's largest energy companies",
+          "what": "No power cut involving AI was found. On 17 December, Orlen, Poland's main oil refiner and gas wholesaler, said it had been hit by a cyber attack. It stopped gas trading on the Polish power exchange, its refinery at Płock was disconnected from IT systems, and card payments were disrupted at some of its petrol stations. It closed all 30 of its petrol stations in Lithuania, and seven had reopened by the morning of 18 December. Orlen said its refineries and power plants were working normally. On 18 December, Poland's digital affairs minister, Krzysztof Gawkowski, said the attackers had used ransomware.\nAlso on 17 December, the electricity company Tauron, which supplies nearly 6 million customers, said attackers might have taken customer data from the systems of two of its retail companies. Gawkowski said Tauron's operations were not threatened.",
+          "ai": "None reported for these attacks. Gawkowski said Poland expects more attacks, \"including those that leverage advanced AI tools\".",
+          "counts": "No. Neither company reported a power cut, and no part played by AI was reported.",
+          "source_ids": [
+            "reuters-orlen-2026",
+            "therecord-orlen-tauron-2026",
+            "polskieradio-orlen-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "On 18 December, Coles said it was sending about 30 per cent more fresh produce and up to 30 per cent more milk and bread to its stores and online shop, and asked customers to shop early. Its supply chain chief, Matt Swindells, told the Daily Telegraph that Coles would not be able to meet demand on 23 and 24 December, and possibly on 22 December.",
+          "source_ids": [
+            "nightly-coles-stock-2026",
+            "fmt-coles-christmas-2026"
+          ]
+        },
+        {
+          "text": "Nigeria's national grid failed again on 17 December, less than a day after the nationwide power cut of 16 December. The system operator said the failure followed a sudden loss of generation, and that sabotage or other external interference could not be ruled out. It is investigating with security agencies. The report used here does not mention AI.",
+          "source_ids": [
+            "punch-nigeria-grid-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "checked": "2026-12-17T13:39Z",
       "happened": false,
@@ -11,21 +80,22 @@
           "reach": "food",
           "title": "Woolworths' chief executive links its cyber attacks to AI",
           "what": "This is in today's log because the shortages are continuing and there are new claims about AI. The Australian Associated Press reported shortages of fresh produce in south-east Queensland, Melbourne, Sydney and South Australia. Some farmers have been unable to send the company their produce.\nThe chief executive, Amanda Bardwell, told staff that \"full operational recovery will take many months\". She told ABC News that online shopping should be back in weeks rather than months, and that there is a criminal investigation.",
-          "ai": "Claimed, but not confirmed for the attack that disrupted deliveries. Woolworths reported two incidents: the theft of customer data on 4 December, and the attack on 8 December that disrupted deliveries. On 17 December a television presenter asked Bardwell why Australians should still trust the company after their data was exposed. She replied that \"we're in a completely new era of AI powered cyber attacks and that is unfortunately what has happened here\". The Daily Mail's report of the interview does not say what evidence the company has, or whether she also meant the attack on 8 December.\nJill Slay, a cyber security expert at Adelaide University, told the Australian Associated Press that \"what I understand has happened\" is that someone used ARTEX. Australia's home affairs minister has called ARTEX the most notable of the AI tools that criminal gangs now have. The report does not say how Slay knows this, and the minister did not say ARTEX was used against Woolworths.",
-          "counts": "No, on the evidence so far. It would count if the company, the authorities or a named investigator said that AI was used in the attack on 8 December. That attack came before the warning, but the shortages are happening during the 60 days. The Method page now says that such cases count.",
+          "ai": "Claimed, but not confirmed for the attack that disrupted deliveries. Woolworths reported two incidents: the theft of customer data on 4 December, and the attack on 8 December that disrupted deliveries. On 17 December a television presenter asked Bardwell why Australians should still trust the company after their data was exposed. She replied that \"we're in a completely new era of AI powered cyber attacks and that is unfortunately what has happened here\". The Daily Mail's report of the interview does not say what evidence the company has, or whether she also meant the attack on 8 December.\nJill Slay, a cyber security expert at Adelaide University, told the Australian Associated Press that, as she understands it, criminals used ARTEX, an open-source AI tool made for security testing, to hack Woolworths. Switzerland's cyber security agency says tools of this kind can be used both by security specialists and by attackers. The report does not say how Slay knows this, or which of the two attacks she meant.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December. That attack came before the warning, but the shortages are happening during the 60 days. The Method page now says that such cases count.",
           "source_ids": [
             "dailymail-bardwell-2026",
             "abc-woolworths-briefing-2026",
             "1news-slay-2026",
             "aap-hoarding-2026",
             "woolworths-asx-2026-12-16",
-            "au-press-conference-2026-12-11"
+            "ncsc-ch-first-cases-2026",
+            "ncsc-ch-ai-report-2026"
           ]
         },
         {
           "reach": "water",
-          "title": "Hackers start four wells at an irrigation system in Hungary",
-          "what": "No new cut to water supplies involving AI was found. On 17 December, the Hungarian news site Telex reported that a pro-Russian group called Z-Alliance had got into the controls of an irrigation system and started the pumps at four wells. The cyber security expert Tamás Kocsis, who analysed the group's screenshots and videos, described it as the first attack on an industrial system in Hungary with physical effects. The report does not mention any effect on drinking water.",
+          "title": "Hackers switch on well pumps at an irrigation system in Hungary",
+          "what": "No new cut to water supplies involving AI was found. On 17 December, the Hungarian news site Telex reported that a pro-Russian group called Z-Alliance had got into the controls of an irrigation system that was shut down, and switched on the pumps at four wells. The cyber security expert Tamás Kocsis, who wrote about the attack on his blog, said the area was probably being watered as a result. He described it as the first attack on an industrial system in Hungary with physical effects. The report does not mention any effect on drinking water.",
           "ai": "None reported.",
           "counts": "No. Water supplies to the public were not cut, and no part played by AI was reported.",
           "source_ids": [

@@ -1072,6 +1072,149 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Used for the UK government's advice to households."
+    },
+    {
+      "id": "ncsc-ch-first-cases-2026",
+      "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+      "publisher": "National Cyber Security Centre (Switzerland)",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-17",
+      "licence": "Swiss federal government; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "Names ARTEX as an example of an AI agent tool, and says such tools can be used both by security specialists and by attackers."
+    },
+    {
+      "id": "abc-coles-ai-2026",
+      "title": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for what two unnamed sources and internal messages told the ABC about the November attack on Coles and its effects, and for the outage on 16 December. Coles declined to comment on these claims."
+    },
+    {
+      "id": "nightly-coles-stock-2026",
+      "title": "Tony Burke warns against panic buying as Coles beefs up supermarket stock levels ahead of Christmas rush",
+      "publisher": "The Nightly",
+      "url": "https://thenightly.com.au/business/tony-burke-warns-against-panic-buying-as-coles-beefs-up-supermarket-stock-levels-ahead-of-christmas-rush-c-23315449",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the extra stock Coles is sending to its stores, and for Woolworths' update of 17 December on supplies to its stores."
+    },
+    {
+      "id": "fmt-coles-christmas-2026",
+      "title": "Australia's Coles boosts supply to avert Christmas shortages after hack on rival",
+      "publisher": "Free Malaysia Today, with Agence France-Presse",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/australia-s-coles-boosts-supply-to-avert-christmas-shortages-after-hack-on-rival",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for Matt Swindells' warning that Coles will not be able to meet demand on the last days before Christmas, which he gave to the Daily Telegraph."
+    },
+    {
+      "id": "smartcompany-farmers-2026",
+      "title": "“Just killing us”: Farmers count the cost of Woolworths cyber attack",
+      "publisher": "SmartCompany, with Australian Associated Press",
+      "url": "https://www.smartcompany.com.au/economy/killing-us-farmers-count-cost-of-woolworths-cyber-attack/",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the effect on farmers, and for Woolworths' statement that it is sending some stock straight to stores."
+    },
+    {
+      "id": "paintsville-herald-2026",
+      "title": "Law firm hired to investigate Paintsville Utilities 'cybersecurity incident'",
+      "publisher": "The Paintsville Herald",
+      "url": "https://paintsvilleherald.com/news/law-firm-hired-to-investigate-paintsville-utilities-cybersecurity-incident/article_673f4458-1029-4030-9c0f-dcbe34f972cc.html",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the statement read at the utilities commission's emergency meeting on 15 December. The statement does not say what kind of incident it was."
+    },
+    {
+      "id": "reuters-orlen-2026",
+      "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+      "publisher": "Reuters",
+      "url": "https://www.yahoo.com/news/world/articles/polands-orlen-hit-cyberattack-halts-122106606.html",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Read on Yahoo News. Used for what Orlen said on 17 December, and for the digital affairs minister's remark about AI tools."
+    },
+    {
+      "id": "therecord-orlen-tauron-2026",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "publisher": "The Record from Recorded Future News",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the minister's confirmation on 18 December that ransomware was used against Orlen, for the petrol stations closed outside Poland, and for the incident at Tauron."
+    },
+    {
+      "id": "kypsc-paintsville-2013",
+      "title": "Order in Case No. 2013-00183: Application of Appalachian Waste Control, Inc. to transfer ownership and control",
+      "publisher": "Kentucky Public Service Commission",
+      "url": "https://psc.ky.gov/order_vault/orders_2013/201300183_07192013.pdf",
+      "published": "2013-07-19",
+      "retrieved": "2026-12-18",
+      "licence": "Not stated; quoted briefly",
+      "source_type": "regulator",
+      "method_note": "Used only for what Paintsville Utilities is: an agency of the city of Paintsville that runs its water, wastewater and gas systems. The order is from 2013."
+    },
+    {
+      "id": "au-press-conference-2026-12-17",
+      "title": "Press conference, 17 December 2026 (transcript)",
+      "publisher": "Australian Government (Minister for Home Affairs)",
+      "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-17122026.aspx",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-18",
+      "licence": "Commonwealth of Australia; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "Used for what Tony Burke said about AI-powered tools and Woolworths. In the same sentence he says he is not referring to any individual attack, and later he declines to say which technology was used in which case."
+    },
+    {
+      "id": "ncsc-ch-ai-report-2026",
+      "title": "Cyber Threats and Defence in the Age of AI",
+      "publisher": "National Cyber Security Centre (Switzerland)",
+      "url": "https://www.bacs.admin.ch/dam/en/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-EN.pdf",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-18",
+      "licence": "Swiss federal government; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "Used for the statement on page 3 that ARTEX is an open-source tool, publicly available free of charge."
+    },
+    {
+      "id": "punch-nigeria-grid-2026",
+      "title": "Second grid collapse in 24 hours may be sabotage: NISO",
+      "publisher": "Punch (Nigeria)",
+      "url": "https://punchng.com/second-grid-collapse-in-24-hours-may-be-sabotage-niso/",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the system operator's statement on the grid failure of 17 December. The report does not mention AI."
+    },
+    {
+      "id": "polskieradio-orlen-2026",
+      "title": "Poland working on new cybersecurity rules after attacks on energy firms: PM",
+      "publisher": "Polish Radio (English Section)",
+      "url": "https://www.polskieradio.pl/395/7786/Artykul/3765117,poland-working-on-new-cybersecurity-rules-after-attacks-on%C2%A0energy-firms-pm",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-18",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the number of Orlen's petrol stations in Lithuania that had reopened by the morning of 18 December."
     }
   ]
 }
