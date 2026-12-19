@@ -2,6 +2,37 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-19",
+      "checked": "2026-12-19T14:13Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. A Canadian city said on 14 December that AI tools were used to break into its servers, but that its water service was not affected. No power cut involving AI was found.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Woolworths says supplies are starting to stabilise",
+          "what": "This is in today's log because the shortages are continuing. In its update on 18 December, Woolworths said it was starting to see some stabilisation, but its stores still had gaps in fresh food and groceries. The largest were in south-east Queensland and South Australia, and in fresh food in Greater Melbourne and Greater Sydney. Stores in Western Australia, Tasmania and the ACT had their usual stock. The company said it had brought forward scaling up operations at its chilled and fresh distribution centre in Sydney, which had not been due to ramp up until early next year.\nOn the same day, the chief executive, Amanda Bardwell, wrote to members of the Everyday Rewards loyalty scheme in New Zealand that the investigation into the attack on 8 December had found that their personal details may have been accessed.",
+          "ai": "No new information. The company's update and the chief executive's letter do not mention AI.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "woolworths-update-2026-12-18",
+            "1news-woolworths-nz-2026"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "A Canadian city says AI tools were used to break into its servers",
+          "what": "The closest news is from Canada. On 14 December, the City of West Kelowna, in British Columbia, said it had shut down servers after a breach, and that the public could not use its online services, including access to property tax and utility billing accounts. It said critical city infrastructure, including water, was not affected. The city runs two water systems, which serve about 12,000 connections between them.\nThis is in today's log because it was only found today, and because on 19 December the city's website still said online property tax and utility bills were unavailable. It is also the first report since 10 December found by this log in which an organisation that supplies water says AI was used to break into its systems.",
+          "ai": "Yes, according to the city. It said it \"experienced a cybersecurity breach using AI tools that accessed the City's web servers and internal network and application servers\". It added that thousands of organisations are dealing with similar attacks.",
+          "counts": "No. The city says its water service was not affected.",
+          "source_ids": [
+            "westkelowna-breach-2026",
+            "westkelowna-water-2026",
+            "westkelowna-billing-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "checked": "2026-12-18T17:57Z",
       "happened": false,

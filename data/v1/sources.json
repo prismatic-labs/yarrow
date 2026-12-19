@@ -1215,6 +1215,61 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Used for the number of Orlen's petrol stations in Lithuania that had reopened by the morning of 18 December."
+    },
+    {
+      "id": "westkelowna-breach-2026",
+      "title": "West Kelowna's online services impacted due to cybersecurity breach",
+      "publisher": "City of West Kelowna",
+      "url": "https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-19",
+      "licence": "Not stated; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The city's own notice. Used for its statement that AI tools were used in the breach and that water services were not affected. It does not say when the breach happened."
+    },
+    {
+      "id": "woolworths-update-2026-12-18",
+      "title": "18 December - Update on Woolworths Services in Australia",
+      "publisher": "Woolworths Group",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/18-December-Update-on-Woolworths-Services-Australia.html",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-19",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Used for the supply update the company issued at 4.30pm on 18 December, Sydney time."
+    },
+    {
+      "id": "1news-woolworths-nz-2026",
+      "title": "Woolworths cyber-attack: NZ customer data may have been exposed",
+      "publisher": "1News",
+      "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-19",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for Amanda Bardwell's email to Everyday Rewards members in New Zealand."
+    },
+    {
+      "id": "westkelowna-water-2026",
+      "title": "Water",
+      "publisher": "City of West Kelowna",
+      "url": "https://www.westkelownacity.ca/city-services/water/",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "licence": "Not stated; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The city's water service page. Used for the number of connections served by its two water systems, Powers Creek (about 4,700) and Rose Valley (about 7,300). Some neighbourhoods receive water from private systems."
+    },
+    {
+      "id": "westkelowna-billing-2026",
+      "title": "Utility billing and rates",
+      "publisher": "City of West Kelowna",
+      "url": "https://www.westkelownacity.ca/city-hall/utility-billing-and-rates/",
+      "published": null,
+      "retrieved": "2026-12-19",
+      "licence": "Not stated; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The city's utility billing page, read on 19 December 2026. Used for its notice that online services for property tax and utility bills were still unavailable on that day."
     }
   ]
 }
