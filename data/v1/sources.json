@@ -1270,6 +1270,61 @@
       "licence": "Not stated; quoted briefly",
       "source_type": "official_report",
       "method_note": "The city's utility billing page, read on 19 December 2026. Used for its notice that online services for property tax and utility bills were still unavailable on that day."
+    },
+    {
+      "id": "csg-update-2026-12-19",
+      "title": "CSG Service Disruption Incident Updates",
+      "publisher": "CSG Systems",
+      "url": "https://www.csgi.com/csg-service-update",
+      "published": "2026-12-19",
+      "retrieved": "2026-12-20",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI."
+    },
+    {
+      "id": "valleynews-csg-2026",
+      "title": "Security incident at major payment vendor disrupts ISP billing, equipment activations and online portals",
+      "publisher": "Valley News",
+      "url": "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-20",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A local newspaper in southern California; the article was updated on 19 December. Used for CSG's description, in an update on the evening of 18 December, of \"a sophisticated, AI-assisted cyberattack\", and for the kinds of organisations whose payments were disrupted."
+    },
+    {
+      "id": "wxii-greensboro-2026",
+      "title": "Greensboro water bills impacted after cybersecurity incident hits printing vendor",
+      "publisher": "WXII 12 News",
+      "url": "https://www.wxii12.com/article/greensboro-water-bills-cybersecurity-incident/74745284",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-20",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Reports the City of Greensboro's notice. Used for the halt to printing and mailing water bills and for customers still being able to view and pay bills online."
+    },
+    {
+      "id": "kabaya-notice-2026",
+      "title": "Notice of a system failure caused by unauthorised access (in Japanese)",
+      "publisher": "Kabaya Foods",
+      "url": "https://www.kabaya.co.jp/news/sgrampttng.html",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-20",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Read with its attached PDF. Used for when the access was found (about 8am on 17 December), the work affected, and the statement that the date of recovery was not yet known. It does not mention AI. Title translated from Japanese."
+    },
+    {
+      "id": "kyodo-kabaya-2026",
+      "title": "Unauthorised access at Kabaya Foods; shipments of all products stopped (in Japanese)",
+      "publisher": "Kyodo News",
+      "url": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-20",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Read on Yahoo! News Japan. Used for the report that shipments of all products, including Tough Gummy, had stopped. Title translated from Japanese."
     }
   ]
 }

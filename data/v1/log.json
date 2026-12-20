@@ -2,6 +2,45 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-20",
+      "checked": "2026-12-20T13:25Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. A US billing company said it had been hit by what it believes was an AI-assisted cyber attack, which stopped the mailing of water bills in Greensboro, North Carolina. A Japanese sweets maker stopped shipping its products after a cyber attack, with no AI reported. No power cut involving AI was found.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "A Japanese sweets maker stops shipping after a cyber attack",
+          "what": "At about 8am on 17 December, Kabaya Foods, a sweets maker based in Okayama, Japan, found unauthorised access to a server it runs and shut down its core systems and network. It said this affected online orders, product shipping, the ordering of raw materials and invoicing, and that it did not yet know when its systems would be restored. Kyodo News reported that shipments of all its products, including Tough Gummy, had stopped.\nThis is in today's log because it was found during today's check, and the company has not announced a restart.",
+          "ai": "None reported. The company's notice does not mention AI.",
+          "counts": "No. The company has not reported any AI involvement.",
+          "source_ids": [
+            "kabaya-notice-2026",
+            "kyodo-kabaya-2026"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "A billing company says an AI-assisted attack stopped Greensboro's water bills",
+          "what": "WXII, a television station in North Carolina, reported on 18 December that the City of Greensboro could not print or mail its water bills, because CSG, the company that prints and mails them, had a cybersecurity incident. Customers could still view and pay their bills online. Since 17 December, the incident at CSG has also disrupted online payments for many US organisations, including payments tied to several large internet and TV providers, property management platforms used by landlords, and local governments, according to Valley News. On 19 December, the company said it was working with the FBI.\nThis is in today's log because it was found during today's check, and CSG's latest update, on 19 December, gave no date for restoring its services.",
+          "ai": "Yes, according to the company. In an update on 18 December, CSG described the incident as \"a sophisticated, AI-assisted cyberattack\", according to Valley News, a local newspaper in California. That update is no longer on CSG's page, which shows only its latest update. CSG has not said how AI was used.",
+          "counts": "No. The attack stopped the printing and mailing of water bills, not the supply of water.",
+          "source_ids": [
+            "wxii-greensboro-2026",
+            "valleynews-csg-2026",
+            "csg-update-2026-12-19"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "No new update from Woolworths on its supplies was found after 18 December, when it said it was starting to see some stabilisation.",
+          "source_ids": [
+            "woolworths-update-2026-12-18"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "checked": "2026-12-19T14:13Z",
       "happened": false,
