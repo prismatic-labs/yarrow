@@ -1280,7 +1280,7 @@
       "retrieved": "2026-12-20",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI."
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either."
     },
     {
       "id": "valleynews-csg-2026",
@@ -1325,6 +1325,50 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Read on Yahoo! News Japan. Used for the report that shipments of all products, including Tough Gummy, had stopped. Title translated from Japanese."
+    },
+    {
+      "id": "woolworths-update-2026-12-20",
+      "title": "20 December - Update on Woolworths Services in Australia",
+      "publisher": "Woolworths Group",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/20-december-update-on-woolworths-services-australia.html",
+      "published": "2026-12-20",
+      "retrieved": "2026-12-21",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Used for the supply update the company issued at 4pm on 20 December, Sydney time: stores open, Christmas foods given priority, stock posted on local store Facebook pages, and the state-by-state list of gaps. It does not mention AI."
+    },
+    {
+      "id": "kabaya-news-2026",
+      "title": "News (in Japanese)",
+      "publisher": "Kabaya Foods",
+      "url": "https://www.kabaya.co.jp/news/",
+      "published": null,
+      "retrieved": "2026-12-21",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's news page, read on 21 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
+    },
+    {
+      "id": "woolworths-update-2026-12-21",
+      "title": "21 December - Update on Woolworths Services in Australia",
+      "publisher": "Woolworths Group",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-21",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Used for the update the company issued at 4.30pm on 21 December, Sydney time: deliveries to stores increasing after it began restoring some core systems at several distribution centres, Christmas foods given priority, Christmas Eve opening hours, and online shopping not back until the new year. It gives no state-by-state list and does not mention AI."
+    },
+    {
+      "id": "sbs-aldi-2026",
+      "title": "Aldi confirms supplier system incident following Kmart cyberattack",
+      "publisher": "SBS News (AAP)",
+      "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8",
+      "published": "2026-12-19",
+      "retrieved": "2026-12-21",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "An AAP report published at 5.17pm on 19 December, Sydney time. Used for Aldi's confirmation that internal applications and some supplier systems were affected by a \"security incident\", and for its spokesman's statement that supply chains were not disrupted and customer data was not affected. It does not mention AI."
     }
   ]
 }

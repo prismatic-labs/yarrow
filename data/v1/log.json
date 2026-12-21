@@ -2,6 +2,50 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-21",
+      "checked": "2026-12-21T11:02Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. Woolworths said deliveries to its Australian stores were increasing after it began restoring systems at several distribution centres. Aldi Australia said on 19 December that a security incident had affected some of its supplier systems but not its supply chains. No new cut to water or power supplies involving AI was found.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Woolworths starts restoring systems at several distribution centres",
+          "what": "In an update at 4.30pm on 21 December, Sydney time, Woolworths said deliveries to its stores were \"arriving daily and are increasing\" after it began restoring some of its core systems at several distribution centres over the weekend. It said it was giving priority to Christmas foods such as hams, turkeys, prawns, cherries and mangoes, that all its supermarkets would be open until their usual closing time on Christmas Eve, and that what customers find in a store depends on when that store receives stock that day. Store teams post what fresh food and groceries they have on their local Facebook pages. Online shopping will not return until the new year, but some Woolworths groceries can be delivered through DoorDash.\nThe update does not say where stock is short. In its update at 4pm on 20 December, Woolworths said stores in Western Australia and Tasmania had their usual fresh food and groceries. Stores in every other state and territory had gaps, mostly in some fresh vegetables, meat and chilled products, and in South Australia in groceries as well. This included the ACT, where the company had said on 18 December that stores had their usual stock. The day 10 check missed the update of 20 December, which was published a few hours before that check.",
+          "ai": "No new information. Neither update mentions AI.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "woolworths-update-2026-12-21",
+            "woolworths-update-2026-12-20",
+            "woolworths-update-2026-12-18"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Aldi says a security incident affected some of its supplier systems",
+          "what": "On 19 December, Aldi Australia confirmed that some of its internal applications and some supplier systems had been affected by a \"security incident\", and that its teams were working to restore access, the news agency AAP reported. A spokesman said supply chains were not disrupted and customer data was not affected. The company declined to give further details.\nThis is in today's log because it was found during today's check. The day 9 and day 10 checks missed it.",
+          "ai": "None reported. The report of Aldi's statement does not mention AI.",
+          "counts": "No. Aldi says its supply chains were not disrupted.",
+          "source_ids": [
+            "sbs-aldi-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 10pm EST on 20 December that its services were \"beginning to come back online in stages\", and that the timing would vary by customer and platform. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "Kabaya Foods had posted no notice after the one of 18 December, and had not said when it would restart shipments.",
+          "source_ids": [
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "checked": "2026-12-20T13:25Z",
       "happened": false,
