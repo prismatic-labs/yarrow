@@ -1277,10 +1277,10 @@
       "publisher": "CSG Systems",
       "url": "https://www.csgi.com/csg-service-update",
       "published": "2026-12-19",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-22",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either."
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI."
     },
     {
       "id": "valleynews-csg-2026",
@@ -1343,10 +1343,10 @@
       "publisher": "Kabaya Foods",
       "url": "https://www.kabaya.co.jp/news/",
       "published": null,
-      "retrieved": "2026-12-21",
+      "retrieved": "2026-12-22",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's news page, read on 21 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
+      "method_note": "The company's news page, read on 21 and 22 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
     },
     {
       "id": "woolworths-update-2026-12-21",
@@ -1369,6 +1369,61 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "An AAP report published at 5.17pm on 19 December, Sydney time. Used for Aldi's confirmation that internal applications and some supplier systems were affected by a \"security incident\", and for its spokesman's statement that supply chains were not disrupted and customer data was not affected. It does not mention AI."
+    },
+    {
+      "id": "pm-press-conference-2026-12-22",
+      "title": "Press conference - Sydney, 22 December 2026 (transcript)",
+      "publisher": "Prime Minister of Australia",
+      "url": "https://www.pm.gov.au/media/press-conference-sydney-42",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-22",
+      "licence": "Commonwealth of Australia; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "Used for what Anthony Albanese said about Woolworths' supply and the government's measures on deliveries, freight and supermarket coordination, for Michelle McGuinness's remarks on distribution and stockpiling, and for Abigail Bradshaw's general statement that some incidents are enabled or accelerated by AI tools. No speaker says that AI was used in the attack on Woolworths."
+    },
+    {
+      "id": "pm-national-cabinet-2026-12-22",
+      "title": "Meeting of National Cabinet, 22 December 2026",
+      "publisher": "Prime Minister of Australia",
+      "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-22",
+      "licence": "Commonwealth of Australia; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The statement agreed by First Ministers after their virtual meeting. Used for its statement that criminals' use of AI is contributing to the sharp rise in cyber incidents, and for the Australian Signals Directorate's report counts. It names no attack in which AI was used and does not mention food, water or electricity supplies."
+    },
+    {
+      "id": "infobae-coto-2026",
+      "title": "Ciberataques a dos importantes cadenas de supermercados días antes de Navidad (in Spanish)",
+      "publisher": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-22",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 8.54am EST on 21 December. Used for Coto's statement that it suspended its online shopping service, and for the report, attributed to unnamed sources, that a computer at a La Anónima cold-storage plant was accessed with no change to its processes detected. It does not mention AI. Quotes translated from Spanish."
+    },
+    {
+      "id": "onet-pse-2026",
+      "title": "Cyberatak na Polskie Sieci Elektroenergetyczne. PSE: ich strona tymczasowo nie działa (in Polish)",
+      "publisher": "Onet (PAP)",
+      "url": "https://wiadomosci.onet.pl/kraj/cyberatak-na-polskie-sieci-elektroenergetyczne-pse-ich-strona-tymczasowo-nie-dziala/b51ks73",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-22",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A PAP report published at 7.38pm on 21 December, Warsaw time, and updated at 10.45pm. Used for PSE's statement that the attack affected only its corporate website and no grid management or market data systems, and for its spokesman's statement that the power system was operating without disruption. It does not mention AI. Translated from Polish."
+    },
+    {
+      "id": "safetimes-khnp-2026",
+      "title": "KHNP electronic procurement system hacked (in Korean)",
+      "publisher": "Safe Times",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248782",
+      "published": "2026-12-20",
+      "retrieved": "2026-12-22",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published on 20 December. Used for KHNP's account of the breach of its procurement system on 12 December, the employee details viewed, and its statement that the plant control networks are physically separate and were not affected. It does not mention AI. Title and quotes translated from Korean."
     }
   ]
 }

@@ -2,6 +2,71 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-22",
+      "checked": "2026-12-22T12:17Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. On 22 December, Australia's National Cabinet said criminals' use of AI was contributing to the sharp rise in cyber incidents, but did not link AI to any one attack, and the Prime Minister said Woolworths' supply had stabilised across the country. In Argentina, the supermarket chain Coto suspended online shopping after a suspected cyber attack. An attack on the website of Poland's grid operator did not affect the grid.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Australia's Prime Minister says Woolworths' supply has stabilised",
+          "what": "At a press conference in Sydney on 22 December, Prime Minister Anthony Albanese said Woolworths stores remained open and deliveries were continuing, and that \"supply is stabilised nationally and availability has improved in recent days\", although some stores and some kinds of product were still short. He said the government was easing curfews on deliveries, adding rail and road freight capacity, \"particularly in Queensland\", and \"giving the ACCC powers to ensure that major supermarkets can share information and coordinate\" (the ACCC is Australia's competition regulator). The National Cyber Security Coordinator, Michelle McGuinness, said distribution was continuing to flow to all states and territories, and that \"there is no requirement to stockpile more than you might need.\"\nThe press conference followed a meeting of National Cabinet (the Prime Minister and the leaders of the states and territories) on the wave of cyber incidents in Australia.",
+          "ai": "Not for this attack. At the press conference, the head of the Australian Signals Directorate, Abigail Bradshaw, said: \"Some of these incidents are enabled or accelerated by artificial intelligence tools and capabilities.\" She did not say which incidents. Neither she nor the Prime Minister said that AI was used in the attack on Woolworths.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "pm-press-conference-2026-12-22",
+            "pm-national-cabinet-2026-12-22"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Two Argentine supermarket chains report cyber attacks before Christmas",
+          "what": "Infobae reported on 21 December that Coto, a supermarket chain in Argentina, suspended its online shopping service after problems that began on 19 December. Coto said it had \"activated our protection protocols\" and was working to restore the service, but gave no details of the attack and no date for the service's return. Infobae also reported that, according to its sources, hackers had got into a computer at a cold-storage plant (frigorífico) of another chain, La Anónima, and that no change to the company's processes had been detected. La Anónima did not comment in the report. The report does not say that food stopped reaching either chain's stores.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. No AI is reported, and the report describes no cut to food supplies.",
+          "source_ids": [
+            "infobae-coto-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Poland's grid operator says an attack took down only its website",
+          "what": "On 21 December, PSE, the company that runs Poland's electricity transmission grid, said a cyber attack had made its corporate website unavailable, the news agency PAP reported. PSE said the attack affected only the corporate website, that no systems used to manage the grid or exchange market data had been breached, and that all its other services were working. The report does not say what kind of attack it was. Its spokesman said the power system was operating without disruption. The website was working again by the evening of 21 December.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. PSE says the grid was not affected, and no AI is reported.",
+          "source_ids": [
+            "onet-pse-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "National Cabinet met on 22 December to discuss what it called an \"unprecedented wave of cyber security incidents\". Its statement says \"the use of AI by cyber criminals is contributing to the sharp rise of these incidents\", and that the Australian Signals Directorate received 1,089 reports from 1 July to 21 December 2026, against 639 in the same period of 2025. The statement does not name any attack in which AI was used, and does not mention food, water or electricity supplies.",
+          "source_ids": [
+            "pm-national-cabinet-2026-12-22"
+          ]
+        },
+        {
+          "text": "Korea Hydro & Nuclear Power, which runs South Korea's nuclear power plants, said on 20 December that an attacker had got into its online procurement system on 12 December and viewed the names, staff numbers and departments of about 17,000 current and former employees. It said the networks that control its plants are physically separate from the internet and were not affected. The report does not mention AI.",
+          "source_ids": [
+            "safetimes-khnp-2026"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 9.30pm EST on 21 December that it had \"reached an important milestone\" in its recovery, and that its services had been coming back online in stages since the afternoon of 20 December. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "Kabaya Foods had still posted no notice after the one of 18 December, and had not said when it would restart shipments.",
+          "source_ids": [
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "checked": "2026-12-21T11:02Z",
       "happened": false,
