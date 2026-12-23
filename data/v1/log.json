@@ -2,6 +2,71 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-23",
+      "checked": "2026-12-23T09:10Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. K-water, South Korea's state water company, said it believes an attacker used an AI program to find weaknesses in three of its websites, through which it reached systems holding data on customers and employees; the report describes no effect on water supply. Woolworths said the flow of stock to its stores keeps improving, and the poultry producer Inghams had warned on 15 December that the disruption at Woolworths would cut its profit. The whole grid of the Philippine island of Palawan went down on 22 December, with the cause still being assessed.",
+      "items": [
+        {
+          "reach": "water",
+          "title": "K-water says an attacker used an AI program to find weaknesses in three of its websites",
+          "what": "The South Korean broadcaster YTN reported on 22 December that K-water (the Korea Water Resources Corporation, the country's state water company) had found that several of its systems had been broken into. Illegal access from an outside IP address to its online certificate service was spotted on 14 December, and a breach of its electronic procurement system was confirmed the next day. Its personnel system and its local waterworks system (지방상수도시스템) were also hacked. Personal information on about 16,600 customers and employees was leaked or showed signs of leaking, including business customers' company seals, staff signatures and some resident registration numbers. K-water reported the leak to the Personal Information Protection Commission on 18 December and blocked outside IP addresses. A security professor quoted by YTN said the seals and signatures could be used to forge contracts or impersonate people.\nThe report does not say what the local waterworks system is used for, or whether any system that runs water supply or treatment was affected.",
+          "ai": "Yes, according to the company, but not confirmed by investigators. K-water said that the attacker, working from the same IP address, misused an AI program to vary its attack patterns and find the weaknesses of each of three websites, according to YTN. YTN gives this as the company's understanding, and no investigator or government body is quoted confirming it. K-water's cybersecurity team leader said the company would build an AI-based system to detect and block unusual activity.",
+          "counts": "No. It was a data breach, and the report describes no effect on water supply or treatment.",
+          "source_ids": [
+            "ytn-kwater-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Woolworths says the flow of stock to its stores keeps improving",
+          "what": "In a release dated 23 December, Woolworths said all its stores were open and that \"stock flow across the network is continuing to improve\", although what is on the shelf varies from store to store. It is offering five times the usual Everyday Rewards points on shops on 23 and 24 December. Its online services will stay offline until the new year, though some of its groceries can be delivered through DoorDash. The release does not say which states are still short of stock.",
+          "ai": "No new information. The release does not mention AI.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "woolworths-points-2026-12-23"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Inghams says the disruption at Woolworths will cut its profit",
+          "what": "On 15 December, Inghams, Australia's largest poultry producer, warned that the supply chain disruption from the attacks on Woolworths would cut its profit before tax by A$10 million to A$20 million over the six months to 31 December, and that it could no longer give a profit forecast for the full year, The Nightly reported. The report says Inghams did not know how long the shortfall in chicken supply would last, and links the size of the loss to poultry being perishable and unable to reach supermarkets in time. Supply to Woolworths stores in New Zealand was disrupted on a more limited basis.\nThis is in today's log because it was found during today's check. The checks from day 5 onwards missed it.",
+          "ai": "None reported. The reports do not mention AI.",
+          "counts": "No, on the evidence so far. This is part of the Woolworths disruption, which would count only if a credible public report showed that AI was involved in the attack on 8 December.",
+          "source_ids": [
+            "nightly-inghams-2026",
+            "businessnews-inghams-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "The whole grid of the Philippine island of Palawan went down at 5am on 22 December, local time, according to a notice from the Palawan Electric Cooperative citing the transmission operator TransCo. The areas listed run from Brooke's Point to Taytay and include Puerto Princesa. The notice gives the cause as \"ongoing assessment\" and does not mention an attack or AI. No later notice about the cause or about restoring power had been posted by the time of this check. The day 12 check missed the notice, which was posted before that check.",
+          "source_ids": [
+            "paleco-blackout-2026"
+          ]
+        },
+        {
+          "text": "On 22 December, the Swiss energy company Axpo, which had said on 16 December that it was hit by a cyber attack, said that customer data in Poland and some data on its employees, such as names and email addresses, had been stolen. It said its grids and power plants were not affected and that its electricity and gas supply remained unaffected. The release does not mention AI.",
+          "source_ids": [
+            "axpo-releases-2026"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 5.15pm EST on 22 December that it continued to make progress, that its services had been coming back online in stages since 20 December, and that the incident \"did not affect all CSG customers\". The update does not mention AI. No newer update had been posted by the time of this check, although the company says it updates twice a day.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "Kabaya Foods had still posted no notice after the one of 18 December.",
+          "source_ids": [
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "checked": "2026-12-22T12:17Z",
       "happened": false,

@@ -1277,10 +1277,10 @@
       "publisher": "CSG Systems",
       "url": "https://www.csgi.com/csg-service-update",
       "published": "2026-12-19",
-      "retrieved": "2026-12-22",
+      "retrieved": "2026-12-23",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI."
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI. Read again on 23 December 2026, when the page showed only its update of 5.15pm EST on 22 December. Used for that update's statements that the company continued to make progress, that services had been coming back online in stages since 20 December, and that the incident did not affect all CSG customers. That update does not mention AI."
     },
     {
       "id": "valleynews-csg-2026",
@@ -1343,10 +1343,10 @@
       "publisher": "Kabaya Foods",
       "url": "https://www.kabaya.co.jp/news/",
       "published": null,
-      "retrieved": "2026-12-22",
+      "retrieved": "2026-12-23",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's news page, read on 21 and 22 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
+      "method_note": "The company's news page, read on 21, 22 and 23 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
     },
     {
       "id": "woolworths-update-2026-12-21",
@@ -1424,6 +1424,72 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Published on 20 December. Used for KHNP's account of the breach of its procurement system on 12 December, the employee details viewed, and its statement that the plant control networks are physically separate and were not affected. It does not mention AI. Title and quotes translated from Korean."
+    },
+    {
+      "id": "ytn-kwater-2026",
+      "title": "3곳 연이어 뚫린 수자원공사...1만 6천여 명 정보 털려 (in Korean)",
+      "publisher": "YTN",
+      "url": "https://www.ytn.co.kr/_ln/0115_202612221808107164",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 6.08pm on 22 December, Korea time. Used for the systems breached and when, the number of people affected and the kinds of data, K-water's report to the privacy regulator, and K-water's statement that the attacker misused an AI program to find weaknesses in three websites, which the report gives as the company's understanding. It does not say that water supply or treatment was affected. Yonhap's report on the same breach could not be read by the fetch tool. Title and quotes translated from Korean."
+    },
+    {
+      "id": "woolworths-points-2026-12-23",
+      "title": "Woolworths offers 5x Everyday Rewards points on customers' final festive shops",
+      "publisher": "Woolworths Group",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-offers-5x-everyday-rewards-points.html",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Used for the company's statement that all stores were open and stock flow across the network was continuing to improve, the extra rewards points on 23 and 24 December, and online services staying offline until the new year. It gives no state-by-state list and does not mention AI."
+    },
+    {
+      "id": "nightly-inghams-2026",
+      "title": "Ingham's warns of chicken supply shortages to Woolworths as fallout of cyber attack continues",
+      "publisher": "The Nightly",
+      "url": "https://thenightly.com.au/business/inghams-warns-of-chicken-supply-shortages-to-woolworths-as-fallout-of-cyber-attack-continues-c-23298812",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A report on Inghams' statement to the stock exchange of 15 December. Used for the expected cut of A$10 million to A$20 million to profit before tax over the six months to 31 December, the withdrawal of full-year guidance, the unknown length of the chicken supply shortfall, and the more limited disruption in New Zealand. The statement itself could not be read, as the announcement page found requires a login. It does not mention AI."
+    },
+    {
+      "id": "businessnews-inghams-2026",
+      "title": "Inghams braces for $20m hit from Woolworths cyberattack fallout",
+      "publisher": "Business News",
+      "url": "https://www.businessnews.com.au/article/Inghams-braces-for-20m-hit-from-Woolworths-cyberattack-fallout",
+      "published": null,
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Behind a paywall; only the headline and opening sentence could be read. Used for the description of Inghams as the nation's largest poultry farmer. It does not mention AI in the part that could be read."
+    },
+    {
+      "id": "paleco-blackout-2026",
+      "title": "Partial Power Interruption Update: Significant Incident Notice",
+      "publisher": "Palawan Electric Cooperative (PALECO)",
+      "url": "https://paleco.net/paleco/paleco-hub-83-240655fa01d256e72e263902/",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The cooperative's notice as of 5.15am on 22 December, local time, with information from TransCo. Used for the total system blackout of the Palawan grid at 5am, the areas affected, and the cause given as ongoing assessment. It does not mention an attack or AI. The cooperative's home page, read on 23 December 2026, showed no later notice about the blackout."
+    },
+    {
+      "id": "axpo-releases-2026",
+      "title": "Media releases",
+      "publisher": "Axpo",
+      "url": "https://www.axpo.com/ch/en/newsroom/media-releases.html",
+      "published": null,
+      "retrieved": "2026-12-23",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's list of media releases, read on 23 December 2026. Used for its release of 22 December, which says customer data in Poland and some employee data were stolen and that grids, power plants and energy supply were not affected, and for its release of 16 December about the attack. Neither release mentions AI in the text that was read."
     }
   ]
 }
