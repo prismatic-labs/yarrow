@@ -1277,10 +1277,10 @@
       "publisher": "CSG Systems",
       "url": "https://www.csgi.com/csg-service-update",
       "published": "2026-12-19",
-      "retrieved": "2026-12-23",
+      "retrieved": "2026-12-24",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI. Read again on 23 December 2026, when the page showed only its update of 5.15pm EST on 22 December. Used for that update's statements that the company continued to make progress, that services had been coming back online in stages since 20 December, and that the incident did not affect all CSG customers. That update does not mention AI."
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI. Read again on 23 December 2026, when the page showed only its update of 5.15pm EST on 22 December. Used for that update's statements that the company continued to make progress, that services had been coming back online in stages since 20 December, and that the incident did not affect all CSG customers. That update does not mention AI. Read again on 24 December 2026, first when the page showed only its update of 1pm EST on 23 December, which said recovery continued to advance and that services had been coming back online in stages since 20 December, and then when it showed only its update of 8.45pm EST on 23 December. Used for that later update's statements that the company continued to make good progress in its recovery and that the incident did not affect all CSG customers. Neither update mentions AI."
     },
     {
       "id": "valleynews-csg-2026",
@@ -1343,10 +1343,10 @@
       "publisher": "Kabaya Foods",
       "url": "https://www.kabaya.co.jp/news/",
       "published": null,
-      "retrieved": "2026-12-23",
+      "retrieved": "2026-12-24",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's news page, read on 21, 22 and 23 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
+      "method_note": "The company's news page, read on 21, 22, 23 and 24 December 2026. Used for the fact that its newest notice was still the one of 18 December about unauthorised access, with nothing about restarting shipments. Title translated from Japanese."
     },
     {
       "id": "woolworths-update-2026-12-21",
@@ -1475,10 +1475,10 @@
       "publisher": "Palawan Electric Cooperative (PALECO)",
       "url": "https://paleco.net/paleco/paleco-hub-83-240655fa01d256e72e263902/",
       "published": "2026-12-22",
-      "retrieved": "2026-12-23",
+      "retrieved": "2026-12-24",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The cooperative's notice as of 5.15am on 22 December, local time, with information from TransCo. Used for the total system blackout of the Palawan grid at 5am, the areas affected, and the cause given as ongoing assessment. It does not mention an attack or AI. The cooperative's home page, read on 23 December 2026, showed no later notice about the blackout."
+      "method_note": "The cooperative's notice as of 5.15am on 22 December, local time, with information from TransCo. Used for the total system blackout of the Palawan grid at 5am, the areas affected, and the cause given as ongoing assessment. It does not mention an attack or AI. The cooperative's home page, read on 23 and 24 December 2026, showed no later notice about the blackout."
     },
     {
       "id": "axpo-releases-2026",
@@ -1490,6 +1490,149 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
       "method_note": "The company's list of media releases, read on 23 December 2026. Used for its release of 22 December, which says customer data in Poland and some employee data were stolen and that grids, power plants and energy supply were not affected, and for its release of 16 December about the attack. Neither release mentions AI in the text that was read."
+    },
+    {
+      "id": "mundiario-endesa-2026",
+      "title": "Endesa reconoce un ciberataque que expone datos personales de sus clientes (in Spanish)",
+      "publisher": "Mundiario",
+      "url": "https://www.mundiario.com/economia/endesa-reconoce-ciberataque-que-expone-datos-personales-clientes/20261223204126460213.html",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 8.41pm on 23 December, Madrid time. Used for Endesa's letter to customers about the attack on one of its technology suppliers, the system affected, the kinds of data taken, the date Endesa learned of it, and its statements that bank details were not accessed and that its own infrastructure and services were not affected. It does not name the supplier, give the number of customers affected, or mention AI. La Vanguardia's report on the same incident could not be read by the fetch tool. Translated from Spanish."
+    },
+    {
+      "id": "cio-endesa-2026",
+      "title": "Endesa Energía sufre un ciberataque (in Spanish)",
+      "publisher": "CIO España",
+      "url": "https://www.cio.com/article/4115954/endesa-energia-sufre-un-ciberataque-2.html",
+      "published": "2026-01-13",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used only to show that Endesa's breach of December 2026 is a different incident from the unauthorised access to its commercial platform that it reported on 13 January 2026. Translated from Spanish."
+    },
+    {
+      "id": "orf-kelag-2026",
+      "title": "Cyberangriff auf die KELAG (in German)",
+      "publisher": "ORF Kärnten",
+      "url": "https://kaernten.orf.at/stories/3384955/",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 5.41pm on 23 December, Vienna time. Used for its report that customers' energy supply was working without restriction. It does not mention AI. Translated from German."
+    },
+    {
+      "id": "dr-salling-2026",
+      "title": "Op mod 175.000 tidligere og nuværende ansatte i Salling Group har fået lækket oplysninger (in Danish)",
+      "publisher": "DR",
+      "url": "https://www.dr.dk/nyheder/seneste/kunder-med-bestillinger-hos-foetex-og-bilka-har-faaet-laekket-oplysninger",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 11.06am on 23 December, Copenhagen time, and updated at 11.50am; the page gives the time relative to the day it was read. Used for the hacker attack on Salling Group's IT systems, the staff data leaked, the leak of customer data at an outside partner, and the company's statement that all takeaway food orders were being carried out as planned. It does not name the partner or mention AI. Title translated from Danish."
+    },
+    {
+      "id": "newscj-homeplus-2026",
+      "title": "홈플러스 직원 개인정보 털렸다… 8600여명 정보 유출 (in Korean)",
+      "publisher": "Cheonji Ilbo",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3460102",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 7.16pm on 23 December, Korea time. Used for the time of the attack on 20 December, the number of employees affected, the kinds of data, and the company's statement that no leak of customer data had been found. It does not mention AI or any effect on stores. Title translated from Korean."
+    },
+    {
+      "id": "abc-smartraveller-2026",
+      "title": "Australian travellers told to carry cash, avoid public wi-fi in Christmas cyber-attack warnings",
+      "publisher": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Posted at 11am on 24 December, Australian Eastern Daylight Time, and updated at 11.12am. Used for its statement that the attack on Woolworths continues to disrupt supply chains and cause empty shelves, and for the Smartraveller advice to have a plan for banking systems going offline."
+    },
+    {
+      "id": "1news-woolworths-manual-2026",
+      "title": "Empty shelves linger at Woolworths as Christmas shopping rush begins",
+      "publisher": "1News",
+      "url": "https://www.1news.co.nz/2026/12/22/empty-shelves-linger-at-woolworths-as-christmas-shopping-rush-begins/",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "About Woolworths New Zealand. Used for its statement that its supply chains were back on track, and for Oliver Lynch's remarks about distribution centres going manual."
+    },
+    {
+      "id": "guardian-woolworths-deliveries-2026",
+      "title": "'Sixty litres of custard': Woolworths' 'weird' Christmas Eve bargains after weeks of cyber-attack drama",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Achol Arok for Guardian Australia, published at 5.59pm on 24 December, Australian Eastern Daylight Time. Read from a copy of the page saved in a browser, because theguardian.com refuses automated reading. Used for the mismatched deliveries that Woolworths workers described, the marked-down prices, and the Woolworths update quoted in the article. It does not mention AI."
+    },
+    {
+      "id": "kelag-notice-2026",
+      "title": "Cyberangriff auf Kelag-Website (in German)",
+      "publisher": "Kelag",
+      "url": "https://www.kelag.at/privatkunden/cyberangriff.htm",
+      "published": null,
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice and questions and answers about the attack, linked from its home page and read on 24 December 2026. Used for the date of the attack, the misused interface of standard software on its website, the number of customer records and the kinds of data, the IBANs of 121 customers, the closed route of attack, the absence of a ransom demand, the reports to the authorities, and its statement that its operations were running normally. It does not name the software or the attackers, or mention AI. Title and quotes translated from German."
+    },
+    {
+      "id": "diariopanorama-noa-2026",
+      "title": "En medio de una extrema ola de calor, una grave falla en el SADI afectó a Santiago del Estero y otras nueve provincias (in Spanish)",
+      "publisher": "Diario Panorama",
+      "url": "https://www.diariopanorama.com/noticia/577235/medio-extrema-ola-calor-grave-falla-sadi-afecto-santiago-estero-otras-nueve-provincias",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for CAMMESA's preliminary report of the simultaneous opening of three Transener transformers, the provinces it lists as affected, and its statement that the causes are under investigation. It does not mention an attack or AI. Translated from Spanish."
+    },
+    {
+      "id": "losprimeros-noa-2026",
+      "title": "Qué se sabe del masivo apagón que dejó sin luz al NOA tras una jornada con el consumo eléctrico al límite (in Spanish)",
+      "publisher": "Los Primeros",
+      "url": "https://www.losprimeros.tv/actualidad/que-se-sabe-del-masivo-apagon-que-dejo-sin-luz-al-noa-tras-una-jornada-con-el-consumo-electrico-al-limite_a6b2c12e9e3dc44542e190113",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 3.33pm on 23 December, Argentina time. Used for the time of the failure, the five provinces it lists, the heat and record demand, and the interruption of water service in many neighbourhoods of Salta. It does not mention an attack or AI. Translated from Spanish."
+    },
+    {
+      "id": "lagaceta-noa-2026",
+      "title": "Se restableció el servicio eléctrico en Tucumán tras el apagón que afectó a cinco provincias del NOA (in Spanish)",
+      "publisher": "La Gaceta",
+      "url": "https://www.lagaceta.com.ar/nota/1168224/sociedad/se-restablecio-servicio-electrico-tucuman-tras-apagon-afecto-cinco-provincias-noa.html",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Used for the electricity distributor EDET's statement that supply in Tucumán was back to normal at 6.10pm. It does not mention an attack or AI in its article text. Translated from Spanish."
+    },
+    {
+      "id": "wnyt-glensfalls-2026",
+      "title": "Glens Falls wastewater emergency tied to 40-year-old transformer",
+      "publisher": "WNYT NewsChannel 13",
+      "url": "https://wnyt.com/top-stories/glens-falls-wastewater-emergency-tied-to-40-year-old-transformer/",
+      "published": null,
+      "retrieved": "2026-12-24",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Read on 24 December 2026. Used for the station's correction that an earlier story wrongly tied the wastewater emergency to a cyber attack, the failure of one of the plant's two main transformers on 17 December, and the city's statement that no untreated sewage reached the Hudson River. The page gives no publication date. The earlier story's address now shows the corrected story."
     }
   ]
 }

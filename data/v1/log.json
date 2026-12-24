@@ -2,6 +2,103 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-24",
+      "checked": "2026-12-24T09:44Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. On 23 December, the Spanish electricity company Endesa and the Austrian energy company Kelag reported thefts of customer data, and both said their services were not affected. In Denmark, Salling Group said staff and customer data had leaked, and that food orders were going ahead as planned. In Australia, the Guardian reported on 24 December that some Woolworths stores had received far more of some items than usual and none of others, after the cyber attack on the company's distribution systems. A power cut hit northern Argentina on 23 December during a heat wave, with the cause under investigation and no attack reported. No new attack on a water supplier was found.",
+      "items": [
+        {
+          "reach": "power",
+          "title": "Endesa says customer data was taken from one of its suppliers",
+          "what": "On 23 December, Endesa, one of Spain's largest electricity companies, told its customers that a cyber attack on one of its technology suppliers had allowed attackers to access and extract their personal information, Mundiario reported. The supplier's systems are used to manage the digital signing of contracts by email and SMS. The data includes names, phone numbers, email addresses and national identity card (DNI) numbers, and Endesa said the attackers did not get bank details. The company learned of the incident on 9 December. It did not name the supplier or say how many customers were affected, and said its own technology infrastructure and the running of its services were not affected.\nThis is a different incident from the breach of Endesa's own commercial platform that it reported in January 2026.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. Endesa says its services were not affected, and no AI is reported.",
+          "source_ids": [
+            "mundiario-endesa-2026",
+            "cio-endesa-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Kelag says attackers misused software on its website to reach customer data",
+          "what": "On 23 December, Kelag, the energy company of the Austrian state of Carinthia, said that on 20 December unknown attackers had misused an interface of a standard piece of software on its website to gain access to customer data. It said up to 240,000 customer records could be affected, with first and last names, addresses, dates of birth, email addresses, phone numbers and customer numbers, and that the IBANs (bank account numbers) of 121 customers had also been accessed. Those 121 customers were contacted personally. Kelag said the route the attackers used had been closed, and that there had been no ransom demand. Its customer portals were taken offline for a short time and are available again. It reported the incident under Austria's network and information security law on 22 December, and to the data protection authority on 23 December.\nKelag said its operations and those of its subsidiaries were not affected and were running normally, and ORF, Austria's public broadcaster, reported that customers' energy supply was working without restriction.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. Kelag says customers' energy supply was not affected, and no AI is reported.",
+          "source_ids": [
+            "kelag-notice-2026",
+            "orf-kelag-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Salling Group in Denmark says staff and customer data leaked",
+          "what": "DR, Denmark's public broadcaster, reported on 23 December that Salling Group, which runs the Netto, Bilka and Føtex supermarkets, had been hit by a hacker attack on its IT systems, found last week. Contact details of up to 175,000 current and former employees in Denmark, Germany and Poland were leaked, and in Denmark their personal identity (CPR) numbers as well. At the same time, a data leak at an outside partner exposed the email addresses and phone numbers of up to about 7,000 customers who had ordered takeaway food from Føtex and Bilka. The company said all those orders were being carried out as planned.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. The company says food orders are going ahead as planned, and no AI is reported.",
+          "source_ids": [
+            "dr-salling-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Some Woolworths stores receive too much of some items and none of others",
+          "what": "The Guardian reported on 24 December that a number of Woolworths stores in Australia had received unusually large or mismatched deliveries in the week before Christmas, after the cyber attack earlier in December affected many of the company's computer systems, including those behind its stock distribution. Workers posted on social media that some stores had received unusually large amounts of some items, such as 14 crates of broccoli, while other items did not arrive at all, and that which items came in huge quantities and which were skipped varied from store to store. Staff at one store said the extra produce had been put on special at prices as low as A$1 a kilogram, and in some stores bottles of vanilla custard were marked down to A$2 on handwritten signs. In an update quoted in the article, Woolworths said supply was continuing to improve across its network and that festive foods such as hams, turkeys, prawns, cherries and mangoes were in good supply.",
+          "ai": "No new information. The report does not mention AI.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "guardian-woolworths-deliveries-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "Homeplus, a South Korean supermarket chain, said an outside attacker got into its internal systems at about 4.30pm on 20 December, and that the personal data of about 8,600 employees had leaked, including names, dates of birth, mobile numbers and encrypted passwords, Cheonji Ilbo reported on 23 December. It said it had not found that customer data was leaked. The report does not mention AI or any effect on stores.",
+          "source_ids": [
+            "newscj-homeplus-2026"
+          ]
+        },
+        {
+          "text": "A power cut hit northern Argentina at 2.25pm on 23 December, local time, after transformers at three substations of the transmission company Transener disconnected at the same time, according to a preliminary report by the electricity market operator CAMMESA cited by Diario Panorama. The reports list between five and ten provinces affected, including Tucumán, Salta, Jujuy, Catamarca and Santiago del Estero, during a heat wave with very high demand for electricity. In Tucumán, power was back by 6.10pm. Many neighbourhoods in Salta also lost their water supply, according to Los Primeros. The causes are under investigation, and the reports do not mention an attack or AI.",
+          "source_ids": [
+            "diariopanorama-noa-2026",
+            "losprimeros-noa-2026",
+            "lagaceta-noa-2026"
+          ]
+        },
+        {
+          "text": "Some security news roundups reported that a cyber incident caused one of the two main transformers at the wastewater treatment plant in Glens Falls, New York, to fail on 17 December. WNYT, the television station whose report they cited, has since corrected its story to say that the emergency was not tied to a cyber attack, and that the failure was in a 40-year-old transformer. The city said no untreated sewage reached the Hudson River.",
+          "source_ids": [
+            "wnyt-glensfalls-2026"
+          ]
+        },
+        {
+          "text": "On 24 December, ABC News reported that the attack on Woolworths \"continues to disrupt supply chains and cause empty supermarket shelves\". The same report says the government's Smartraveller advice for Australians going abroad now includes having a plan for what to do if banking systems go offline. On 22 December, Oliver Lynch of Woolworths New Zealand told 1News that its supply chains were back on track, and that \"with distribution centres going manual, we had different stock in different stores on different days\".",
+          "source_ids": [
+            "abc-smartraveller-2026",
+            "1news-woolworths-manual-2026"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 8.45pm EST on 23 December that it continued to make good progress in its recovery, and that the incident did not affect all CSG customers. It gave no date for completing the recovery. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "The Palawan Electric Cooperative had posted no notice about the cause of the Palawan blackout of 22 December, or about restoring power, by the time of this check.",
+          "source_ids": [
+            "paleco-blackout-2026"
+          ]
+        },
+        {
+          "text": "Kabaya Foods had still posted no notice after the one of 18 December.",
+          "source_ids": [
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "checked": "2026-12-23T09:10Z",
       "happened": false,
