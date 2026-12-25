@@ -1633,6 +1633,171 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Read on 24 December 2026. Used for the station's correction that an earlier story wrongly tied the wastewater emergency to a cyber attack, the failure of one of the plant's two main transformers on 17 December, and the city's statement that no untreated sewage reached the Hudson River. The page gives no publication date. The earlier story's address now shows the corrected story."
+    },
+    {
+      "id": "globalnews-hellofresh-2026",
+      "title": "HelloFresh says some customer information accessed in AI cyberattack",
+      "publisher": "Global News",
+      "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Tavi Dhillon, posted at 11.21am on 24 December. Used for what HelloFresh Group said about the incident, including that unauthorised people used \"AI powered methods\", the information that may have been exposed, and that business operations were not affected."
+    },
+    {
+      "id": "frenchbreaches-hellofresh-2026",
+      "title": "HelloFresh cyberattack: hackers used artificial intelligence to access customer data",
+      "publisher": "FrenchBreaches",
+      "url": "https://frenchbreaches.com/en/alertes/hellofresh-cyberattack-ai-customer-data-leak-france-my1jd2exba2nu312",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A site that tracks data breaches. Published at 1.23pm and updated at 2.26pm on 24 December. Used for its report that HelloFresh's notice to customers said the company's ability to deliver meal kits was not affected, and that the company did not say which AI tools were used."
+    },
+    {
+      "id": "lalibre-totalenergies-2026",
+      "title": "TotalEnergies également touché par un incident informatique",
+      "publisher": "La Libre Belgique (Belga)",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/totalenergies-egalement-touche-par-un-incident-informatique-UA7H3DHAH5BUXEMZ6NLH4NR5QY/",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A Belga news agency report, published at 9.54pm on 24 December, Brussels time. Read in French. Used for TotalEnergies' email to customers about the unauthorised access found on 23 December, the data that may have been taken, and the closure of the customer website and app. It does not mention AI."
+    },
+    {
+      "id": "enca-eikenhof-2026",
+      "title": "Joburg residents warned of low water pressure after Eikenhof outage",
+      "publisher": "eNCA",
+      "url": "https://www.enca.com/news-top-stories/joburg-residents-warned-low-water-pressure-after-eikenhof-outage",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 10.30am on 24 December, South African time. Used for the power failure at Rand Water's Eikenhof pump station and the areas Johannesburg Water warned about. It does not mention an attack or AI. News24's report on the same failure could not be opened from here."
+    },
+    {
+      "id": "pr24-siemoniak-2026",
+      "title": "Spółki Skarbu Państwa otrzymały rekomendacje od MAP i ABW. W tle cyberataki",
+      "publisher": "Polskie Radio 24",
+      "url": "https://polskieradio24.pl/polska/spolki-skarbu-panstwa-otrzymaly-rekomendacje-od-map-i-abw-w-tle-cyberataki",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Compiled by Paweł Auguff, published at 2pm on 21 December. Read in Polish. Used for what Tomasz Siemoniak said at a press conference about AI in cyber attacks. He spoke in general terms, and the article does not say that AI was used against Orlen or Tauron."
+    },
+    {
+      "id": "rmf24-maslowski-2026",
+      "title": "Zatankowane auto i gotówka w domu przed świętami. Apel wiceministra po ataku na Orlen",
+      "publisher": "RMF24",
+      "url": "https://rmf24.pl/fakty/polska/news-zatankowane-auto-i-gotowka-w-domu-przed-swietami-apel-wicemi,nIdn,1031356",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Magdalena Olejnik, published at 8.28am on Tuesday 22 December. Read in Polish. Used for what the deputy energy minister Piotr Masłowski said on Radio RMF24. The page shows no year, which is taken from money.pl's report of the same interview. It does not mention AI."
+    },
+    {
+      "id": "moneypl-orlen-fuel-2026",
+      "title": "Apel ministra: zatankujcie jeszcze przed świętami. Jest reakcja Orlenu",
+      "publisher": "money.pl",
+      "url": "https://www.money.pl/gospodarka/apel-ministra-zatankujcie-jeszcze-przed-swietami-jest-reakcja-orlenu-7364330501261792a.html",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Edited by Przemysław Ciszak, published at 10.58am on 22 December. Read in Polish. Used for Orlen's reply to money.pl about the availability of fuel over the holidays and the effects of the attack of 17 December. It does not mention AI."
+    },
+    {
+      "id": "lanacion-supermercados-2026",
+      "title": "Qué se sabe de los ciberataques a los supermercados Coto y La Anónima en la Argentina",
+      "publisher": "La Nación",
+      "url": "https://www.lanacion.com.ar/tecnologia/que-se-sabe-de-los-supuestos-ciberataques-a-los-supermercados-coto-y-la-anonima-en-la-argentina-nid22122026/",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 2.53pm on 22 December. Read in Spanish. Used for La Anónima's statement about the attempted attack it detected on 18 December, and for the state of Coto's online shopping, deliveries and stores. It does not mention AI."
+    },
+    {
+      "id": "noticiasnqn-noa-2026",
+      "title": "Apagón masivo en cinco provincias: qué pasó en el norte argentino",
+      "publisher": "NoticiasNQN",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/17/365155-apagon-masivo-en-cinco-provincias-que-paso-en-el-norte-argentino",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Germán Arteaga, published on 17 December. Read in Spanish. Used for the provinces affected by the power cut of 17 December and the time of the disconnection given by EDET. It does not mention an attack or AI."
+    },
+    {
+      "id": "energiaestrategica-noa-2026",
+      "title": "El norte argentino sufrió un colapso de tensión: qué lo explica y qué rol pueden cumplir las baterías",
+      "publisher": "Energía Estratégica",
+      "url": "https://www.energiaestrategica.com/es/notes/el-norte-argentino-sufrio-un-colapso-de-tension-que-lo-explica-y-que-rol-pueden-cumplir-las-baterias",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Matías Medinilla, published on 22 December. Read in Spanish. Used for Transener's statement that the power cut of 17 December was caused by a voltage collapse in the regional electricity system and not by a fault in its own installations. It does not mention an attack or AI."
+    },
+    {
+      "id": "1news-foodstuffs-2026",
+      "title": "New World, Pak'nSave websites down over attempted cyber-breach",
+      "publisher": "1News",
+      "url": "https://1news.co.nz/2026/12/25/new-world-paknsave-websites-down-over-attempted-cyber-breach",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By 1News Reporters, published at 12.26pm, New Zealand time. The date is taken from the page address. Used for what Foodstuffs said about the attempted attack on 24 December, the websites it disabled, and that no customer data was lost. It does not mention AI."
+    },
+    {
+      "id": "odt-foodstuffs-2026",
+      "title": "New World, Pakn'Save websites offline after attempted cyber attack",
+      "publisher": "Otago Daily Times",
+      "url": "https://www.odt.co.nz/business/new-world-paknsave-websites-offline-after-attempted-cyber-attack-ose5mxzx",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Allied Media, dated 25 December. Used for the Foodstuffs spokesperson's statements about why the websites were taken down and why they could stay down on Christmas Day. Its section on AI quotes New Zealand's National Cyber Security Centre about cyber threats in general and does not say that AI was used in this attack."
+    },
+    {
+      "id": "mediaterranee-suez-2026",
+      "title": "Suez suspend son site de factures d'eau après une cyberattaque",
+      "publisher": "Mediaterranee",
+      "url": "https://www.mediaterranee.com/2552026-suez-suspend-son-site-de-factures-deau-apres-une-cyberattaque.html",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Dated 25 December. Read in French. Used for SUEZ's confirmation of a cyber attack, the suspension of the Tout sur mon eau portal since 24 December, and the statement that no effect on water supply or quality, and no data theft, has been confirmed. It does not mention AI. The portal itself returned an error when this check tried to read it."
+    },
+    {
+      "id": "frenchbreaches-suez-2026",
+      "title": "Cyberattaque chez SUEZ : de nombreux services d'eau suspendus en France, voici les villes concernées",
+      "publisher": "FrenchBreaches",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 3.20am and updated at 10.39am on 25 December. Read in French. Used for its count of local water service portals showing the suspension notice, and for the number of water users SUEZ serves. It does not mention AI."
+    },
+    {
+      "id": "rnz-taumata-arowai-2026",
+      "title": "More government organisations, healthcare provider hit by cyber attacks",
+      "publisher": "RNZ",
+      "url": "https://www.rnz.co.nz/news/business/3340223/more-government-organisations-healthcare-provider-hit-by-cyber-attacks",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-25",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Pretoria Gordon, published at 3.54pm on 24 December, New Zealand time. Used for what Taumata Arowai detected and is investigating, and the number of people and organisations it contacted. It does not mention AI."
     }
   ]
 }

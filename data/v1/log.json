@@ -2,6 +2,110 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-25",
+      "checked": "2026-12-25T09:55Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. HelloFresh, which delivers meal kits, said that attackers had used \"AI powered methods\" to reach some of its customers' data, and that its business was not affected. In France, SUEZ suspended its website for water customers after a cyber attack, and no effect on the supply or quality of drinking water has been confirmed. In New Zealand, Foodstuffs switched off the New World and PAK'nSAVE websites after an attempted attack on 24 December. In Belgium, TotalEnergies closed its customer website and app after finding unauthorised access on 23 December. In Johannesburg, a power failure at a Rand Water pump station left some areas with low water pressure or none on 24 December, with no attack reported.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "HelloFresh says attackers used AI-powered methods to reach customer data",
+          "what": "On 24 December, Global News reported that HelloFresh Group, which delivers meal kits in several countries, had told customers that some of their information may have been accessed. The company said it became aware of the incident on 21 December, after finding that unauthorised people had used \"AI powered methods\" to gain access to some customer information across all its brands. The information may include first and last names, order information, email addresses, phone numbers, and mailing and billing addresses. HelloFresh said full payment details and passwords were not exposed. It did not say how many customers were affected. It said its business operations were not affected, and FrenchBreaches, a French site that tracks data breaches, reported that the company's notice to customers said its ability to deliver meal kits was not affected.",
+          "ai": "Yes, according to the company, but not confirmed by investigators. HelloFresh said the unauthorised people used \"AI powered methods\". It has not said which AI tools were used or what they did, and no investigator or government body is quoted confirming it.",
+          "counts": "No. It was a data breach, and HelloFresh says its business, including the delivery of meal kits, was not affected.",
+          "source_ids": [
+            "globalnews-hellofresh-2026",
+            "frenchbreaches-hellofresh-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Foodstuffs switches off the New World and PAK'nSAVE websites after an attempted attack",
+          "what": "On 25 December, 1News reported that Foodstuffs, which owns the New World and PAK'nSAVE supermarket chains in New Zealand, had detected \"a set of malicious activities attempting to breach its digital infrastructure\" during the afternoon and evening of 24 December, and had disabled its websites to protect them. A spokesperson said no breach or loss of customer data had occurred, and that the company's teams and partners had worked through the night. The Otago Daily Times quoted the spokesperson as saying the sites were taken down while the company completed the technical work to confirm that the attack had been successfully defended, and that Christmas Day being a non-trading day allowed it to keep the sites under maintenance. Neither report says when the websites will be back.",
+          "ai": "None reported. The reports do not say that AI was used in the attempted attack.",
+          "counts": "No. The websites were switched off as a precaution, and the reports describe no effect on stores or food supplies.",
+          "source_ids": [
+            "1news-foodstuffs-2026",
+            "odt-foodstuffs-2026"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "SUEZ suspends its website for water customers in France after a cyber attack",
+          "what": "On 25 December, Mediaterranee reported that SUEZ's customer portal, Tout sur mon eau, had been unavailable since 24 December, and that the company confirmed it had suffered a cyber attack and had cut access as a security measure. The message that replaced the home page called the suspension temporary and gave no date for the service to return. Customers use the portal to manage their contracts, find their bills and follow their water use. SUEZ's customer service centres can still be reached. FrenchBreaches, a French site that tracks data breaches, checked the portals of 30 local water services on 25 December and found 24 showing the same suspension notice, including those of Calais, Dunkirk, Orléans, Dijon, Toulouse and Avignon. It says SUEZ serves more than 10 million water users in France. Both reports say that no effect on the distribution or quality of drinking water, and no theft of data, has been confirmed.",
+          "ai": "None reported. The reports do not mention AI.",
+          "counts": "No. The reports describe no effect on the supply or quality of drinking water, and no AI is reported.",
+          "source_ids": [
+            "mediaterranee-suez-2026",
+            "frenchbreaches-suez-2026"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "TotalEnergies closes its Belgian customer website and app after unauthorised access",
+          "what": "On 24 December, the Belgian news agency Belga, in a report carried by La Libre, said that TotalEnergies Power & Gas Belgium had told customers by email that it found \"unauthorised access\" to its customer area on 23 December. The company said it immediately closed the customer area to stop the incident, and that names, email addresses and customer reference numbers may have been taken. Until the problem is solved, customers cannot log in to the website or the app, but the contact centres can still be reached. The company said it was working with its cyber security experts to find out which customers and which data are concerned, and asked customers to be careful with messages sent in its name. TotalEnergies has more than 450,000 customers in Belgium. The report says nothing about the supply of electricity or gas.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. It was a data breach, the report describes no effect on the supply of electricity or gas, and no AI is reported.",
+          "source_ids": [
+            "lalibre-totalenergies-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "On 24 December, eNCA reported a power failure at Rand Water's Eikenhof pump station, which supplies Johannesburg. Johannesburg Water warned that Crown Gardens, Northcliff, Naturena, Devland, Constantia, Soweto and Lenasia could have low water pressure or no water at all if pumping stayed reduced. No time for full restoration had been given. The report does not mention an attack or AI.",
+          "source_ids": [
+            "enca-eikenhof-2026"
+          ]
+        },
+        {
+          "text": "Taumata Arowai, New Zealand's drinking water regulator, detected suspicious activity involving a third-party system on 22 December and disconnected the system as a precaution, RNZ reported on 24 December. It was investigating whether contact details and drinking water supply information, including information that is not public, had been accessed or copied, and had contacted nearly 5,300 people and organisations. It said it had not confirmed whether any information was compromised. The report does not mention AI or any effect on water supplies. Earlier checks missed this.",
+          "source_ids": [
+            "rnz-taumata-arowai-2026"
+          ]
+        },
+        {
+          "text": "On 21 December, after a meeting with the heads of state-owned companies about the attacks on Orlen and Tauron, Poland's minister in charge of the special services, Tomasz Siemoniak, said that what once took a hacker several weeks now takes AI agents a few hours, Polskie Radio reported. He spoke about cyber attacks in general and did not say that AI was used against Orlen or Tauron. The day 12 check missed this.",
+          "source_ids": [
+            "pr24-siemoniak-2026"
+          ]
+        },
+        {
+          "text": "On 22 December, Poland's deputy energy minister, Piotr Masłowski, told Radio RMF24 that it would be good to fill the car before Christmas and keep some cash at home, for peace of mind, because he had great concerns about the Christmas and New Year period. He said he did not want to cause panic. Orlen told money.pl that it did not expect any difficulty with the availability of fuel at its stations over the holidays, and that the attack of 17 December had caused short disruptions at its fuel terminals, which had since been fixed. Neither report mentions AI. The day 12 check missed this.",
+          "source_ids": [
+            "rmf24-maslowski-2026",
+            "moneypl-orlen-fuel-2026"
+          ]
+        },
+        {
+          "text": "La Anónima, the Argentine supermarket chain whose computer at a cold-storage plant was reported hacked on day 12, said it detected an attempted cyber attack on some of its computers on 18 December, isolated them, and that its stores and online shop were working normally, La Nación reported on 22 December. La Nación also reported that Coto's online shopping was still suspended on 22 December, that orders placed before Christmas would be delivered, and that its stores were not affected. The report does not mention AI.",
+          "source_ids": [
+            "lanacion-supermercados-2026"
+          ]
+        },
+        {
+          "text": "Northern Argentina also had a large power cut on 17 December, which the day 8 check missed. Power went out in Tucumán, Salta, Jujuy, Catamarca and Santiago del Estero, with the disconnection at 2.47pm local time according to EDET, the electricity distributor in Tucumán, cited by NoticiasNQN. The transmission company Transener said the cut was caused by a voltage collapse in the regional electricity system and not by a fault in its own installations, Energía Estratégica reported. The reports do not mention an attack or AI.",
+          "source_ids": [
+            "noticiasnqn-noa-2026",
+            "energiaestrategica-noa-2026"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 4.10pm EST on 24 December that its recovery was progressing, and that it expected to bring customers back online through this week and the holiday weekend, with the timing varying by customer. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "The Palawan Electric Cooperative and Kabaya Foods had posted no new notices by the time of this check.",
+          "source_ids": [
+            "paleco-blackout-2026",
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "checked": "2026-12-24T09:44Z",
       "happened": false,
