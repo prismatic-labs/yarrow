@@ -2,6 +2,84 @@
   "version": "1.0.0",
   "entries": [
     {
+      "date": "2026-12-26",
+      "checked": "2026-12-26T09:35Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Italy, the energy company A2A said its website, customer area and app had been unavailable since the evening of 24 December after an attempted cyber attack. In Japan, the supermarket chain OK closed its website after unauthorised access on 25 December, with its stores unaffected, and the food maker Fujicco said 2,434,597 customer records had leaked from the database behind its mail-order website. SUEZ's websites for water customers in France were still down. A power cut hit Maracaibo in Venezuela on 24 December, which the government blamed on a conductor that came loose at a substation.",
+      "items": [
+        {
+          "reach": "power",
+          "title": "A2A's website, customer area and app go offline after an attempted cyber attack",
+          "what": "On 25 December, QuiBrescia reported that the Italian multi-utility A2A had told customers that an attempted cyber attack had blocked its digital services since the evening of 24 December. The website a2a.it, the online customer area and the MyA2A app could not be used by customers with an electricity and gas supply from the company. A2A said it had started all the technical checks needed to secure its platforms and restore normal operations quickly, and apologised. No firm date for the return of the services was given. The report says that no breach or theft of customers' personal data appears to have been confirmed, and it does not say that the supply of electricity or gas was affected.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. The report describes no effect on the supply of electricity or gas, and no AI is reported.",
+          "source_ids": [
+            "quibrescia-a2a-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "The Japanese supermarket chain OK closes its website after unauthorised access",
+          "what": "On 25 December, OK Corporation, which runs discount supermarkets in Japan, said that unauthorised access to its official website had been confirmed that day, and that it had closed the website temporarily to put safety first. It said it was investigating the cause and whether personal data was affected, and that the website holds no personal data of its OK Club members, online supermarket members or card app users. It said the incident had not affected trading at its stores, and gave no date for reopening the website.",
+          "ai": "None reported. The notice does not mention AI.",
+          "counts": "No. OK says trading at its stores was not affected, and no AI is reported.",
+          "source_ids": [
+            "ok-notice-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Fujicco says 2.4 million customer records leaked from its mail-order database",
+          "what": "On 25 December, Fujicco, a Japanese food maker, said that on 20 December an unauthorised file had been used to operate the database that holds its customers' information. The database is shared by its mail-order website and its core business systems, so it also holds customers who ordered by phone. Fujicco found the file on 21 December, cut the server's connection for receiving data and deleted the file, and closed the mail-order website on 22 December. It judged that 2,434,597 records had leaked, a count of records and not of people, with names, addresses, dates of birth, sex, age, phone and fax numbers, email addresses, shipping notes and order dates. Credit card information in 150 records had been looked up, with no record found of it being taken out. Fujicco reported the incident to Japan's Personal Information Protection Commission on 24 December and plans to file a report with the police. It said it was still investigating how and when the file got onto the server. The notice says nothing about food production or deliveries to shops.",
+          "ai": "None reported. The notice does not mention AI.",
+          "counts": "No. The mail-order website is closed, but the notice describes no wider effect on food supplies, and no AI is reported.",
+          "source_ids": [
+            "fujicco-notice-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "SUEZ's websites for water customers in France were still suspended. FrenchBreaches said on 26 December that 27 sites were unavailable, 26 of them showing the notice about the cyber attack. Le Monde Informatique reported on 25 December that SUEZ customers had not been able to view their bills or follow their water use online since 24 December, and that no theft of personal data or disruption of drinking water distribution linked to the attack had been confirmed. It also wrote that nothing so far allowed the attacks revealed around Christmas in France, which it lists with SUEZ's, to be attributed to AI agents.",
+          "source_ids": [
+            "frenchbreaches-suez-update-2026",
+            "lemondeinformatique-noel-2026"
+          ]
+        },
+        {
+          "text": "On 25 December, Tokyo Gas Network said that part of the servers of a cloud service used by one of its contractors, Tokyo Gas Facility Service, had been hit by a ransomware attack, and that personal data related to the outsourced work may have leaked. This includes about 4,000 records with the names and contact details of staff at infrastructure companies that use its automatic meter-reading and central monitoring service, and about 53,000 enquiry and email records, part of which may contain personal data. It said the supply of gas and safety work were not affected. The notice does not mention AI.",
+          "source_ids": [
+            "tokyogas-network-notice-2026"
+          ]
+        },
+        {
+          "text": "On 23 December, KEPCO, South Korea's state electricity company, said that the documents leaked in last month's attack on its customer service platform and its e-procurement system, which had already exposed the personal data of about 1.52 million customers, included 466 documents with military-related words in their file names, eToday reported. Six of them were not public: five layout drawings of power-receiving facilities and one design drawing of electrical facilities, including Air Force sites. KEPCO apologised for not checking the security of sensitive information in its bidding process well enough. The report says nothing about the supply of electricity, and mentions AI only as part of KEPCO's new defences, a system that detects and blocks abnormal activity in real time.",
+          "source_ids": [
+            "etoday-kepco-2026"
+          ]
+        },
+        {
+          "text": "A power cut hit Maracaibo and seven other municipalities on the western shore of Lake Maracaibo in Venezuela on the night of 24 December, and El Diario reported disruptions in at least nine states. The public works minister, Juan José Ramírez, said the cut was caused by a conductor that came loose at the Cuatricentenario substation, and that 90% of the service had been restored in the affected municipalities. The report does not mention an attack or AI.",
+          "source_ids": [
+            "eldiario-maracaibo-2026"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 4.15pm EST on 25 December that its recovery was progressing and that restoration would continue through the holiday weekend, with the timing varying by customer. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ]
+        },
+        {
+          "text": "The Palawan Electric Cooperative and Kabaya Foods had posted no new notices by the time of this check.",
+          "source_ids": [
+            "paleco-blackout-2026",
+            "kabaya-news-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "checked": "2026-12-25T09:55Z",
       "happened": false,

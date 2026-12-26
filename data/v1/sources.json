@@ -1798,6 +1798,94 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "By Pretoria Gordon, published at 3.54pm on 24 December, New Zealand time. Used for what Taumata Arowai detected and is investigating, and the number of people and organisations it contacted. It does not mention AI."
+    },
+    {
+      "id": "quibrescia-a2a-2026",
+      "title": "Attacco hacker ad A2A: inaccessibili sito, area clienti e app MyA2A",
+      "publisher": "QuiBrescia",
+      "url": "https://www.quibrescia.it/cronaca/2026/12/25/attacco-hacker-ad-a2a-inaccessibili-sito-area-clienti-e-app-mya2a/857297/",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published on 25 December by the editorial staff. Read in Italian, together with the paper's English version. Used for A2A's message to customers about the attempted cyber attack, the services that went offline, and the statement that no theft of personal data appears to have been confirmed. It does not mention AI."
+    },
+    {
+      "id": "ok-notice-2026",
+      "title": "公式サイトへの不正アクセスおよび一時停止に関するお詫びとご案内",
+      "publisher": "OK Corporation",
+      "url": "https://ok-corporation.jp/",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice of 25 December, read in Japanese on the page that replaced its home page. Used for the unauthorised access, the temporary closure of the website, and the statement that trading at its stores was not affected. It does not mention AI. The page may change once the website reopens."
+    },
+    {
+      "id": "fujicco-notice-2026",
+      "title": "当社通信販売サイトへの不正アクセスによる個人情報の漏えいに関するお知らせとお詫び",
+      "publisher": "Fujicco",
+      "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice of 25 December, a PDF read in Japanese. Used for the dates of the intrusion and the closure of the mail-order website, the number of records and the kinds of data leaked, and the reports to the regulator and the police. It does not mention AI."
+    },
+    {
+      "id": "frenchbreaches-suez-update-2026",
+      "title": "SUEZ cyberattack: 27 water sites unavailable and 77 new municipalities identified",
+      "publisher": "FrenchBreaches",
+      "url": "https://frenchbreaches.com/en/alertes/suez-cyberattack-hack-17-water-sites-france-my2cqsirax8e1yqzv8h",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 3.01am on 25 December and updated at 5.09am on 26 December. Used for the number of SUEZ customer websites unavailable on 26 December. Its summary box says the leak was confirmed by the organisation, but its text says no leak of personal data has been publicly confirmed; the text is followed here. It does not mention AI."
+    },
+    {
+      "id": "lemondeinformatique-noel-2026",
+      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+      "publisher": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Mohamed Ali Souissi, dated 25 December. Read in French. Used for what SUEZ customers could no longer do online, the statement that no data theft or disruption of drinking water linked to the attack had been confirmed, and the statement that nothing so far allowed the attacks revealed around Christmas to be attributed to AI agents."
+    },
+    {
+      "id": "tokyogas-network-notice-2026",
+      "title": "業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について",
+      "publisher": "Tokyo Gas Network",
+      "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice of 25 December, read in Japanese. Used for the ransomware attack on a cloud service used by its contractor, the records that may have leaked, and the statement that gas supply and safety work were not affected. It does not mention AI."
+    },
+    {
+      "id": "etoday-kepco-2026",
+      "title": "한전 지난달 해킹 여파⋯비공개 군사자료 6건도 유출",
+      "publisher": "eToday",
+      "url": "https://www.etoday.co.kr/news/view/2664842",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Bae Jun-ho, published at 5.59am on 24 December, Korean time. Read in Korean. Used for what KEPCO said on 23 December about the documents leaked in last month's attack, and its apology. It mentions AI only as part of KEPCO's new defences."
+    },
+    {
+      "id": "eldiario-maracaibo-2026",
+      "title": "Restablecieron el 90 % del servicio eléctrico en Maracaibo tras el apagón de Nochebuena",
+      "publisher": "El Diario",
+      "url": "https://eldiario.com/2026/12/25/restablecieron-servicio-electrico-maracaibo/",
+      "published": "2026-12-25",
+      "retrieved": "2026-12-26",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Tahiana González, published on 25 December and last updated at 2.37pm. Read in Spanish. Used for the areas affected, the cause given by the public works minister, and the share of the service restored. It does not mention an attack or AI."
     }
   ]
 }
