@@ -2,6 +2,141 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2026-12-27",
+      "checked": "2026-12-27T20:10Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Greece, the supermarket chain Sklavenitis took its online store offline after a cyber attack on 24 December in which online shoppers' names, phone numbers and email addresses were accessed, and the store reopened on the morning of 27 December. Namibia's bulk water supplier NamWater said a cyber attack on its IT systems had not interrupted the water supply. The body that coordinates Chile's electricity system found unauthorised access to a platform for new grid connections, and said the running of the grid was not affected. In India, ransomware took down the website and application for rooftop solar of BESCOM, the Bangalore Electricity Supply Company, on 24 December, and the report describes no effect on the electricity supply. A fault at a substation in southern Peru cut power in the south of the country and in parts of Lima shortly after midnight on 26 December, with no attack reported.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "The Greek supermarket chain Sklavenitis takes its online store offline after a cyber attack",
+          "what": "On 24 December, the online store of Sklavenitis, a Greek supermarket chain, was hit by what the company called a limited cyber attack, Protothema reported on 26 December. In an email to its customers, reproduced by Newsit, the company said unauthorised access had been found to online shoppers' names, phone numbers and email addresses, but not to bank card or payment details or to account passwords. It said its central information systems had not been affected, that it had taken the website offline as a precaution, and that it was investigating with specialist cyber security firms. Protothema also reported that the tax and social security numbers of 700 employees had been taken in a separate incident on 18 December. Newsit reported at 9.10am on 27 December that the online store was still offline, and CNN Greece reported at 12.35pm the same day that it had returned to normal operation that morning. None of the reports says whether the shops themselves were affected.",
+          "ai": "None reported. None of the reports mentions AI.",
+          "counts": "No. The online store was closed and has since reopened, no report describes shortages in the shops, and no AI is reported.",
+          "source_ids": [
+            "protothema-sklavenitis-2026",
+            "newsit-sklavenitis-2026",
+            "cnngreece-sklavenitis-2026"
+          ],
+          "org_ids": [
+            "sklavenitis"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "Namibia's bulk water supplier NamWater says a cyber attack has not interrupted the water supply",
+          "what": "On 23 December, NamWater, Namibia's bulk water supplier, said that a cyber attack on its information technology systems had been identified on 19 December, The Namibian reported on 25 December. The statement says: \"As Namibia's bulk water supplier, NamWater assures customers and stakeholders that water supply continues without interruption.\" NamWater said it was working with the Namibia Cybersecurity Incident Response Team (Nam-CSIRT) to investigate and respond, and warned the public about fraudulent emails circulating in Windhoek in the name of its chief operations officer, Andries Kok. The report does not say who carried out the attack or what was taken. Earlier checks missed this report; it is in today's log because it was found today.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. NamWater says the water supply has not been interrupted, and no AI is reported.",
+          "source_ids": [
+            "namibian-namwater-2026"
+          ],
+          "org_ids": [
+            "namwater"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "The body that coordinates Chile's electricity system finds unauthorised access to its platform for new grid connections",
+          "what": "On 26 December, the Coordinador Eléctrico Nacional, which coordinates the running of Chile's national electricity system, said it had received an alert on the afternoon of 24 December about possible unauthorised access to its Project Management Platform, an administrative platform for the paperwork on connecting new projects to the national electricity system. It suspended access to the platform as a precaution and confirmed unauthorised access to one of the platform's databases. It said the platform was restored on 26 December with stronger security measures, that the incident \"did not affect at any time the real-time operation of the national electricity system\", and that it had informed the authorities. The notice does not say what the database held.",
+          "ai": "None reported. The notice does not mention AI.",
+          "counts": "No. The coordinator says the running of the electricity system was not affected, and no AI is reported.",
+          "source_ids": [
+            "coordinador-pgp-2026"
+          ],
+          "org_ids": [
+            "coordinador-electrico-nacional"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Ransomware takes down the rooftop solar website and application of BESCOM, the Bangalore Electricity Supply Company",
+          "what": "On 26 December, The Hindu reported that the Bangalore Electricity Supply Company (BESCOM) had reported a ransomware attack on the server for its Distributed Solar Photovoltaic (DSPV) application, which handles rooftop solar. According to a complaint filed with the Central Cyber Economic and Narcotics (CEN) Crime police in Bengaluru, the attack took place between 3pm and 3.30pm on 24 December, and the attackers used LockBit 3.0 ransomware to encrypt the files on the server, including its MySQL database, and left a ransom note on it. The DSPV website and application then became completely inaccessible. The police registered a case under the Information Technology Act, and BESCOM also reported the incident to CERT-In, India's computer emergency response team. The report does not say whether any data was stolen or who the attackers were, and it describes no effect on the electricity supply.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. The attack took down a website and application for rooftop solar, the report describes no effect on the electricity supply, and no AI is reported.",
+          "source_ids": [
+            "thehindu-bescom-2026"
+          ],
+          "org_ids": [
+            "bescom"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "A fault at a substation in southern Peru cuts power in the south of the country and in parts of Lima",
+          "what": "At 00:05 local time on 26 December, a fault on the 500 kV busbars of the Poroma substation in Ica, in southern Peru, disconnected transmission lines and set off automatic protection, according to the grid operator COES, cited by En Línea. About 1,500 MW of load was cut, and 11 substations in the south lost voltage, from Poroma to Moquegua, Puno and Juliaca. Parts of Lima and Callao lost power too, and the operator of Lima airport said power was back across the terminal at 1.20am. The COES event log gives the end of the event as 4.39am, but does not say when each customer got power back. Atlántica Transmisión Sur, the company that runs the substation, said it was investigating the cause of the fault. The report does not mention an attack or AI.",
+          "ai": "None reported. The report does not mention AI.",
+          "counts": "No. Power was cut to the public, but COES traced the cut to a fault at a substation, and no attack or AI is reported.",
+          "source_ids": [
+            "enlinea-poroma-2026"
+          ],
+          "org_ids": [
+            "peru-southern-grid"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "On 22 December, Unicoop Etruria, an Italian consumer co-operative that runs Coop supermarkets in Tuscany, Lazio, Umbria and Abruzzo, said it had found unauthorised access to some data in its IT systems, La Nazione and Terni in Rete reported. The data includes the names, tax codes, email addresses or phone numbers and Coop membership card numbers of a limited number of members, current and former staff, collaborators and suppliers of the co-operative and of Superconti Supermercati Terni. It said only part of its IT systems was involved, and that it had reported the incident to Italy's data protection authority, the National Cybersecurity Agency and the postal police. Neither report mentions any effect on the shops, or AI. The day 12 check missed this report; it is in today's log because it was found today.",
+          "source_ids": [
+            "lanazione-unicoop-2026",
+            "terninrete-unicoop-2026"
+          ],
+          "org_ids": [
+            "unicoop-etruria"
+          ]
+        },
+        {
+          "text": "The New World, PAK'nSAVE and Four Square websites of Foodstuffs in New Zealand were still offline, RNZ reported at 4.26pm on 27 December, New Zealand time, with no date for their return. Foodstuffs said it had taken them offline \"proactively, rather than because they've stopped working\", and that its stores were open as normal. RNZ reported that a small number of online orders placed before 4pm on 24 December could not be fulfilled, and that the grocery supply chain was not affected. On the evening of 26 December, a Foodstuffs spokesperson told 1News that the company had identified \"an apparent attempt by an unauthorised party to access a small number of customer invoices containing basic transaction information\", and was still working to establish whether any information had been accessed or taken. The day 16 check missed this update. 1News reported that experts had linked the recent wave of attacks on New Zealand organisations to AI, but Foodstuffs has not said that AI was used.",
+          "source_ids": [
+            "rnz-hacks-tracker-2026",
+            "1news-foodstuffs-invoices-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
+          ]
+        },
+        {
+          "text": "A2A's website and MyA2A app in Italy were still closed on 27 December, with a notice on a2a.it saying that, following an attempted cyber attack, the company had closed access to them as a precaution. BsNews reported on 26 December that the outage also covered A2A Energia's online customer desks and the A2A E-moving app for charging electric cars, and that no interruptions to electricity or gas supplies linked to the incident had been reported. Neither links AI to the attack.",
+          "source_ids": [
+            "a2a-notice-2026",
+            "bsnews-a2a-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 10.30am EST on 27 December that it continued to make progress in its recovery and expected to bring more customers back online through the rest of the weekend. The update does not mention AI.",
+          "source_ids": [
+            "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
+          ]
+        },
+        {
+          "text": "Power went out in dozens of neighbourhoods of Córdoba, Argentina, including the city centre, minutes before 11pm on 25 December. The provincial electricity company EPEC said the cause was a fault on the high-voltage network that affected some transformer stations, El Doce reported, and supply came back gradually. The report does not mention an attack or AI.",
+          "source_ids": [
+            "eldoce-epec-2026"
+          ],
+          "org_ids": [
+            "cordoba-grid"
+          ]
+        },
+        {
+          "text": "A fire at the Anna Regina power station cut power to thousands of electricity customers on Guyana's Essequibo Coast on the night of 25 December, Demerara Waves reported. The head of Guyana Power and Light, Kesh Nandlall, said the fire was caused by a mechanical failure in the oil system of an engine, and that 80 percent of the coast had power again early on 26 December. The reports do not mention an attack or AI.",
+          "source_ids": [
+            "demerarawaves-gpl-fire-2026",
+            "demerarawaves-gpl-restore-2026"
+          ],
+          "org_ids": [
+            "guyana-essequibo-grid"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "checked": "2026-12-26T09:35Z",
       "happened": false,
@@ -1109,6 +1244,22 @@
       "ai_said": false
     },
     {
+      "id": "sklavenitis",
+      "name": "Sklavenitis",
+      "country": "GR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "unicoop-etruria",
+      "name": "Unicoop Etruria",
+      "country": "IT",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
       "id": "us-water-utilities",
       "name": "More than 100 US water utilities",
       "country": "US",
@@ -1194,6 +1345,14 @@
       "country": "ZA",
       "reach": "water",
       "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "namwater",
+      "name": "NamWater",
+      "country": "NA",
+      "reach": "water",
+      "attack": true,
       "ai_said": false
     },
     {
@@ -1338,6 +1497,46 @@
       "country": "VE",
       "reach": "power",
       "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "coordinador-electrico-nacional",
+      "name": "Coordinador Eléctrico Nacional (Chile's electricity system)",
+      "country": "CL",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "peru-southern-grid",
+      "name": "Southern Peru's grid",
+      "country": "PE",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "cordoba-grid",
+      "name": "Power supply in Córdoba (EPEC)",
+      "country": "AR",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "guyana-essequibo-grid",
+      "name": "Power supply on Guyana's Essequibo Coast (GPL)",
+      "country": "GY",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "bescom",
+      "name": "BESCOM (Bangalore Electricity Supply Company)",
+      "country": "IN",
+      "reach": "power",
+      "attack": true,
       "ai_said": false
     }
   ]
