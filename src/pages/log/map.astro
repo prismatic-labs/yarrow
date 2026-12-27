@@ -1,0 +1,21 @@
+---
+import Base from "../../layouts/Base.astro";
+import LogMap from "../../components/LogMap.astro";
+import LogTabs from "../../components/LogTabs.astro";
+import { log, logOrganisations, sources } from "../../lib/data";
+import { sourcesByCountry } from "../../lib/logmap";
+
+const countries = new Set(logOrganisations.map((o) => o.country)).size;
+const written = sourcesByCountry(log, sources);
+const cited = [...written.values()].reduce((a, b) => a + b, 0);
+---
+<Base title="Where the reports came from · Daily log · Yarrow" current="log" description={`The ${logOrganisations.length} organisations in ${countries} countries that Yarrow's daily log has reported on since the 60-day warning of 10 December 2026, on a map and in a table.`}>
+  <div class="page log">
+    <LogTabs current="map" />
+    <h1>Where the reports came from</h1>
+    <p class="lede">
+      So far the log has reported on {logOrganisations.length} organisations in {countries} countries, each shown as a dot in or next to its country (no town is marked). The shading shows where its {cited} sources were written, or for wire stories where the agency is based. The checks search the news in a limited number of languages, so countries that report mostly in other languages are likely to be under-counted.
+    </p>
+    <LogMap />
+  </div>
+</Base>

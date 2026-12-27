@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "entries": [
     {
       "date": "2026-12-26",
@@ -15,6 +15,9 @@
           "counts": "No. The report describes no effect on the supply of electricity or gas, and no AI is reported.",
           "source_ids": [
             "quibrescia-a2a-2026"
+          ],
+          "org_ids": [
+            "a2a"
           ]
         },
         {
@@ -25,6 +28,9 @@
           "counts": "No. OK says trading at its stores was not affected, and no AI is reported.",
           "source_ids": [
             "ok-notice-2026"
+          ],
+          "org_ids": [
+            "ok-corporation"
           ]
         },
         {
@@ -35,6 +41,9 @@
           "counts": "No. The mail-order website is closed, but the notice describes no wider effect on food supplies, and no AI is reported.",
           "source_ids": [
             "fujicco-notice-2026"
+          ],
+          "org_ids": [
+            "fujicco"
           ]
         }
       ],
@@ -44,30 +53,45 @@
           "source_ids": [
             "frenchbreaches-suez-update-2026",
             "lemondeinformatique-noel-2026"
+          ],
+          "org_ids": [
+            "suez"
           ]
         },
         {
           "text": "On 25 December, Tokyo Gas Network said that part of the servers of a cloud service used by one of its contractors, Tokyo Gas Facility Service, had been hit by a ransomware attack, and that personal data related to the outsourced work may have leaked. This includes about 4,000 records with the names and contact details of staff at infrastructure companies that use its automatic meter-reading and central monitoring service, and about 53,000 enquiry and email records, part of which may contain personal data. It said the supply of gas and safety work were not affected. The notice does not mention AI.",
           "source_ids": [
             "tokyogas-network-notice-2026"
+          ],
+          "org_ids": [
+            "tokyo-gas-network"
           ]
         },
         {
           "text": "On 23 December, KEPCO, South Korea's state electricity company, said that the documents leaked in last month's attack on its customer service platform and its e-procurement system, which had already exposed the personal data of about 1.52 million customers, included 466 documents with military-related words in their file names, eToday reported. Six of them were not public: five layout drawings of power-receiving facilities and one design drawing of electrical facilities, including Air Force sites. KEPCO apologised for not checking the security of sensitive information in its bidding process well enough. The report says nothing about the supply of electricity, and mentions AI only as part of KEPCO's new defences, a system that detects and blocks abnormal activity in real time.",
           "source_ids": [
             "etoday-kepco-2026"
+          ],
+          "org_ids": [
+            "kepco"
           ]
         },
         {
           "text": "A power cut hit Maracaibo and seven other municipalities on the western shore of Lake Maracaibo in Venezuela on the night of 24 December, and El Diario reported disruptions in at least nine states. The public works minister, Juan José Ramírez, said the cut was caused by a conductor that came loose at the Cuatricentenario substation, and that 90% of the service had been restored in the affected municipalities. The report does not mention an attack or AI.",
           "source_ids": [
             "eldiario-maracaibo-2026"
+          ],
+          "org_ids": [
+            "maracaibo-grid"
           ]
         },
         {
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 4.15pm EST on 25 December that its recovery was progressing and that restoration would continue through the holiday weekend, with the timing varying by customer. The update does not mention AI.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
@@ -75,6 +99,10 @@
           "source_ids": [
             "paleco-blackout-2026",
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "palawan-grid",
+            "kabaya-foods"
           ]
         }
       ]
@@ -94,6 +122,9 @@
           "source_ids": [
             "globalnews-hellofresh-2026",
             "frenchbreaches-hellofresh-2026"
+          ],
+          "org_ids": [
+            "hellofresh"
           ]
         },
         {
@@ -105,6 +136,9 @@
           "source_ids": [
             "1news-foodstuffs-2026",
             "odt-foodstuffs-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
           ]
         },
         {
@@ -116,6 +150,9 @@
           "source_ids": [
             "mediaterranee-suez-2026",
             "frenchbreaches-suez-2026"
+          ],
+          "org_ids": [
+            "suez"
           ]
         },
         {
@@ -126,6 +163,9 @@
           "counts": "No. It was a data breach, the report describes no effect on the supply of electricity or gas, and no AI is reported.",
           "source_ids": [
             "lalibre-totalenergies-2026"
+          ],
+          "org_ids": [
+            "totalenergies-belgium"
           ]
         }
       ],
@@ -134,12 +174,18 @@
           "text": "On 24 December, eNCA reported a power failure at Rand Water's Eikenhof pump station, which supplies Johannesburg. Johannesburg Water warned that Crown Gardens, Northcliff, Naturena, Devland, Constantia, Soweto and Lenasia could have low water pressure or no water at all if pumping stayed reduced. No time for full restoration had been given. The report does not mention an attack or AI.",
           "source_ids": [
             "enca-eikenhof-2026"
+          ],
+          "org_ids": [
+            "rand-water-eikenhof"
           ]
         },
         {
           "text": "Taumata Arowai, New Zealand's drinking water regulator, detected suspicious activity involving a third-party system on 22 December and disconnected the system as a precaution, RNZ reported on 24 December. It was investigating whether contact details and drinking water supply information, including information that is not public, had been accessed or copied, and had contacted nearly 5,300 people and organisations. It said it had not confirmed whether any information was compromised. The report does not mention AI or any effect on water supplies. Earlier checks missed this.",
           "source_ids": [
             "rnz-taumata-arowai-2026"
+          ],
+          "org_ids": [
+            "taumata-arowai"
           ]
         },
         {
@@ -153,12 +199,18 @@
           "source_ids": [
             "rmf24-maslowski-2026",
             "moneypl-orlen-fuel-2026"
+          ],
+          "org_ids": [
+            "orlen"
           ]
         },
         {
           "text": "La Anónima, the Argentine supermarket chain whose computer at a cold-storage plant was reported hacked on day 12, said it detected an attempted cyber attack on some of its computers on 18 December, isolated them, and that its stores and online shop were working normally, La Nación reported on 22 December. La Nación also reported that Coto's online shopping was still suspended on 22 December, that orders placed before Christmas would be delivered, and that its stores were not affected. The report does not mention AI.",
           "source_ids": [
             "lanacion-supermercados-2026"
+          ],
+          "org_ids": [
+            "la-anonima"
           ]
         },
         {
@@ -166,12 +218,18 @@
           "source_ids": [
             "noticiasnqn-noa-2026",
             "energiaestrategica-noa-2026"
+          ],
+          "org_ids": [
+            "northern-argentina-grid"
           ]
         },
         {
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 4.10pm EST on 24 December that its recovery was progressing, and that it expected to bring customers back online through this week and the holiday weekend, with the timing varying by customer. The update does not mention AI.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
@@ -179,6 +237,10 @@
           "source_ids": [
             "paleco-blackout-2026",
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "palawan-grid",
+            "kabaya-foods"
           ]
         }
       ]
@@ -198,6 +260,9 @@
           "source_ids": [
             "mundiario-endesa-2026",
             "cio-endesa-2026"
+          ],
+          "org_ids": [
+            "endesa"
           ]
         },
         {
@@ -209,6 +274,9 @@
           "source_ids": [
             "kelag-notice-2026",
             "orf-kelag-2026"
+          ],
+          "org_ids": [
+            "kelag"
           ]
         },
         {
@@ -219,6 +287,9 @@
           "counts": "No. The company says food orders are going ahead as planned, and no AI is reported.",
           "source_ids": [
             "dr-salling-2026"
+          ],
+          "org_ids": [
+            "salling-group"
           ]
         },
         {
@@ -229,6 +300,9 @@
           "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
           "source_ids": [
             "guardian-woolworths-deliveries-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         }
       ],
@@ -237,6 +311,9 @@
           "text": "Homeplus, a South Korean supermarket chain, said an outside attacker got into its internal systems at about 4.30pm on 20 December, and that the personal data of about 8,600 employees had leaked, including names, dates of birth, mobile numbers and encrypted passwords, Cheonji Ilbo reported on 23 December. It said it had not found that customer data was leaked. The report does not mention AI or any effect on stores.",
           "source_ids": [
             "newscj-homeplus-2026"
+          ],
+          "org_ids": [
+            "homeplus"
           ]
         },
         {
@@ -245,12 +322,18 @@
             "diariopanorama-noa-2026",
             "losprimeros-noa-2026",
             "lagaceta-noa-2026"
+          ],
+          "org_ids": [
+            "northern-argentina-grid"
           ]
         },
         {
           "text": "Some security news roundups reported that a cyber incident caused one of the two main transformers at the wastewater treatment plant in Glens Falls, New York, to fail on 17 December. WNYT, the television station whose report they cited, has since corrected its story to say that the emergency was not tied to a cyber attack, and that the failure was in a 40-year-old transformer. The city said no untreated sewage reached the Hudson River.",
           "source_ids": [
             "wnyt-glensfalls-2026"
+          ],
+          "org_ids": [
+            "glens-falls"
           ]
         },
         {
@@ -258,24 +341,36 @@
           "source_ids": [
             "abc-smartraveller-2026",
             "1news-woolworths-manual-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 8.45pm EST on 23 December that it continued to make good progress in its recovery, and that the incident did not affect all CSG customers. It gave no date for completing the recovery. The update does not mention AI.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
           "text": "The Palawan Electric Cooperative had posted no notice about the cause of the Palawan blackout of 22 December, or about restoring power, by the time of this check.",
           "source_ids": [
             "paleco-blackout-2026"
+          ],
+          "org_ids": [
+            "palawan-grid"
           ]
         },
         {
           "text": "Kabaya Foods had still posted no notice after the one of 18 December.",
           "source_ids": [
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "kabaya-foods"
           ]
         }
       ]
@@ -294,6 +389,9 @@
           "counts": "No. It was a data breach, and the report describes no effect on water supply or treatment.",
           "source_ids": [
             "ytn-kwater-2026"
+          ],
+          "org_ids": [
+            "k-water"
           ]
         },
         {
@@ -304,6 +402,9 @@
           "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
           "source_ids": [
             "woolworths-points-2026-12-23"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -315,6 +416,9 @@
           "source_ids": [
             "nightly-inghams-2026",
             "businessnews-inghams-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         }
       ],
@@ -323,24 +427,36 @@
           "text": "The whole grid of the Philippine island of Palawan went down at 5am on 22 December, local time, according to a notice from the Palawan Electric Cooperative citing the transmission operator TransCo. The areas listed run from Brooke's Point to Taytay and include Puerto Princesa. The notice gives the cause as \"ongoing assessment\" and does not mention an attack or AI. No later notice about the cause or about restoring power had been posted by the time of this check. The day 12 check missed the notice, which was posted before that check.",
           "source_ids": [
             "paleco-blackout-2026"
+          ],
+          "org_ids": [
+            "palawan-grid"
           ]
         },
         {
           "text": "On 22 December, the Swiss energy company Axpo, which had said on 16 December that it was hit by a cyber attack, said that customer data in Poland and some data on its employees, such as names and email addresses, had been stolen. It said its grids and power plants were not affected and that its electricity and gas supply remained unaffected. The release does not mention AI.",
           "source_ids": [
             "axpo-releases-2026"
+          ],
+          "org_ids": [
+            "axpo"
           ]
         },
         {
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 5.15pm EST on 22 December that it continued to make progress, that its services had been coming back online in stages since 20 December, and that the incident \"did not affect all CSG customers\". The update does not mention AI. No newer update had been posted by the time of this check, although the company says it updates twice a day.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
           "text": "Kabaya Foods had still posted no notice after the one of 18 December.",
           "source_ids": [
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "kabaya-foods"
           ]
         }
       ]
@@ -360,6 +476,9 @@
           "source_ids": [
             "pm-press-conference-2026-12-22",
             "pm-national-cabinet-2026-12-22"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -370,6 +489,10 @@
           "counts": "No. No AI is reported, and the report describes no cut to food supplies.",
           "source_ids": [
             "infobae-coto-2026"
+          ],
+          "org_ids": [
+            "coto",
+            "la-anonima"
           ]
         },
         {
@@ -380,6 +503,9 @@
           "counts": "No. PSE says the grid was not affected, and no AI is reported.",
           "source_ids": [
             "onet-pse-2026"
+          ],
+          "org_ids": [
+            "pse"
           ]
         }
       ],
@@ -394,18 +520,27 @@
           "text": "Korea Hydro & Nuclear Power, which runs South Korea's nuclear power plants, said on 20 December that an attacker had got into its online procurement system on 12 December and viewed the names, staff numbers and departments of about 17,000 current and former employees. It said the networks that control its plants are physically separate from the internet and were not affected. The report does not mention AI.",
           "source_ids": [
             "safetimes-khnp-2026"
+          ],
+          "org_ids": [
+            "khnp"
           ]
         },
         {
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 9.30pm EST on 21 December that it had \"reached an important milestone\" in its recovery, and that its services had been coming back online in stages since the afternoon of 20 December. The update does not mention AI.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
           "text": "Kabaya Foods had still posted no notice after the one of 18 December, and had not said when it would restart shipments.",
           "source_ids": [
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "kabaya-foods"
           ]
         }
       ]
@@ -426,6 +561,9 @@
             "woolworths-update-2026-12-21",
             "woolworths-update-2026-12-20",
             "woolworths-update-2026-12-18"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -436,6 +574,9 @@
           "counts": "No. Aldi says its supply chains were not disrupted.",
           "source_ids": [
             "sbs-aldi-2026"
+          ],
+          "org_ids": [
+            "aldi-australia"
           ]
         }
       ],
@@ -444,12 +585,18 @@
           "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 10pm EST on 20 December that its services were \"beginning to come back online in stages\", and that the timing would vary by customer and platform. The update does not mention AI.",
           "source_ids": [
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         },
         {
           "text": "Kabaya Foods had posted no notice after the one of 18 December, and had not said when it would restart shipments.",
           "source_ids": [
             "kabaya-news-2026"
+          ],
+          "org_ids": [
+            "kabaya-foods"
           ]
         }
       ]
@@ -469,6 +616,9 @@
           "source_ids": [
             "kabaya-notice-2026",
             "kyodo-kabaya-2026"
+          ],
+          "org_ids": [
+            "kabaya-foods"
           ]
         },
         {
@@ -481,6 +631,9 @@
             "wxii-greensboro-2026",
             "valleynews-csg-2026",
             "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "csg-greensboro"
           ]
         }
       ],
@@ -489,6 +642,9 @@
           "text": "No new update from Woolworths on its supplies was found after 18 December, when it said it was starting to see some stabilisation.",
           "source_ids": [
             "woolworths-update-2026-12-18"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         }
       ]
@@ -508,6 +664,9 @@
           "source_ids": [
             "woolworths-update-2026-12-18",
             "1news-woolworths-nz-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -520,6 +679,9 @@
             "westkelowna-breach-2026",
             "westkelowna-water-2026",
             "westkelowna-billing-2026"
+          ],
+          "org_ids": [
+            "west-kelowna"
           ]
         }
       ]
@@ -539,6 +701,9 @@
           "source_ids": [
             "abc-coles-ai-2026",
             "nightly-coles-stock-2026"
+          ],
+          "org_ids": [
+            "coles"
           ]
         },
         {
@@ -551,6 +716,9 @@
             "au-press-conference-2026-12-17",
             "smartcompany-farmers-2026",
             "nightly-coles-stock-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -562,6 +730,9 @@
           "source_ids": [
             "paintsville-herald-2026",
             "kypsc-paintsville-2013"
+          ],
+          "org_ids": [
+            "paintsville-utilities"
           ]
         },
         {
@@ -574,6 +745,10 @@
             "reuters-orlen-2026",
             "therecord-orlen-tauron-2026",
             "polskieradio-orlen-2026"
+          ],
+          "org_ids": [
+            "orlen",
+            "tauron"
           ]
         }
       ],
@@ -583,12 +758,18 @@
           "source_ids": [
             "nightly-coles-stock-2026",
             "fmt-coles-christmas-2026"
+          ],
+          "org_ids": [
+            "coles"
           ]
         },
         {
           "text": "Nigeria's national grid failed again on 17 December, less than a day after the nationwide power cut of 16 December. The system operator said the failure followed a sudden loss of generation, and that sabotage or other external interference could not be ruled out. It is investigating with security agencies. The report used here does not mention AI.",
           "source_ids": [
             "punch-nigeria-grid-2026"
+          ],
+          "org_ids": [
+            "nigeria-grid"
           ]
         }
       ]
@@ -613,6 +794,9 @@
             "woolworths-asx-2026-12-16",
             "ncsc-ch-first-cases-2026",
             "ncsc-ch-ai-report-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -623,6 +807,9 @@
           "counts": "No. Water supplies to the public were not cut, and no part played by AI was reported.",
           "source_ids": [
             "telex-irrigation-2026"
+          ],
+          "org_ids": [
+            "hungary-irrigation"
           ]
         },
         {
@@ -634,6 +821,10 @@
           "source_ids": [
             "ncsc-ch-ai-agents-2026",
             "srf-axpo-2026"
+          ],
+          "org_ids": [
+            "swiss-operators",
+            "axpo"
           ]
         }
       ],
@@ -643,6 +834,9 @@
           "source_ids": [
             "sun-nigeria-grid-2026",
             "allafrica-nigeria-grid-2026"
+          ],
+          "org_ids": [
+            "nigeria-grid"
           ]
         },
         {
@@ -675,6 +869,9 @@
             "aap-origin-2026",
             "au-press-conference-2026-12-11",
             "burke-abc730-2026-12-14"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -707,6 +904,9 @@
             "fnn-suntory-2026",
             "tbs-suntory-2026",
             "nhk-suntory-2026"
+          ],
+          "org_ids": [
+            "suntory"
           ]
         },
         {
@@ -714,12 +914,18 @@
           "source_ids": [
             "origin-asx-2026-12-16",
             "insurancejournal-origin-2026"
+          ],
+          "org_ids": [
+            "origin-energy"
           ]
         },
         {
           "text": "The city of Asheville in North Carolina took its online water payments offline as a precaution, because of a flaw in Microsoft's web server software. It had not reported an attack linked to the flaw, and said the systems that run its water treatment plants and pipe repairs were not affected. The security firm that found the flaw said it used an AI model to do so.",
           "source_ids": [
             "citizen-times-asheville-2026"
+          ],
+          "org_ids": [
+            "asheville"
           ]
         }
       ]
@@ -740,6 +946,9 @@
             "ap-woolworths-2026",
             "woolworths-asx-2026-12-14",
             "abc-noble-2026"
+          ],
+          "org_ids": [
+            "woolworths"
           ]
         },
         {
@@ -753,6 +962,9 @@
             "dragos-turntag-2026",
             "securityweek-turntag-2026",
             "mpr-braham-2026"
+          ],
+          "org_ids": [
+            "us-water-utilities"
           ]
         },
         {
@@ -764,6 +976,9 @@
           "source_ids": [
             "bbc-uk-energy-russia-2026",
             "therecord-uk-energy-fsb-2026"
+          ],
+          "org_ids": [
+            "uk-energy-organisation"
           ]
         }
       ],
@@ -772,9 +987,358 @@
           "text": "Sainsbury's told customers that names, addresses, emails and phone numbers may have been taken from its food-to-order website. Orders are going ahead as normal, so food supply is not affected.",
           "source_ids": [
             "cityam-sainsburys-2026"
+          ],
+          "org_ids": [
+            "sainsburys"
           ]
         }
       ]
+    }
+  ],
+  "organisations": [
+    {
+      "id": "woolworths",
+      "name": "Woolworths",
+      "country": "AU",
+      "reach": "food",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "coles",
+      "name": "Coles",
+      "country": "AU",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "aldi-australia",
+      "name": "Aldi Australia",
+      "country": "AU",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "sainsburys",
+      "name": "Sainsbury's",
+      "country": "GB",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "suntory",
+      "name": "Suntory",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "kabaya-foods",
+      "name": "Kabaya Foods",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "ok-corporation",
+      "name": "OK (supermarkets)",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "fujicco",
+      "name": "Fujicco",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "coto",
+      "name": "Coto",
+      "country": "AR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "la-anonima",
+      "name": "La Anónima",
+      "country": "AR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "salling-group",
+      "name": "Salling Group",
+      "country": "DK",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "homeplus",
+      "name": "Homeplus",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "hellofresh",
+      "name": "HelloFresh",
+      "country": "DE",
+      "reach": "food",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "foodstuffs",
+      "name": "Foodstuffs (New World, PAK'nSAVE)",
+      "country": "NZ",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "us-water-utilities",
+      "name": "More than 100 US water utilities",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "asheville",
+      "name": "City of Asheville",
+      "country": "US",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "csg-greensboro",
+      "name": "Greensboro's water bills (CSG)",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "paintsville-utilities",
+      "name": "Paintsville Utilities",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "glens-falls",
+      "name": "Glens Falls wastewater plant",
+      "country": "US",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "hungary-irrigation",
+      "name": "An irrigation system in Hungary",
+      "country": "HU",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "west-kelowna",
+      "name": "City of West Kelowna",
+      "country": "CA",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "k-water",
+      "name": "K-water",
+      "country": "KR",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "suez",
+      "name": "SUEZ",
+      "country": "FR",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "taumata-arowai",
+      "name": "Taumata Arowai",
+      "country": "NZ",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "rand-water-eikenhof",
+      "name": "Rand Water, Eikenhof pump station",
+      "country": "ZA",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "uk-energy-organisation",
+      "name": "An unnamed British energy organisation",
+      "country": "GB",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "origin-energy",
+      "name": "Origin Energy",
+      "country": "AU",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "orlen",
+      "name": "Orlen",
+      "country": "PL",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "tauron",
+      "name": "Tauron",
+      "country": "PL",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "pse",
+      "name": "PSE (Poland's grid operator)",
+      "country": "PL",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "swiss-operators",
+      "name": "Unnamed essential-service operators in Switzerland",
+      "country": "CH",
+      "reach": "power",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "axpo",
+      "name": "Axpo",
+      "country": "CH",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "khnp",
+      "name": "Korea Hydro & Nuclear Power",
+      "country": "KR",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "endesa",
+      "name": "Endesa",
+      "country": "ES",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "kelag",
+      "name": "Kelag",
+      "country": "AT",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "totalenergies-belgium",
+      "name": "TotalEnergies Belgium",
+      "country": "BE",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "a2a",
+      "name": "A2A",
+      "country": "IT",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "tokyo-gas-network",
+      "name": "Tokyo Gas Network",
+      "country": "JP",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "kepco",
+      "name": "KEPCO",
+      "country": "KR",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "nigeria-grid",
+      "name": "Nigeria's national grid",
+      "country": "NG",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "northern-argentina-grid",
+      "name": "Northern Argentina's grid",
+      "country": "AR",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "palawan-grid",
+      "name": "Palawan's grid (PALECO)",
+      "country": "PH",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "maracaibo-grid",
+      "name": "Power supply in Maracaibo",
+      "country": "VE",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
     }
   ]
 }

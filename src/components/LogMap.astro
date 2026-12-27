@@ -1,0 +1,167 @@
+---
+// Where the daily log's reports came from: a dot for each organisation, grouped by country,
+// and below it the same organisations as a table with the days they appear on. The page supplies the heading.
+import type { FeatureCollection } from "geojson";
+import worldRaw from "../../data/geo/world.geojson?raw";
+import { log, logOrganisations, sources } from "../lib/data";
+import { dayOf, dayPath } from "../lib/log";
+import { withBase } from "../lib/format";
+import { buildLogMap, DOT, H, RING, W } from "../lib/logmap";
+
+const world = JSON.parse(worldRaw) as FeatureCollection;
+const { land, dots } = buildLogMap(world, logOrganisations, log, sources);
+// Shading: how many of the log's sources were written in the country, in four steps.
+const STEPS = [
+  { min: 1, label: "1" },
+  { min: 2, label: "2 to 4" },
+  { min: 5, label: "5 to 9" },
+  { min: 10, label: "10 or more" },
+];
+const step = (n: number) => STEPS.reduce((k, s, i) => (n >= s.min ? i + 1 : k), 0);
+const region = new Intl.DisplayNames(["en"], { type: "region" });
+const country = (code: string) => region.of(code) ?? code;
+const listed = (days: number[]) => (days.length < 2 ? `${days[0]}` : `${days.slice(0, -1).join(", ")} and ${days[days.length - 1]}`);
+const onDays = (d: (typeof dots)[number]) => {
+  const days = d.dates.map(dayOf);
+  return `In the log on day${days.length > 1 ? "s" : ""} ${listed(days)}`;
+};
+const daysShort = (d: (typeof dots)[number]) => {
+  const days = d.dates.map(dayOf);
+  return `day${days.length > 1 ? "s" : ""} ${listed(days)}`;
+};
+const REACH = { food: "food", water: "water", power: "power" };
+const groups = (["food", "water", "power"] as const).map((reach) => ({
+  reach,
+  rows: dots
+    .filter((d) => d.org.reach === reach)
+    // Longest-running first: most days in the log, then the most recent, then by name. The headers re-sort in the browser.
+    .sort((a, b) => b.dates.length - a.dates.length || b.dates[b.dates.length - 1].localeCompare(a.dates[a.dates.length - 1]) || a.org.name.localeCompare(b.org.name)),
+}));
+const LABEL = { food: "Food", water: "Water", power: "Power" };
+---
+<section class="logmap" aria-label="Map and table of the organisations in the daily log">
+  <div class="logmap-scroll">
+    <svg viewBox={`0 0 ${W} ${H}`} aria-label={`Map of ${dots.length} organisations in the daily log, by country. The table below lists them.`}>
+      <rect x="0" y="0" width={W} height={H} class="lm-sea" />
+      {land.map((s) =>
+        s.sources ? (
+          <path d={s.d} class={`lm-land s${step(s.sources)}`} data-name={country(s.id)} data-detail={`${s.sources} of the log's sources written there`} />
+        ) : (
+          <path d={s.d} class="lm-land" />
+        ),
+      )}
+      {dots.map((d) => (
+        <a
+          href={withBase(dayPath(d.dates[d.dates.length - 1]))}
+          aria-label={`${d.org.name}, ${country(d.org.country)}, ${REACH[d.org.reach]}. ${onDays(d)}.`}
+          data-name={d.org.name}
+          data-detail={`${country(d.org.country)} · ${REACH[d.org.reach]} · ${daysShort(d)}`}
+        >
+          <g transform={`translate(${d.x} ${d.y})`}>
+            <g class="lm-mark">
+              {d.org.ai_said ? <circle r={RING} class="lm-ring" /> : null}
+              <circle r={DOT} class={`lm-dot ${d.org.attack ? "attack" : "quiet"}`} />
+            </g>
+          </g>
+        </a>
+      ))}
+    </svg>
+    <div class="lm-tip" hidden></div>
+  </div>
+  <ul class="cal-key lm-key">
+    <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={DOT} class="lm-dot attack" /></svg>Cyber attack reported</li>
+    <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={DOT} class="lm-dot quiet" /></svg>Outage, no attack reported</li>
+    <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={RING} class="lm-ring" /><circle r={DOT} class="lm-dot attack" /></svg>The organisation or a government said attackers used AI</li>
+  </ul>
+  <div class="lm-steps">
+    <span>Sources written in the country</span>
+    {STEPS.map((s, i) => <span class="lm-step"><i class={`s${i + 1}`} aria-hidden="true"></i>{s.label}</span>)}
+  </div>
+  <table class="lm-table">
+    <thead>
+      <tr>
+        <th><button type="button" data-sort="name">Organisation</button></th>
+        <th><button type="button" data-sort="country">Country</button></th>
+        <th aria-sort="descending"><button type="button" data-sort="days">Days in the log</button></th>
+        <th><button type="button" data-sort="latest">Latest</button></th>
+      </tr>
+    </thead>
+    {groups.map((g) => (
+      <tbody>
+        <tr class="lm-group"><th colspan="4">{LABEL[g.reach]}</th></tr>
+        {g.rows.map((d) => (
+          <tr data-name={d.org.name} data-country={country(d.org.country)} data-count={d.dates.length} data-latest={dayOf(d.dates[d.dates.length - 1])}>
+            <td>
+              <svg class="lm-sw" viewBox="-7 -7 14 14" aria-hidden="true">
+                {d.org.ai_said ? <circle r={RING} class="lm-ring" /> : null}
+                <circle r={DOT} class={`lm-dot ${d.org.attack ? "attack" : "quiet"}`} />
+              </svg>
+              {d.org.name}
+            </td>
+            <td>{country(d.org.country)}</td>
+            <td class="lm-num">{d.dates.length}</td>
+            <td class="lm-latest"><a href={withBase(dayPath(d.dates[d.dates.length - 1]))}>Day {dayOf(d.dates[d.dates.length - 1])}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    ))}
+  </table>
+</section>
+
+<script>
+  // A label for what is under the pointer or keyboard focus: for a dot, the organisation, then its country, sector
+  // and days; for a shaded country, its name and how many of the log's sources were written there.
+  for (const box of document.querySelectorAll<HTMLElement>(".logmap-scroll")) {
+    const tip = box.querySelector<HTMLElement>(".lm-tip");
+    if (!tip) continue;
+    const show = (a: SVGElement) => {
+      const line = (tag: string, text = "") => Object.assign(document.createElement(tag), { textContent: text });
+      tip.replaceChildren(line("b", a.dataset.name), line("span", a.dataset.detail));
+      tip.hidden = false;
+      const dot = a.getBoundingClientRect();
+      const frame = box.getBoundingClientRect();
+      const x = dot.left + dot.width / 2 - frame.left + box.scrollLeft;
+      const left = Math.min(Math.max(x - tip.offsetWidth / 2, 6), box.scrollWidth - tip.offsetWidth - 6);
+      const above = dot.top - frame.top - tip.offsetHeight - 8;
+      tip.style.left = `${left}px`;
+      tip.style.top = `${above >= 4 ? above : dot.bottom - frame.top + 8}px`;
+    };
+    const hide = () => (tip.hidden = true);
+    // Dots, and the shaded countries under them.
+    const dotOf = (t: EventTarget | null) => (t instanceof Element ? t.closest<SVGElement>("svg a, svg path[data-name]") : null);
+    box.addEventListener("pointerover", (e) => { const a = dotOf(e.target); if (a) show(a); });
+    box.addEventListener("pointerout", (e) => { if (!dotOf(e.relatedTarget)) hide(); });
+    box.addEventListener("focusin", (e) => { const a = dotOf(e.target); if (a) show(a); });
+    box.addEventListener("focusout", hide);
+  }
+
+  // Sortable headers. Rows stay inside their food, water and power groups. Names and countries sort A to Z first,
+  // days sort most first and latest sorts most recent first; a second click on the same header reverses the order.
+  for (const table of document.querySelectorAll<HTMLTableElement>(".lm-table")) {
+    const text = (r: HTMLElement, k: string) => r.dataset[k] ?? "";
+    const num = (r: HTMLElement, k: string) => Number(r.dataset[k] ?? 0);
+    const byName = (a: HTMLElement, b: HTMLElement) => text(a, "name").localeCompare(text(b, "name"));
+    const orders: Record<string, { natural: "ascending" | "descending"; cmp: (a: HTMLElement, b: HTMLElement) => number }> = {
+      name: { natural: "ascending", cmp: byName },
+      country: { natural: "ascending", cmp: (a, b) => text(a, "country").localeCompare(text(b, "country")) || byName(a, b) },
+      days: { natural: "descending", cmp: (a, b) => num(b, "count") - num(a, "count") || num(b, "latest") - num(a, "latest") || byName(a, b) },
+      latest: { natural: "descending", cmp: (a, b) => num(b, "latest") - num(a, "latest") || num(b, "count") - num(a, "count") || byName(a, b) },
+    };
+    for (const button of table.querySelectorAll<HTMLButtonElement>("thead button")) {
+      button.addEventListener("click", () => {
+        const th = button.closest("th")!;
+        const order = orders[button.dataset.sort ?? ""];
+        if (!order) return;
+        const flip = order.natural === "ascending" ? "descending" : "ascending";
+        const now = th.getAttribute("aria-sort") === order.natural ? flip : order.natural;
+        for (const other of table.querySelectorAll("thead th")) other.removeAttribute("aria-sort");
+        th.setAttribute("aria-sort", now);
+        const sign = now === order.natural ? 1 : -1;
+        for (const body of table.tBodies) {
+          const rows = [...body.querySelectorAll<HTMLTableRowElement>("tr[data-name]")];
+          rows.sort((a, b) => sign * order.cmp(a, b)).forEach((r) => body.appendChild(r));
+        }
+      });
+    }
+  }
+</script>

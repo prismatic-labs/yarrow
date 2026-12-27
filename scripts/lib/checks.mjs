@@ -179,8 +179,25 @@ export function integrityProblems(d) {
     if (watch && (e.date < watch.from || e.date > last)) out.push(`log ${e.date}: outside the ${watch.days}-day window`);
     if (e.checked.slice(0, 10) !== e.date) out.push(`log ${e.date}: checked on a different day (${e.checked})`);
     for (const x of [...e.items, ...(e.also ?? [])])
-      for (const id of x.source_ids) if (!sources.has(id)) out.push(`log ${e.date}: unknown source ${id}`);
+      for (const id of x.source_ids) {
+        if (!sources.has(id)) out.push(`log ${e.date}: unknown source ${id}`);
+        else if (!sources.get(id).publisher_country) out.push(`log ${e.date}: source ${id} has no publisher_country`);
+      }
   });
+  // The log map: every organisation tagged on a line is listed once, and every listed one is tagged somewhere.
+  const orgs = new Set();
+  for (const o of d.log.organisations ?? []) {
+    if (orgs.has(o.id)) out.push(`log organisation ${o.id}: listed twice`);
+    orgs.add(o.id);
+  }
+  const tagged = new Set();
+  for (const e of d.log.entries)
+    for (const x of [...e.items, ...(e.also ?? [])])
+      for (const id of x.org_ids ?? []) {
+        tagged.add(id);
+        if (!orgs.has(id)) out.push(`log ${e.date}: unknown organisation ${id}`);
+      }
+  for (const id of orgs) if (!tagged.has(id)) out.push(`log organisation ${id}: on no line of the log`);
 
   for (const s of d.routes.steps) {
     for (const c of s.claim_ids) if (!claims.has(c)) out.push(`step ${s.id}: unknown claim ${c}`);

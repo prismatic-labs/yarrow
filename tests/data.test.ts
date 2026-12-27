@@ -149,6 +149,20 @@ describe("the checks catch what they should", () => {
     d.log.entries[0].items[0].source_ids = ["no-such-source"];
     expect(integrityProblems(d).some((p: string) => p.includes("log") && p.includes("unknown source"))).toBe(true);
   });
+  it("flags a log line that names an unknown organisation, and an organisation on no line", () => {
+    const d = fresh();
+    d.log.entries[0].items[0].org_ids = ["no-such-organisation"];
+    d.log.organisations.push({ id: "never-tagged", name: "Never tagged", country: "FR", reach: "food", attack: true, ai_said: false });
+    const problems = integrityProblems(d);
+    expect(problems.some((p: string) => p.includes("unknown organisation no-such-organisation"))).toBe(true);
+    expect(problems.some((p: string) => p.includes("never-tagged") && p.includes("on no line"))).toBe(true);
+  });
+  it("flags a source cited in the log with no publisher country", () => {
+    const d = fresh();
+    const id = d.log.entries[0].items[0].source_ids[0];
+    delete d.sources.sources.find((s: { id: string }) => s.id === id).publisher_country;
+    expect(integrityProblems(d).some((p: string) => p.includes(id) && p.includes("no publisher_country"))).toBe(true);
+  });
   it("flags log entries out of order or outside the window", () => {
     const d = fresh();
     d.log.entries.push({ ...d.log.entries[0], date: "2027-03-01", checked: "2027-03-01T09:00Z" });

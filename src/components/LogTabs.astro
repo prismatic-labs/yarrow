@@ -1,0 +1,10 @@
+---
+// The two views of the daily log, at the top of both pages: the calendar and the map.
+import { withBase } from "../lib/format";
+
+const { current } = Astro.props as { current: "calendar" | "map" };
+---
+<nav class="log-tabs" aria-label="Daily log">
+  <a href={withBase("log/")} aria-current={current === "calendar" ? "page" : undefined}>Calendar</a>
+  <a href={withBase("log/map/")} aria-current={current === "map" ? "page" : undefined}>Map</a>
+</nav>

@@ -7,6 +7,7 @@ export interface Source {
   id: string;
   title: string;
   publisher: string;
+  publisher_country?: string; // where the newsroom that wrote it is based; set for every source the daily log cites
   url: string;
   published: string | null;
   retrieved: string;
@@ -214,6 +215,7 @@ export interface LogItem {
   ai: string;
   counts: string;
   source_ids: string[];
+  org_ids?: string[];
 }
 export interface LogEntry {
   date: string;
@@ -221,7 +223,16 @@ export interface LogEntry {
   happened: boolean;
   summary: string;
   items: LogItem[];
-  also?: { text: string; source_ids: string[] }[];
+  also?: { text: string; source_ids: string[]; org_ids?: string[] }[];
+}
+// An organisation the log reports on, placed on the log map by country.
+export interface LogOrganisation {
+  id: string;
+  name: string;
+  country: string; // ISO 3166-1 alpha-2, as in data/geo/world.geojson
+  reach: "power" | "water" | "food";
+  attack: boolean; // an attack, break-in or suspected intrusion was reported
+  ai_said: boolean; // the organisation or a government agency said attackers used AI
 }
 
 // A household action, with optional links to the official page that explains how.

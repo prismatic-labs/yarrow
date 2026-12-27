@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import LogTabs from "../../components/LogTabs.astro";
 import { log } from "../../lib/data";
 import { answer, calendar, dayOf, dayPath, end, firstColumn, watch } from "../../lib/log";
 import { formatDate, withBase } from "../../lib/format";
@@ -12,7 +13,7 @@ const short = (iso: string) => {
 ---
 <Base title="Daily log · Yarrow" current="log" description="Has AI disrupted power, water or food supplies since the 60-day warning of 10 December 2026? A calendar of every check, with sources.">
   <div class="page log">
-    <span class="kicker">Daily log</span>
+    <LogTabs current="calendar" />
     <h1>Has AI disrupted our power, water or food?</h1>
     <p class="lede">
       On {formatDate(watch.from)}, Microsoft's president warned that an AI accident could disrupt water, food or power within {watch.days} days. Until {formatDate(end)}, this calendar records what each check of the news found.
@@ -49,5 +50,6 @@ const short = (iso: string) => {
     </ul>
 
     <p class="log-rule">The answer becomes yes if a credible public report shows that AI was involved in cutting water, food or power supplies to the public, anywhere in the world. <a href={withBase("method/#clock")}>How the check works</a></p>
+
   </div>
 </Base>

@@ -9,11 +9,12 @@ import logFile from "../../data/v1/log.json";
 import computeFile from "../../data/v1/derived/compute-areas.json";
 import electricityFile from "../../data/v1/derived/electricity-consumption-2024.json";
 import { applyClockOverride, watchFromLog } from "../../scripts/lib/clock.mjs";
-import type { Claim, ComputeAreas, Edge, ElectricityArea, Entity, HeadlineCheck, Impact, Incident, LogEntry, Route, Source, Step } from "./types";
+import type { Claim, ComputeAreas, Edge, ElectricityArea, Entity, HeadlineCheck, Impact, Incident, LogEntry, LogOrganisation, Route, Source, Step } from "./types";
 
 export const routes = routesFile.routes as Route[];
 export const steps = routesFile.steps as Step[];
 export const log = logFile.entries as LogEntry[];
+export const logOrganisations = (logFile as { organisations?: LogOrganisation[] }).organisations ?? [];
 // The clock takes its answer from the newest log entry. A later check can come from the build environment (GitHub repository variables), not a commit.
 const buildEnv: Record<string, string | undefined> = typeof process !== "undefined" ? process.env : {};
 export const headlineChecks = (((routesFile as { headline_checks?: unknown[] }).headline_checks ?? []) as HeadlineCheck[]).map((h) =>

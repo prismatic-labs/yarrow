@@ -39,6 +39,11 @@
           "publisher": {
             "type": "string"
           },
+          "publisher_country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "ISO 3166-1 alpha-2 code of the country where the newsroom or organisation that wrote the report is based; for a wire story carried by another site, the agency's country. Required for every source the daily log cites, for the shading on the log map."
+          },
           "url": {
             "type": "string",
             "pattern": "^https?://"
