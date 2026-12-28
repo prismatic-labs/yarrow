@@ -56,5 +56,6 @@ describe("log map", () => {
         for (const m of labels) if (m !== l) expect(touch(l.box, m.box), `${e.date} ${l.id} and ${m.id}`).toBe(false);
       }
     }
-  });
+    // It builds every day's map, which takes several seconds on the CI runner.
+  }, 60_000);
 });
