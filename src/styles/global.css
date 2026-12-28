@@ -1309,6 +1309,12 @@ a.cal-day:hover { border-color: var(--sage); }
 .lm-sw { width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; }
 .page td.lm-num { font-family: var(--mono); font-size: 0.8rem; color: var(--ivory); }
 .lm-latest a { font-size: 0.86rem; white-space: nowrap; }
+/* The map on each day's page: that day's organisations, each named.
+   The names are set in map units, so on narrow screens they are hidden and the entries below name them. */
+.daymap .logmap-scroll { margin-top: 26px; }
+.dm-lead { stroke: var(--ivory-3); stroke-width: 0.6; }
+.dm-label { font-family: var(--text); font-size: 8px; fill: var(--ivory); paint-order: stroke; stroke: #070d18; stroke-width: 2.4px; stroke-linejoin: round; pointer-events: none; }
+@media (max-width: 820px) { .dm-label, .dm-lead { display: none; } }
 .log-back { display: inline-block; margin-bottom: 26px; font-size: 0.88rem; }
 .page .log-answer { display: block; color: var(--ivory-2); }
 .page .log-answer.yes { color: var(--amber); }

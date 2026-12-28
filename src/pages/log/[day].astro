@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import DayMap from "../../components/DayMap.astro";
 import { log, sourceById } from "../../lib/data";
 import { answer, dayOf, dayPath, watch } from "../../lib/log";
 import { REACH_LABEL, formatDate, withBase } from "../../lib/format";
@@ -29,6 +30,7 @@ const label = (s: Source, all: Source[]) => (all.some((o) => o.id !== s.id && da
     <span class="log-date">Day {n} of {watch.days} · {formatDate(entry.date)}</span>
     <h1>Has AI disrupted our power, water or food? <span class={`log-answer ${entry.happened ? "yes" : ""}`}>{answer(entry)}.</span></h1>
     <p class="lede">{entry.summary}</p>
+    <DayMap entry={entry} />
     {entry.items.map((x) => (
       <section class="log-item">
         <span class="kicker">{REACH_LABEL[x.reach]}</span>

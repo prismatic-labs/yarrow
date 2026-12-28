@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { buildLogMap, datesByOrganisation, DOT, H, RING, sourcesByCountry, W } from "../src/lib/logmap";
+import { buildLogMap, datesByOrganisation, DOT, H, placeLabels, RING, sourcesByCountry, W } from "../src/lib/logmap";
 
 const world = JSON.parse(readFileSync("data/geo/world.geojson", "utf8"));
 const log = JSON.parse(readFileSync("data/v1/log.json", "utf8"));
@@ -36,5 +36,25 @@ describe("log map", () => {
     const dates = datesByOrganisation(log.entries);
     for (const [, ds] of dates) expect(ds).toEqual([...new Set(ds)].sort());
     expect(dates.get("woolworths")?.[0]).toBe("2026-12-15");
+  });
+  it("names every organisation on each day's map without any name touching a dot, another name or the edge", () => {
+    // Each day's map places only that day's organisations.
+    const touch = (a: number[], b: number[]) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+    for (const e of log.entries) {
+      const ids = new Set([...e.items, ...(e.also ?? [])].flatMap((x: any) => x.org_ids ?? []));
+      const { dots } = buildLogMap(world, log.organisations.filter((o: { id: string }) => ids.has(o.id)), log.entries, sources);
+      const today = dots.filter((d) => d.dates.includes(e.date)).map((d) => ({ id: d.org.id, text: d.org.name, x: d.x, y: d.y, r: d.org.ai_said ? RING : DOT }));
+      const labels = placeLabels(today, today);
+      expect(labels.map((l) => l.id).sort(), e.date).toEqual(today.map((d) => d.id).sort());
+      for (const l of labels) {
+        expect(l.box[0] >= 0 && l.box[1] >= 0 && l.box[2] <= W && l.box[3] <= H, `${e.date} ${l.id} inside`).toBe(true);
+        for (const d of today) {
+          const nx = Math.max(l.box[0], Math.min(d.x, l.box[2]));
+          const ny = Math.max(l.box[1], Math.min(d.y, l.box[3]));
+          expect(Math.hypot(d.x - nx, d.y - ny), `${e.date} ${l.id} clear of ${d.id}`).toBeGreaterThan(d.r);
+        }
+        for (const m of labels) if (m !== l) expect(touch(l.box, m.box), `${e.date} ${l.id} and ${m.id}`).toBe(false);
+      }
+    }
   });
 });

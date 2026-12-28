@@ -174,3 +174,97 @@ export function buildLogMap(world: FeatureCollection, orgs: LogOrganisation[], l
   const land = shapes.map((c) => ({ id: c.id, d: pathOf(c.polys), sources: written.get(c.id) ?? 0 }));
   return { land, dots };
 }
+
+// The day map, on each day's page, names that day's organisations next to their dots. The names go where they
+// touch no dot, no other name and no other name's line, as close to their dot as they can, to the right if there
+// is room; a name set further out gets a thin line back to its dot.
+export const LABEL_SIZE = 8; // font size of the names, in map units
+const LABEL_H = LABEL_SIZE * 1.2;
+// A generous width for a name set in IBM Plex Sans, so that names never touch even if the font runs wide.
+export function textWidth(s: string, size = LABEL_SIZE): number {
+  let w = 0;
+  for (const ch of s) w += /[A-Z]/.test(ch) ? 0.68 : /[ijlft'.,()]/.test(ch) ? 0.32 : /[a-z]/.test(ch) ? 0.56 : /[0-9]/.test(ch) ? 0.6 : ch === " " ? 0.28 : 0.62;
+  return w * size;
+}
+type Box = [number, number, number, number]; // left, top, right, bottom
+export interface Named { id: string; text: string; x: number; y: number; r: number }
+export interface Label { id: string; text: string; x: number; y: number; anchor: "start" | "middle" | "end"; box: Box; lead: [number, number, number, number] | null }
+const GAPS = [3, 8, 14, 22, 32, 44, 58, 74, 92];
+// Directions to try, in degrees clockwise from east, with what each costs on top of the distance.
+const DIRECTIONS: [number, number][] = [[0, 0], [180, 3], [-35, 5], [35, 5], [-145, 7], [145, 7], [-90, 9], [90, 9], [-60, 11], [60, 11], [-120, 12], [120, 12]];
+const overlaps = (a: Box, b: Box, pad: number) => a[0] < b[2] + pad && b[0] < a[2] + pad && a[1] < b[3] + pad && b[1] < a[3] + pad;
+const circleHitsBox = (c: { x: number; y: number; r: number }, b: Box, pad: number) => {
+  const nx = Math.max(b[0], Math.min(c.x, b[2]));
+  const ny = Math.max(b[1], Math.min(c.y, b[3]));
+  return Math.hypot(c.x - nx, c.y - ny) < c.r + pad;
+};
+const cross = (ax: number, ay: number, bx: number, by: number, cx: number, cy: number) => (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+const segmentsCross = (p: number[], q: number[]) =>
+  cross(p[0], p[1], p[2], p[3], q[0], q[1]) * cross(p[0], p[1], p[2], p[3], q[2], q[3]) < 0 &&
+  cross(q[0], q[1], q[2], q[3], p[0], p[1]) * cross(q[0], q[1], q[2], q[3], p[2], p[3]) < 0;
+const segmentHitsBox = (s: number[], b: Box) => {
+  if (overlaps([Math.min(s[0], s[2]), Math.min(s[1], s[3]), Math.max(s[0], s[2]), Math.max(s[1], s[3])], b, 0) === false) return false;
+  const edges = [[b[0], b[1], b[2], b[1]], [b[2], b[1], b[2], b[3]], [b[2], b[3], b[0], b[3]], [b[0], b[3], b[0], b[1]]];
+  const inside = (x: number, y: number) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
+  return inside(s[0], s[1]) || inside(s[2], s[3]) || edges.some((e) => segmentsCross(s, e));
+};
+
+function candidates(n: Named): (Label & { cost: number })[] {
+  const w = textWidth(n.text) + 2;
+  const out: (Label & { cost: number })[] = [];
+  for (const gap of GAPS)
+    for (const [deg, extra] of DIRECTIONS) {
+      const a = (deg * Math.PI) / 180;
+      const px = n.x + Math.cos(a) * (n.r + gap);
+      const py = n.y + Math.sin(a) * (n.r + gap);
+      const c = Math.cos(a);
+      const anchor = c > 0.3 ? "start" : c < -0.3 ? "end" : "middle";
+      const box: Box =
+        anchor === "start" ? [px, py - LABEL_H / 2, px + w, py + LABEL_H / 2]
+        : anchor === "end" ? [px - w, py - LABEL_H / 2, px, py + LABEL_H / 2]
+        : Math.sin(a) < 0 ? [px - w / 2, py - LABEL_H, px + w / 2, py] : [px - w / 2, py, px + w / 2, py + LABEL_H];
+      const tx = anchor === "start" ? box[0] + 1 : anchor === "end" ? box[2] - 1 : px;
+      // Any name not right next to its dot gets a line from the edge of the dot to the nearest point of the name.
+      let lead: Label["lead"] = null;
+      if (gap > 3) {
+        const ex = Math.max(box[0], Math.min(n.x, box[2]));
+        const ey = Math.max(box[1], Math.min(n.y, box[3]));
+        const d = Math.hypot(ex - n.x, ey - n.y);
+        lead = [round(n.x + ((ex - n.x) * (n.r + 1)) / d), round(n.y + ((ey - n.y) * (n.r + 1)) / d), round(ex), round(ey)];
+      }
+      out.push({ id: n.id, text: n.text, x: round(tx), y: round((box[1] + box[3]) / 2 + LABEL_SIZE * 0.35), anchor, box: box.map(round) as Box, lead, cost: gap + extra });
+    }
+  return out;
+}
+
+// Places the names one at a time, trying several orders, and keeps the arrangement with the shortest total
+// distance in which every name fits. `dots` are all the dots on the map, named or not.
+export function placeLabels(named: Named[], dots: { x: number; y: number; r: number }[]): Label[] {
+  const options = new Map(named.map((n) => [n.id, candidates(n)]));
+  const crowd = (n: Named) => named.filter((m) => Math.hypot(m.x - n.x, m.y - n.y) < 90).length;
+  const first = [...named].sort((a, b) => crowd(b) - crowd(a) || a.x - b.x);
+  const orders = [first];
+  let seed = 7;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let k = 0; k < 40; k++) orders.push([...first].map((n) => [rand(), n] as const).sort((a, b) => a[0] - b[0]).map(([, n]) => n));
+  let best: { labels: Label[]; cost: number; missing: number } | null = null;
+  for (const order of orders) {
+    const placed: (Label & { cost: number })[] = [];
+    let missing = 0;
+    for (const n of order) {
+      const fits = (c: Label) =>
+        c.box[0] >= 4 && c.box[1] >= 4 && c.box[2] <= W - 4 && c.box[3] <= H - 4 &&
+        dots.every((d) => !circleHitsBox(d, c.box, 1.5)) &&
+        placed.every((p) => !overlaps(p.box, c.box, 2) && !(c.lead && segmentHitsBox(c.lead, p.box)) && !(p.lead && segmentHitsBox(p.lead, c.box)) && !(c.lead && p.lead && segmentsCross(c.lead, p.lead)));
+      const pick = options.get(n.id)!.find(fits);
+      if (pick) placed.push(pick);
+      else {
+        missing++;
+        placed.push(options.get(n.id)![0]);
+      }
+    }
+    const cost = placed.reduce((s, p) => s + p.cost, 0);
+    if (!best || missing < best.missing || (missing === best.missing && cost < best.cost)) best = { labels: placed.map(({ cost: _, ...l }) => l), cost, missing };
+  }
+  return best?.labels ?? [];
+}

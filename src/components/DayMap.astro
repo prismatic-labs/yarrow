@@ -1,0 +1,65 @@
+---
+// One day's organisations on the world map, each named, and nothing else. The dots are placed for that day alone,
+// so each sits on its own country's land even where the full log map (log/map/) has to put some next to it.
+import { dayOf } from "../lib/log";
+import { DOT, H, RING, W, placeLabels } from "../lib/logmap";
+import { dayMap } from "../lib/logmap-model";
+import type { LogEntry } from "../lib/types";
+
+interface Props {
+  entry: LogEntry;
+}
+const { entry } = Astro.props;
+// The days shown in a dot's label stop at this day, so an older page does not report later days.
+const map = dayMap(entry.date);
+const today = map.dots
+  .filter((d) => d.dates.includes(entry.date))
+  .map((d) => ({ ...d, dates: d.dates.filter((x) => x <= entry.date) }));
+const r = (d: (typeof today)[number]) => (d.org.ai_said ? RING : DOT);
+const labels = placeLabels(
+  today.map((d) => ({ id: d.org.id, text: d.org.name, x: d.x, y: d.y, r: r(d) })),
+  today.map((d) => ({ x: d.x, y: d.y, r: r(d) })),
+);
+const region = new Intl.DisplayNames(["en"], { type: "region" });
+const country = (code: string) => region.of(code) ?? code;
+const REACH = { food: "food", water: "water", power: "power" };
+const listed = (days: number[]) => (days.length < 2 ? `${days[0]}` : `${days.slice(0, -1).join(", ")} and ${days[days.length - 1]}`);
+const daysOf = (d: (typeof today)[number]) => `day${d.dates.length > 1 ? "s" : ""} ${listed(d.dates.map(dayOf))}`;
+const has = {
+  attack: today.some((d) => d.org.attack),
+  quiet: today.some((d) => !d.org.attack),
+  ai: today.some((d) => d.org.ai_said),
+};
+---
+{today.length ? (
+  <section class="logmap daymap" aria-label="Map of the organisations in this day's entry">
+    <div class="logmap-scroll">
+      <svg viewBox={`0 0 ${W} ${H}`} aria-label={`Map of the ${today.length} organisations in this day's entry, by country, each named. The entries below describe them.`}>
+        <rect x="0" y="0" width={W} height={H} class="lm-sea" />
+        {map.land.map((s) => <path d={s.d} class="lm-land" />)}
+        {labels.map((l) => (l.lead ? <line x1={l.lead[0]} y1={l.lead[1]} x2={l.lead[2]} y2={l.lead[3]} class="dm-lead" /> : null))}
+        {today.map((d) => (
+          <a data-name={d.org.name} data-detail={`${country(d.org.country)} · ${REACH[d.org.reach]} · ${daysOf(d)}`}>
+            <g transform={`translate(${d.x} ${d.y})`}>
+              <g class="lm-mark">
+                {d.org.ai_said ? <circle r={RING} class="lm-ring" /> : null}
+                <circle r={DOT} class={`lm-dot ${d.org.attack ? "attack" : "quiet"}`} />
+              </g>
+            </g>
+          </a>
+        ))}
+        {labels.map((l) => <text x={l.x} y={l.y} text-anchor={l.anchor} class="dm-label" aria-hidden="true">{l.text}</text>)}
+      </svg>
+      <div class="lm-tip" hidden></div>
+    </div>
+    <ul class="cal-key lm-key">
+      {has.attack ? <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={DOT} class="lm-dot attack" /></svg>Cyber attack reported</li> : null}
+      {has.quiet ? <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={DOT} class="lm-dot quiet" /></svg>Outage, no attack reported</li> : null}
+      {has.ai ? <li><svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r={RING} class="lm-ring" /><circle r={DOT} class="lm-dot attack" /></svg>The organisation or a government said attackers used AI</li> : null}
+    </ul>
+  </section>
+) : null}
+
+<script>
+  import "../scripts/map-tip";
+</script>
