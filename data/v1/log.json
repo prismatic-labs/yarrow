@@ -2,6 +2,138 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2026-12-28",
+      "checked": "2026-12-28T11:11Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Japan, Aeon Retail said its online supermarket, which delivers groceries in four regions, was hit by unauthorised access and has been stopped since 26 December. The South Korean snack maker Orion said attackers broke into a portal it uses with its suppliers and viewed 2,440 records of personal information. Parts of Sekondi-Takoradi in Ghana had no water on Christmas night after a cable fault at a substation stopped the two treatment plants that supply the city, with no attack reported. Tohoku Electric Power Network, which runs the electricity grid in north-eastern Japan, said up to 6 million customer records may have leaked from the server of a contractor, and that no leak had been confirmed.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Aeon's online supermarket in Japan is stopped after unauthorised access",
+          "what": "On 28 December, Aeon Retail, which runs Aeon supermarkets in Japan, said its online supermarket, Aeon Net Super, had been hit by unauthorised access, Kyodo News reported. The company said it detected a system fault on the morning of 26 December and stopped the site to investigate. The service delivers groceries in the Kanto, Chubu, Kinki and Chugoku-Shikoku regions, and customers can cancel orders or change delivery dates at stores. In its own notice, the company said a third party's unauthorised access had been confirmed, that the site holds no credit card information, that the extent of the damage is under investigation, and that it will give a date for reopening once it has confirmed the system is safe and restored. None of the reports says whether the shops themselves were affected.",
+          "ai": "None reported. None of the reports mentions AI.",
+          "counts": "No. Online orders are stopped, but no report describes shortages in the shops, and no AI is reported.",
+          "source_ids": [
+            "aeon-notice-2026",
+            "kyodo-aeon-2026"
+          ],
+          "org_ids": [
+            "aeon-retail"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "The South Korean snack maker Orion says attackers viewed 2,440 records on a portal it uses with its suppliers",
+          "what": "On 27 December, Orion, a South Korean maker of snacks and confectionery, said attackers had broken into its supplier portal, which it uses for new deals and tenders, and some of its internal systems on 23 and 24 December, the Korea Economic Daily reported. 2,440 records of personal information in attachments and posts on the portal were viewed without permission, including names, dates of birth, mobile phone numbers, email addresses, addresses and resident registration numbers of people at its suppliers. The reports also mention 65 contact details of Orion's own staff. Orion said it isolated the server, took back cloud access rights that had been stolen, told the people affected and reported the incident to the authorities. Neither report mentions any effect on production or deliveries.",
+          "ai": "None reported. The reports do not mention AI.",
+          "counts": "No. The attack reached personal information, no report describes any effect on Orion's products reaching shops, and no AI is reported.",
+          "source_ids": [
+            "hankyung-orion-2026",
+            "fnnews-orion-2026"
+          ],
+          "org_ids": [
+            "orion"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "A cable fault stops the two water treatment plants that supply Sekondi-Takoradi in Ghana",
+          "what": "Parts of Sekondi-Takoradi, a city in Ghana's Western Region, had no water on Christmas night, 3News reported on 26 December. Ghana Water Limited said a major cable fault at the Inchaban substation of the Electricity Company of Ghana (ECG) had left its Daboase and Inchaban treatment plants with unstable power, \"making it impossible for our plants and equipment to operate effectively and maintain normal water production\", Citi Newsroom reported. Stanley Martey, Ghana Water's spokesperson, told TV3 that the company had no problem with its own equipment: \"The challenge is ECG.\" He said that once the power is stable, treatment and pumping take six to eight hours, and homes wait longer while the pipes refill. Neither report gives the number of people affected or a time for the water to return.",
+          "ai": "None reported. The reports give a cable fault as the cause, describe no attack and do not mention AI.",
+          "counts": "No. Water was cut, but the reports give a cable fault as the cause, with no attack and no AI.",
+          "source_ids": [
+            "3news-ghana-water-2026",
+            "citinewsroom-ghana-water-2026"
+          ],
+          "org_ids": [
+            "ghana-water-sekondi-takoradi"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Tohoku Electric Power Network says up to 6 million customer records may have leaked from a contractor's server",
+          "what": "On 23 December, Tohoku Electric Power Network, which runs the electricity grid in north-eastern Japan, said suspicious communication that looked like unauthorised access had been found on 20 December on some servers of the Tohoku Electrical Safety Inspection Association, a foundation it pays to check homes for electrical leakage. The association cut its connection to the internet. Customer numbers, names and addresses that the company had given the association for this work, up to 6 million records, may have leaked, and the company said no leak had been confirmed so far. The association said about 50,000 records of its own business customers, some with bank account numbers, may also have leaked, and that some of its services were stopped until their safety is confirmed. Both have reported the incident to Japan's Personal Information Protection Commission. Earlier checks missed this; it is in today's log because it was found today.",
+          "ai": "None reported. The notices do not mention AI.",
+          "counts": "No. The notices describe possible leaks of customer information, not any effect on the electricity supply, and no AI is reported.",
+          "source_ids": [
+            "tohoku-nw-notice-2026",
+            "t-hoan-notice-2026"
+          ],
+          "org_ids": [
+            "tohoku-electric-power-network"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "A truck hit a transmission tower on the Badagry Expressway in Lagos, Nigeria, at about 4.16am on 25 December, bringing down two towers and cutting bulk power to the Ojo, Amuwo and Apapa Road areas. The Transmission Company of Nigeria said power to the Ojo substation was restored through another line at 9.40am on 26 December. The reports used here do not mention an attack or AI.",
+          "source_ids": [
+            "nairametrics-tcn-lagos-2026",
+            "firstdaily-tcn-lagos-2026"
+          ],
+          "org_ids": [
+            "nigeria-grid"
+          ]
+        },
+        {
+          "text": "Nestlé, the Swiss food company, confirmed on 10 December that attackers had accessed some company data, including information on employees and certain consumer and partner data, and said its business operations were not affected, AFP reported. Two groups claimed the attack. Emperador said on 6 December that it had stolen about 360,000 files and demanded 80 million dollars, with a countdown that monitoring sites said could end around 26 December. Have I Been Pwned, a service that tells people when their details appear in a breach, says the other group, The Cabal, published a copy of Nestlé's Microsoft Entra ID directory (its list of user accounts) with almost 1 million employee and external guest accounts, including names, email addresses, job titles and phone numbers, and it added these to its service on 20 December. Nestlé did not mention AI. Earlier checks missed this.",
+          "source_ids": [
+            "afp-nestle-probe-2026",
+            "afp-nestle-confirm-2026",
+            "hibp-nestle-2026"
+          ],
+          "org_ids": [
+            "nestle"
+          ]
+        },
+        {
+          "text": "On 20 December, Carrefour Belgium said personal data of members of its Bonus Card loyalty programme, such as names, addresses, dates of birth, phone numbers and email addresses, may have been copied without permission, and that bank and payment details, passwords and Bonus points were not affected, Belga reported. It did not mention AI. Earlier checks missed this.",
+          "source_ids": [
+            "lalibre-carrefour-2026"
+          ],
+          "org_ids": [
+            "carrefour-belgium"
+          ]
+        },
+        {
+          "text": "Shree Renuka Sugars, an Indian sugar company, told the stock exchanges that it was hit by a ransomware attack on 21 December, and said it was assessing and containing it. It has not said how the attack affected its operations. The report used here does not mention AI in the attack. Earlier checks missed this.",
+          "source_ids": [
+            "chinimandi-renuka-2026"
+          ],
+          "org_ids": [
+            "shree-renuka-sugars"
+          ]
+        },
+        {
+          "text": "À Punt reported on 24 December that Som Energia, a Spanish electricity co-operative, had told its customers it was hit by a cyber attack that exposed names, email addresses, tax identification numbers, member numbers, postcodes and contract types, and that the breach had been resolved. The report does not mention AI or any effect on the electricity supply. Earlier checks missed this.",
+          "source_ids": [
+            "apunt-somenergia-2026"
+          ],
+          "org_ids": [
+            "som-energia"
+          ]
+        },
+        {
+          "text": "The council of Oberentfelden, a municipality in the Swiss canton of Aargau, said on 24 December that customer and address data of its utility, Technische Betriebe Oberentfelden, had been copied in a cyber attack on an outside software provider on 21 December. It said the utility's own systems were not attacked, and did not name the provider. The report does not mention AI or any effect on supply. Earlier checks missed this.",
+          "source_ids": [
+            "aarau24-oberentfelden-2026"
+          ],
+          "org_ids": [
+            "tbo-oberentfelden"
+          ]
+        },
+        {
+          "text": "Sala-Heby Energi, a Swedish electricity and district heating company, says on its website that customers' personal identity numbers, customer numbers and installation numbers may have been exposed in a breach at a subcontractor of the supplier of its app, and that there are no known signs the data has been misused. The notice is undated and does not mention AI or any effect on supply.",
+          "source_ids": [
+            "sheab-notice-2026"
+          ],
+          "org_ids": [
+            "sala-heby-energi"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "checked": "2026-12-27T20:10Z",
       "happened": false,
@@ -1260,6 +1392,46 @@
       "ai_said": false
     },
     {
+      "id": "aeon-retail",
+      "name": "Aeon Retail (Aeon Net Super)",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "orion",
+      "name": "Orion (snacks)",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "nestle",
+      "name": "Nestlé",
+      "country": "CH",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "carrefour-belgium",
+      "name": "Carrefour Belgium",
+      "country": "BE",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "shree-renuka-sugars",
+      "name": "Shree Renuka Sugars",
+      "country": "IN",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
       "id": "us-water-utilities",
       "name": "More than 100 US water utilities",
       "country": "US",
@@ -1353,6 +1525,14 @@
       "country": "NA",
       "reach": "water",
       "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "ghana-water-sekondi-takoradi",
+      "name": "Ghana Water (Sekondi-Takoradi)",
+      "country": "GH",
+      "reach": "water",
+      "attack": false,
       "ai_said": false
     },
     {
@@ -1535,6 +1715,38 @@
       "id": "bescom",
       "name": "BESCOM (Bangalore Electricity Supply Company)",
       "country": "IN",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "tohoku-electric-power-network",
+      "name": "Tohoku Electric Power Network",
+      "country": "JP",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "som-energia",
+      "name": "Som Energia",
+      "country": "ES",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "tbo-oberentfelden",
+      "name": "Technische Betriebe Oberentfelden",
+      "country": "CH",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "sala-heby-energi",
+      "name": "Sala-Heby Energi",
+      "country": "SE",
       "reach": "power",
       "attack": true,
       "ai_said": false
