@@ -5,8 +5,9 @@
 //
 // Inputs, checked against data/raw/MANIFEST.json:
 //   ne_110m_admin_0_countries.geojson  every country at 1:110m
-//   ne_50m_admin_0_countries.geojson   used for Hong Kong, which 1:110m does not separate, and for the
-//                                      UK and Ireland, which the locator shows close up
+//   ne_50m_admin_0_countries.geojson   used for Hong Kong, which 1:110m does not separate, Singapore,
+//                                      which 1:110m leaves out, and the UK and Ireland, which the
+//                                      locator shows close up
 //
 //   ne_10m_airports.geojson            airports; those inside the UK outline become uk-airports.geojson
 //
@@ -24,8 +25,9 @@ const RAW_DIR = path.join(ROOT, "data", "raw");
 const OUT = path.join(ROOT, "data", "geo", "world.geojson");
 const OUT_AIRPORTS = path.join(ROOT, "data", "geo", "uk-airports.geojson");
 const DECIMALS = 2;
-// Taken from 1:50m instead: Hong Kong, which 1:110m merges into China, and the UK and Ireland, shown close up.
-const FROM_50M = ["GB", "HK", "IE"];
+// Taken from 1:50m instead: Hong Kong, which 1:110m merges into China, Singapore, which 1:110m leaves out
+// (the daily log cites sources written there), and the UK and Ireland, shown close up.
+const FROM_50M = ["GB", "HK", "IE", "SG"];
 
 function readRaw(file) {
   const manifest = JSON.parse(fs.readFileSync(path.join(RAW_DIR, "MANIFEST.json"), "utf8"));
