@@ -2,6 +2,127 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2026-12-29",
+      "checked": "2026-12-29T15:00Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Mexico, the supermarket chain H-E-B paused its online shopping apps and websites after finding unauthorised access to some online orders on 24 December, and said its stores are operating normally. In South Korea, an attacker broke into the server of a company that runs call-centre callbacks for several food makers, and about 24,000 customer phone numbers leaked, including those of Dongwon F&B and Ottogi customers. In Japan, Fukushima City said the names and addresses of its water users may have leaked from a contractor it pays to assess the risk of leaks in its pipes. In California, a problem at a substation cut power to about 22,000 customers of PG&E, the main electricity and gas company in northern and central California, mostly in West Oakland, with no attack reported.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "H-E-B pauses online shopping in Mexico after unauthorised access to some orders",
+          "what": "On 27 December, H-E-B México said that on 24 December it had identified unauthorised access to some orders on its online shopping platform, and that it had paused its apps and websites as a precaution, including those for its Mi Tienda del Ahorro stores. The data involved is the name, email address, phone number, delivery address and order history of some customers, and the company said payment details and login data were not affected. It said its H-E-B and Mi Tienda del Ahorro stores are operating normally, that it is investigating with outside specialists, and that it will bring the apps and websites back in stages, without giving a date. Xataka México reported on 28 December that the company had not said how many customers were affected.",
+          "ai": "None reported. The company's statement and the report do not mention AI.",
+          "counts": "No. Online shopping is paused, but the stores are open, no report describes shortages, and no AI is reported.",
+          "source_ids": [
+            "heb-mexico-statement-2026",
+            "xataka-heb-2026"
+          ],
+          "org_ids": [
+            "heb-mexico"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Customer phone numbers of South Korean food makers leak after their call-centre provider is hacked",
+          "what": "On 28 December, Dongwon F&B, a South Korean food company, said an outside attacker had broken into a server of MatrixCloud, which runs its call-centre callback service, at about 11.36am on 25 December, and that 5,168 customer phone numbers had leaked together with call dates and call identification numbers, Mydaily reported. The company said names, addresses, what was said on calls and call recordings had not leaked. On 29 December, Ottogi and Ottogi Ramyon said 1,621 records of their customers had leaked in the same attack, ZDNet Korea reported. The same day, Financial News reported that MatrixCloud said about 24,000 phone numbers had leaked from 10 client companies, which also include Paldo, Maeil Holdings and Samyang. MatrixCloud said it had closed the way in and reported the incident to the Korea Internet and Security Agency. None of the reports mentions any effect on food production or deliveries.",
+          "ai": "None reported. The reports do not mention AI.",
+          "counts": "No. The attack reached customers' phone numbers, no report describes any effect on food reaching shops, and no AI is reported.",
+          "source_ids": [
+            "mydaily-dongwon-2026",
+            "zdnet-ottogi-2026",
+            "fnnews-matrixcloud-2026"
+          ],
+          "org_ids": [
+            "dongwon-fb",
+            "ottogi"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "Fukushima City says its water users' names and addresses may have leaked from a contractor",
+          "what": "On 28 December, Fukushima City in Japan said that the names and addresses of its water users as of 1 April 2025, up to 128,758 entries, may have leaked from Tenchijin, a Tokyo company the city pays to assess the risk of leaks in its water pipes using satellite images. The city said Tenchijin had detected abnormal access to its cloud storage on 9 December, that the data could be viewed from 9 to 11 December, and that Tenchijin told the city on 25 December. The names of 216 people at repair contractors and 81 city staff may also have leaked, making up to 129,055 entries in all, and bank details for paying water bills were not included. Tenchijin said the break-in started at a server managed by one of its own contractors, that the data it holds for the same service from other local governments and customers includes names, addresses and phone numbers, and that it has not confirmed that anyone took the data but cannot rule it out, because some detailed access logs were not recorded.",
+          "ai": "None reported in the break-in. Tenchijin's website says it uses satellite data and AI to help solve problems in water and sewer systems, but none of the notices says AI was used in the attack.",
+          "counts": "No. The notices describe possible leaks of personal information, not any effect on the water supply, and no AI is reported in the attack.",
+          "source_ids": [
+            "fukushima-city-water-notice-2026",
+            "tenchijin-notice-2026",
+            "tenchijin-notice-2-2026",
+            "kyodo-fukushima-water-2026",
+            "tenchijin-home-2026"
+          ],
+          "org_ids": [
+            "fukushima-city-water"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "At 11.17am on 28 December, power went out in parts of West Oakland and Alameda, California, when a substation in West Oakland run by PG&E (Pacific Gas and Electric), the main electricity and gas company in northern and central California, went down, the Alameda Post reported. It cited the San Francisco Chronicle as saying about 22,000 PG&E customers were affected, mostly in West Oakland. Alameda Municipal Power, the city's own electricity utility, said about 1,500 of its customers on the west end of the island lost power, and the City of Alameda said power was back for all of them at 12.40pm, after the utility switched to a feed from its other substation. Alameda Municipal Power said it did not know the cause of the problem at PG&E's substation. The report does not mention an attack or AI.",
+          "source_ids": [
+            "alamedapost-pge-2026"
+          ],
+          "org_ids": [
+            "pge-west-oakland"
+          ]
+        },
+        {
+          "text": "On 28 December, Co-op Sapporo, a consumer co-operative in Hokkaido, Japan, said part of an internal management system had been accessed without authorisation, and that personal information of 6 members and of 5,967 users at 93 primary and junior high schools, kindergartens and other places where it supplies school lunches may have leaked, the Hokkaido Shimbun reported. The part of the report that could be read does not mention AI or any effect on the lunches.",
+          "source_ids": [
+            "hokkaido-np-coop-sapporo-2026"
+          ],
+          "org_ids": [
+            "coop-sapporo"
+          ]
+        },
+        {
+          "text": "Aeon Net Super, Aeon Retail's online supermarket in Japan, was still stopped on the morning of 29 December, with no date for reopening, GameBusiness.jp reported. Impress Watch reported that orders confirmed before the site was stopped, including reserved items, are being delivered as planned.",
+          "source_ids": [
+            "gamebusiness-aeon-2026",
+            "impress-aeon-2026"
+          ],
+          "org_ids": [
+            "aeon-retail"
+          ]
+        },
+        {
+          "text": "A2A's website and MyA2A app in Italy were still closed at the time of this check, with the same notice on a2a.it saying that access had been closed as a precaution after an attempted cyber attack.",
+          "source_ids": [
+            "a2a-notice-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        },
+        {
+          "text": "On 27 December, the Singapore Police Force and the Cyber Security Agency of Singapore said they had established that the recent data breaches against organisations in Singapore involved AI tools, and that their investigations found the cybercriminals had used tools of this kind, particularly ARTEX. They said the tools are believed to have been used by people based overseas, and that the police have asked foreign law enforcement for help. The statement does not name the organisations that were breached. On day 7, Jill Slay, a cyber security expert at Adelaide University, said that as she understands it, criminals used ARTEX, an open-source AI tool made for security testing, to hack Woolworths, and the report of her remarks did not say which of Woolworths' two attacks she meant. Earlier checks missed this.",
+          "source_ids": [
+            "spf-csa-artex-2026",
+            "straitstimes-artex-2026"
+          ]
+        },
+        {
+          "text": "On 17 December, SIG, the public utility that supplies water and electricity in the canton of Geneva in Switzerland, said data of its private customers had been stolen through an online service on 16 December, mainly customer and contract numbers, postal and email addresses, names and phone numbers, and that no bank details or passwords were taken. It disabled the online form concerned. 20 Minutes reported that 13,130 of SIG's 225,000 customers were affected. Neither mentions AI or any effect on supply. Earlier checks missed this.",
+          "source_ids": [
+            "sig-notice-2026",
+            "20min-sig-2026"
+          ],
+          "org_ids": [
+            "sig-geneva"
+          ]
+        },
+        {
+          "text": "On 28 December, the US bombed a military facility and naval shipyard in the port of Havana, Cuba, which President Trump said were used for building and testing attack drones, CBS News reported. Cuba's president, Miguel Díaz-Canel, rejected the allegations, The Nation (Thailand) reported. Cuba's electricity, water and food supplies were already being cut before the strike. On 15 December, Pablo Ruiz Hiebra, the UN Resident Coordinator in Cuba, said that on 29 January US sanctions restricted fuel supplies to Cuba, triggering an energy emergency, that prolonged power outages disrupted transport, water, healthcare and food distribution, and that more than 2.3 million people face water service interruptions lasting over two weeks. He said Cuba's needs in health, water and food security predate 2026 but have grown sharply since the sanctions. Valerio Granello of the charity CARE told ABC News that 95% of Cuba's population relies on electricity to pump water. None of these reports mentions AI or a cyber attack. Earlier checks did not record Cuba's continuing cuts; Cuba is in today's log because of the strike.",
+          "source_ids": [
+            "cbs-cuba-strike-2026",
+            "nation-cuba-2026",
+            "un-cuba-briefing-2026",
+            "un-news-cuba-2026",
+            "abc-cuba-humanitarian-2026"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "checked": "2026-12-28T11:11Z",
       "happened": false,
@@ -1749,6 +1870,62 @@
       "country": "SE",
       "reach": "power",
       "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "heb-mexico",
+      "name": "H-E-B México",
+      "country": "MX",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "dongwon-fb",
+      "name": "Dongwon F&B",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "ottogi",
+      "name": "Ottogi",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "coop-sapporo",
+      "name": "Co-op Sapporo",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "fukushima-city-water",
+      "name": "Fukushima City's water service",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "sig-geneva",
+      "name": "SIG (Services Industriels de Genève)",
+      "country": "CH",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "pge-west-oakland",
+      "name": "PG&E in West Oakland",
+      "country": "US",
+      "reach": "power",
+      "attack": false,
       "ai_said": false
     }
   ]
