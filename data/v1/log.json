@@ -2,6 +2,144 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2026-12-30",
+      "checked": "2026-12-30T11:20Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. A Russian missile and drone attack on Ukraine overnight and on the morning of 30 December led to emergency power cuts in Kyiv and nine regions, and disrupted water supply in Kyiv and two regions, with no mention of AI or a cyber attack. In France, the supermarket chain Monoprix told members of its loyalty programme that their personal information had been accessed. The cities of Shizuoka and Fukuoka in Japan said data from their water services may also have leaked from Tenchijin, the contractor behind Fukushima City's possible leak. A leaking water main interrupted supply in cities west of São Paulo in Brazil, with no attack reported.",
+      "items": [
+        {
+          "reach": "power",
+          "title": "A Russian missile and drone attack leads to emergency power cuts in Kyiv and nine regions of Ukraine",
+          "what": "Between 6pm on 29 December and 11.30am on 30 December, Russia launched 15 ballistic missiles, 40 cruise missiles and 350 attack drones at Ukraine, Ukraine's Air Force said. President Volodymyr Zelensky said the main targets were energy facilities and heating and water supply networks. On the morning of 30 December, Ukrenergo, which runs Ukraine's national grid, said emergency power cuts were in effect in Kyiv and in the Kyiv, Mykolaiv, Odesa, Kirovohrad, Zaporizhzhia, Dnipropetrovsk, Kharkiv, Poltava and Sumy regions, and that critical infrastructure was being reconnected first. Zelensky said more than 420,000 households were without power, and that water supply was disrupted in the Dnipropetrovsk and Donetsk regions and in Kyiv. Oleksandr Vilkul, head of Kryvyi Rih's defence council, said the city was entirely without power, and NBC News reported that officials said all the miners trapped underground there had been freed by early 30 December. Ukraine's Ministry of Energy said nuclear power plants had been forced to reduce their output. Russia's Defence Ministry said it had struck two substations, in Kyiv and in the Lviv region, which it said supplied Ukraine's military industry, Meduza reported. Earlier checks did not record Russia's attacks on Ukraine's grid.",
+          "ai": "None reported. The reports describe missiles and drones, and none mentions AI or a cyber attack.",
+          "counts": "No. It is a large cut to power and water supplies, but it was caused by missiles and drones, and no report shows AI involved.",
+          "source_ids": [
+            "ukrinform-ukrenergo-outages-2026",
+            "ukrinform-zelensky-attack-2026",
+            "ukrinform-air-force-2026",
+            "ukrinform-nuclear-2026",
+            "meduza-ukraine-attack-2026",
+            "nbc-ukraine-miners-2026"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Monoprix tells loyalty programme members that their personal information was accessed",
+          "what": "Monoprix, a French supermarket chain, has emailed members of its loyalty programme to say that a computer security incident led to unauthorised access to their personal information and its possible extraction, the French site Cyberattaque.org reported on 29 December. The information includes first and last names, email and postal addresses, phone numbers, dates of birth and some loyalty account data. The company said no bank details or passwords were involved, that the incident is now under control, and that it has told the CNIL, France's data protection authority, KultureGeek reported. Neither report says when the break-in happened, or describes any effect on stores or deliveries.",
+          "ai": "None reported. The reports of Monoprix's email do not mention AI.",
+          "counts": "No. It was a data breach, no report describes any effect on food reaching shoppers, and no AI is reported.",
+          "source_ids": [
+            "cyberattaque-monoprix-2026",
+            "kulturegeek-monoprix-2026"
+          ],
+          "org_ids": [
+            "monoprix"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "Shizuoka and Fukuoka say data from their water services may also have leaked from Tenchijin",
+          "what": "On 28 December, the same day as Fukushima City, the cities of Shizuoka and Fukuoka in Japan said data they had given Tenchijin, the Tokyo company that assesses the risk of leaks in their water pipes, may have been viewed by a third party after the break-in at Tenchijin's cloud storage reported on day 19. Shizuoka said Tenchijin detected abnormal access on 9 December and told the city's water section on 24 December, and that the data could be viewed from 9 to 11 December. It includes the locations of 7,717 past leaks, from the city's repair records for 2019 to 2025, with 1,094 surnames of people living nearby, and, from a joint research project on the city's sewers, 12,590 records of factories and shops that could discharge oil or chemicals and 563 repair records with the names and phone numbers of people who reported problems. The city's press release explains, with a made-up example, how surnames came to be in the leak records: a repair recorded as being outside a named resident's house, at a street address, was stored as map coordinates with the resident's surname only. Fukuoka said its data is the locations of 8,515 leak repairs, given as place names and lot numbers, with no names or phone numbers, and that Tenchijin told the city on 24 December. Both cities said no one has been confirmed to have taken the data. Shizuoka asked residents not to give personal details to suspicious callers or visitors who bring up water leaks or sewer problems. Tenchijin's notice of 28 December says it is contacting each customer concerned, without saying how many local governments are involved. The day 19 check found only Fukushima City's notice.",
+          "ai": "None reported in the break-in. Shizuoka's press release says Tenchijin's leak survey uses AI to analyse satellite images, data on the pipes such as their material and the year they were laid, and past repair records, but none of the notices says AI was used in the attack.",
+          "counts": "No. The notices describe possible leaks of data, not any effect on the water supply, and no AI is reported in the attack.",
+          "source_ids": [
+            "shizuoka-city-water-notice-2026",
+            "shizuoka-city-water-release-2026",
+            "fukuoka-city-water-notice-2026",
+            "tenchijin-notice-2-2026",
+            "tenchijin-home-2026"
+          ],
+          "org_ids": [
+            "shizuoka-city-water",
+            "fukuoka-city-water"
+          ]
+        },
+        {
+          "reach": "water",
+          "title": "A leaking water main interrupts supply in cities west of São Paulo",
+          "what": "On 29 December, Sabesp, the water and sewage company of São Paulo state in Brazil, said a leak in a large water main in its São Lourenço system could affect the water supply in Jandira and Itapevi, and in parts of Cotia, Barueri, Santana de Parnaíba and Pirapora do Bom Jesus, Jornal Cotia Agora reported. Diário de São Paulo reported that the leak had temporarily interrupted supply in these cities, that Sabesp had not said what caused it or when the repair would be finished, and that it asked residents to use stored water carefully.",
+          "ai": "None reported. The reports do not mention an attack or AI.",
+          "counts": "No. Water supply was interrupted, but the cause given is a leaking main, and no attack or AI is reported.",
+          "source_ids": [
+            "spdiario-sabesp-2026",
+            "cotiaagora-sabesp-2026"
+          ],
+          "org_ids": [
+            "sabesp"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "In Paraná, Brazil, a broken water main between Curitiba and Fazenda Rio Grande left residents facing a water shortage until the morning of 31 December, when supply is expected to return gradually, Tribuna do Paraná reported on 29 December. Crews from Sanepar, the state's water company, had been working on it since the early afternoon of 29 December, and tankers were to supply hospitals and health centres. The report gives no cause and does not mention an attack or AI.",
+          "source_ids": [
+            "tribunapr-sanepar-2026"
+          ],
+          "org_ids": [
+            "sanepar"
+          ]
+        },
+        {
+          "text": "On 28 December, a nor'easter with strong winds and heavy rain cut power to more than 160,000 customers in Massachusetts, GBH News reported. National Grid named the Merrimack Valley and the North Shore as the regions hit, and more than 70,000 customers had power back by the morning of 29 December. National Grid said some outages could last more than a day, and the report says fallen trees made it hard to reach the damage. It does not mention an attack or AI. Earlier checks missed this.",
+          "source_ids": [
+            "gbh-noreaster-2026"
+          ],
+          "org_ids": [
+            "national-grid-massachusetts"
+          ]
+        },
+        {
+          "text": "On 29 December, Repsol, the Spanish energy company, confirmed to the Portuguese news agency Lusa that the names, phone numbers, email addresses and tax numbers of its electricity and gas customers and potential customers in Portugal had been exposed on 7 December, on an outside platform run by a service provider. It said no bank details were found among the data affected and that the people affected have been told. The report does not mention AI or any effect on supply.",
+          "source_ids": [
+            "observador-repsol-2026"
+          ],
+          "org_ids": [
+            "repsol-portugal"
+          ]
+        },
+        {
+          "text": "Dunnes Stores, an Irish retailer that also sells groceries, warned customers who paid by card on its fashion and home website between 4.15am on 21 December and 2pm on 22 December that their card details, phone numbers, email addresses and order values may have been copied, after a supplier reported unauthorised activity on the checkout page, RTÉ and The Irish Times reported on 29 December. Both say the grocery website was not affected. Neither mentions AI.",
+          "source_ids": [
+            "rte-dunnes-2026",
+            "irishtimes-dunnes-2026"
+          ],
+          "org_ids": [
+            "dunnes-stores"
+          ]
+        },
+        {
+          "text": "More food makers have given figures for the attack on MatrixCloud, the South Korean company that runs their call-centre callbacks, reported on day 19. On 29 December, Asia Economy reported that 1,711 records of Maeil Dairies customers and 225 of Paldo customers had leaked, and that Samyang was still assessing its figure. Yonhap reported that APR, a cosmetics company, said its brands were also involved and that it was still checking whether customer data had leaked. Yonhap also reported that MatrixCloud's service includes AI features such as real-time speech recognition, but none of the reports says AI was used in the attack, or describes any effect on food production or deliveries.",
+          "source_ids": [
+            "asiae-matrixcloud-2026",
+            "yonhap-matrixcloud-2026"
+          ],
+          "org_ids": [
+            "maeil-dairies",
+            "paldo"
+          ]
+        },
+        {
+          "text": "On 30 December, Foodstuffs said that the websites, online shopping and weekly mailers of New World and PAK'nSAVE in New Zealand were still unavailable, six days after an attempted cyber attack, that its stores remain open and trading normally, and that it still has no indication or evidence that customer data has been accessed. On 29 December, a Foodstuffs spokesperson told 1News that engineers were still establishing whether anything had been taken in the apparent attempt to reach some customer invoices. Foodstuffs has not mentioned AI.",
+          "source_ids": [
+            "foodstuffs-update-2026",
+            "1news-foodstuffs-offline-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
+          ]
+        },
+        {
+          "text": "A2A's website and MyA2A app in Italy were still closed at the time of this check, with the same notice on a2a.it saying that access had been closed as a precaution after an attempted cyber attack.",
+          "source_ids": [
+            "a2a-notice-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "checked": "2026-12-29T15:00Z",
       "happened": false,
@@ -1926,6 +2064,86 @@
       "country": "US",
       "reach": "power",
       "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "monoprix",
+      "name": "Monoprix",
+      "country": "FR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "shizuoka-city-water",
+      "name": "Shizuoka City's water service",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "fukuoka-city-water",
+      "name": "Fukuoka City Water Bureau",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "sabesp",
+      "name": "Sabesp",
+      "country": "BR",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "sanepar",
+      "name": "Sanepar",
+      "country": "BR",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "national-grid-massachusetts",
+      "name": "National Grid in Massachusetts",
+      "country": "US",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "repsol-portugal",
+      "name": "Repsol in Portugal",
+      "country": "PT",
+      "reach": "power",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "dunnes-stores",
+      "name": "Dunnes Stores",
+      "country": "IE",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "maeil-dairies",
+      "name": "Maeil Dairies",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "paldo",
+      "name": "Paldo",
+      "country": "KR",
+      "reach": "food",
+      "attack": true,
       "ai_said": false
     }
   ]
