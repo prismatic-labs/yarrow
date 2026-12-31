@@ -2,6 +2,174 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2026-12-31",
+      "checked": "2026-12-31T19:40Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Kentucky and Tennessee, United Systems & Software, a company that sells billing software to utilities, and the Water Authority of Dickson County said the cyber attacks that have disrupted some ways of paying water bills since 23 December appeared to involve, or were believed to be powered by, AI. No report says the water supply was affected, and some utilities have suspended disconnections. Caselle, another company that makes billing software for towns and utility districts, took its online services offline on 25 December after unauthorised access, with no mention of AI. Woolworths said its cyber attacks cut its sales by about A$1 billion between 8 and 30 December. Russia's attack on 30 December left power cuts across much of Ukraine, and on the evening of 31 December, during a New Year ceasefire, Kyiv and four regions had emergency power cuts.",
+      "items": [
+        {
+          "reach": "water",
+          "title": "A billing company and a water utility say AI appeared to be involved in attacks that disrupted some ways of paying water bills in Kentucky and Tennessee",
+          "what": "United Systems & Software, a company in Benton, Kentucky, that sells billing and payment software to utilities, confirmed that cyber incidents had disrupted utility payments in Kentucky, DysruptionHub, a US site that reports on cyber incidents, reported on 30 December. Water providers in western Kentucky reported that from 23 December customers could not pay online, by card or through automated phone lines, and had to pay by bank draft or in person. DysruptionHub linked one of them, the Caldwell County Water District, to United Systems through its procurement records; the company does not name its customers. The Hopkinsville Water Environment Authority waived late penalties and postponed disconnections that had been scheduled for 28 December. United Systems said most services were working again but that it had no timeline for full restoration, and that it had found no sign of a customer data breach. In Tennessee, the Water Authority of Dickson County said on its website that from 23 December its billing service vendor, which it does not name, had been experiencing \"a sustained series of cyber security incidents\", and that its web portal and in-house and phone card payments were unavailable. On 31 December, the Smith County Insider reported that Smith Utility District in Tennessee, which uses the same online payment platform as the other affected utilities, could not take online, automated phone or card payments, and that the direct connection to the incident had not been independently confirmed. In Kentucky, Glasgow Water Company said its software provider, which it does not name, had a cybersecurity incident affecting more than 1,000 other utilities in several states, and that it had suspended late fees and disconnections for non-payment, WBKO reported on 30 December.",
+          "ai": "Yes, according to the companies, but not confirmed by investigators. Jennifer Horbelt Bonds, United Systems' communications manager, said the incidents appeared to involve artificial intelligence but did not elaborate, according to DysruptionHub, which said it could not verify this. The Water Authority of Dickson County said the incidents at its vendor were \"believed to be powered by artificial intelligence (AI)\". Neither has said how AI was used. Glasgow Water Company's statement, as reported by WBKO, does not mention AI.",
+          "counts": "No. The attacks disrupted some ways of paying water bills, and no report says the water supply was affected.",
+          "source_ids": [
+            "dysruptionhub-uss-2026",
+            "wadc-notice-2026",
+            "wbko-billing-2026",
+            "wbko-glasgow-water-2026",
+            "smithcountyinsider-smith-ud-2026"
+          ],
+          "org_ids": [
+            "united-systems",
+            "dickson-county-water",
+            "glasgow-water"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Woolworths says its cyber attacks cut its sales by about A$1 billion in December",
+          "what": "On 31 December, Woolworths told the Australian Securities Exchange that from 8 to 30 December its sales had been about A$1.0 billion lower because of the cyber incidents, with the largest impact in the week before Christmas, when customer demand peaked and availability was most constrained. About A$860 million of that was in its Australian supermarkets, NZ$90 million in its New Zealand supermarkets and A$80 million at BIG W, its discount department stores. The company said availability had started to improve, that inventory management was progressively improving, that all core retail systems were expected to be operational by the end of January, and that Woolworths online shopping in Australia was expected to be back before the end of January. From 31 December, customers could again browse products and prices on the Woolworths website, and on-demand grocery delivery had begun rolling out again through MILKRUN. The Associated Press reported that shelves had been left bare in rural areas and in the outer suburbs of Melbourne and Sydney.",
+          "ai": "No new information. The statement does not mention AI, and the Associated Press reported that there was no suggestion so far that the Woolworths breach used AI. On 17 December, Woolworths' chief executive linked the theft of customer data to AI, but the company has not said whether AI was used in the attack on 8 December that disrupted deliveries.",
+          "counts": "No, on the evidence so far. It would count if a credible public report showed that AI was involved in the attack on 8 December that disrupted deliveries.",
+          "source_ids": [
+            "woolworths-asx-2026-12-31",
+            "abc-woolworths-cost-2026",
+            "ap-woolworths-cost-2026",
+            "bbc-woolworths-cost-2026"
+          ],
+          "org_ids": [
+            "woolworths"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Power cuts from Russia's attack continue in Ukraine through 31 December, during a New Year ceasefire",
+          "what": "On the evening of 30 December, Ukrenergo, which runs Ukraine's national grid, said there were widespread power outages in the Sumy, Kharkiv, Poltava, Kirovohrad, Dnipropetrovsk, Zaporizhzhia, Donetsk and Chernihiv regions after Russian strikes, and emergency power cuts in Kyiv and three regions. Kyiv's city administration said it was connecting 40 public drinking water stations to generators in areas where facilities had lost power and residents' water supply had been disrupted. Later on 30 December, Denys Shmyhal, Ukraine's first deputy prime minister and energy minister, said there were power outages in the Dnipropetrovsk, Zaporizhzhia, Donetsk, Sumy, Mykolaiv, Poltava, Kharkiv, Chernihiv and Odesa regions and in parts of the Kirovohrad region, that the situation was difficult in the Kyiv region and on the left bank of the Dnipro, that power was being restored to critical infrastructure first and then to households, and that \"we must make effective use of the ceasefire to restore damaged energy facilities\". Ukrinform reported his statement on the morning of 31 December. Ukraine's General Staff said a ceasefire covering all of Ukraine and the Black Sea, agreed with the participation of the United States, runs from 23.01 Kyiv time on 30 December to 23.01 on 1 January. On the morning of 31 December, DTEK said Kyiv and the Kyiv region had returned to scheduled power cuts, but that evening Ukrenergo said emergency power cuts were in place in Kyiv and the Kyiv, Poltava, Sumy and Kharkiv regions, which Apostrophe tied to the Russian strikes. Day 20 recorded the attack itself.",
+          "ai": "None reported. The reports describe missiles and drones, and none mentions AI or a cyber attack.",
+          "counts": "No. The cuts were caused by missiles and drones, and no report shows AI involved.",
+          "source_ids": [
+            "ukrinform-eight-regions-2026",
+            "ukrinform-kyiv-water-2026",
+            "lb-shmyhal-2026",
+            "ukrinform-shmyhal-2026",
+            "ukrinform-ceasefire-2026",
+            "apostrophe-ukrenergo-2026",
+            "fakty-ukrenergo-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "More local governments in Japan have said that data they gave Tenchijin, the company that assesses the risk of leaks in their water pipes, may have been viewed during the break-in reported on days 19 and 20. Shimonoseki City said on 24 December that the server broken into is managed by Morgenrot, a company Tenchijin uses, and that its data includes about 4,000 km of pipe records and 2,205 service pipe device numbers, with no names, addresses or phone numbers. Shiga Prefecture said on 25 December that the addresses and names of leak repair sites in Hikone, which the work did not need, had been sent to Tenchijin because the prefecture had not checked the data well enough, and on 28 December that map data for the work also included the addresses, names and phone numbers of water users in Hikone and Higashiomi. Hanno City, in Saitama Prefecture, said on 28 December that 5,673 records of leak repairs from 2011 to 2024 were involved, mostly addresses, some with surnames or contact details. Oita Prefecture said on 28 December that addresses, names and phone numbers linked to leak records from its municipalities were involved, without giving a number. None has confirmed that the data was taken or mentioned any effect on water supply. Oita Prefecture describes the work as pipe risk diagnosis using satellite data and AI, but none of the notices says AI was used in the attack. Earlier checks missed these notices.",
+          "source_ids": [
+            "shimonoseki-water-notice-2026",
+            "shiga-water-notice-2026",
+            "shiga-water-notice-2-2026",
+            "hanno-water-notice-2026",
+            "oita-water-notice-2026"
+          ],
+          "org_ids": [
+            "shimonoseki-water",
+            "shiga-water",
+            "hanno-water",
+            "oita-water"
+          ]
+        },
+        {
+          "text": "CSG, the company that prints and mails Greensboro's water bills, said in an update at 5.55pm EST on 30 December that more customers were returning online each day, with the timing varying by customer and platform. In Tennessee, Clarksville Gas and Water said its bill printing and mailing, handled by CSG, were down after it was told of a service disruption on 17 December, WSMV reported on 30 December. In Washington, DC Water said it resumed billing on 30 December after the CSG incident, that paper bills would arrive within two weeks, that late fees and disconnections remain suspended while it clears the backlog, and that the delivery of water and wastewater services was not affected. Neither the update nor DC Water mentions AI.",
+          "source_ids": [
+            "csg-update-2026-12-19",
+            "wbko-billing-2026",
+            "dcwater-billing-2026"
+          ],
+          "org_ids": [
+            "csg-greensboro",
+            "dc-water-csg"
+          ]
+        },
+        {
+          "text": "Caselle, a company in Lindon, Utah, that makes billing and accounting software for towns and utility districts, blocked unauthorised access and took several of its online services offline on 25 December, DysruptionHub reported. More than 27 municipalities and utility districts in 12 US states reported disruptions linked or likely linked to it, mostly to online bill payments and account access, including Star Sewer & Water District in Idaho. Norwalk and Clive in Iowa and Woodstock in Illinois said utility account data, such as names, account numbers and contact details, had been accessed, with no sign that bank or card details were. On 30 December Caselle withdrew its target of restoring online payments by 31 December. None of the reports mentions AI or any effect on water supply. The day 20 check left Caselle out because the reports found then did not say which bills were involved.",
+          "source_ids": [
+            "dysruptionhub-caselle-2026",
+            "cbs-woodstock-2026"
+          ],
+          "org_ids": [
+            "caselle"
+          ]
+        },
+        {
+          "text": "On 6 December, LADWP, the Los Angeles Department of Water and Power, said its cybersecurity teams saw attempted malicious activity and removed the affected servers from service, which took its My Account portal offline. A temporary portal for paying water and electricity bills opened on 12 December, and LADWP said there was no evidence of unauthorised access to customer information, ABC7 reported. LADWP had not said when full access would return, and this check could not confirm whether it has. The report does not mention AI or any effect on water or power service. Earlier checks missed this.",
+          "source_ids": [
+            "abc7-ladwp-2026"
+          ],
+          "org_ids": [
+            "ladwp"
+          ]
+        },
+        {
+          "text": "After 6pm on 29 December, a fault at the Parinacota substation, which belongs to the transmission company Transemel, cut power to more than 85,000 customers in the Arica and Parinacota region of northern Chile, Diario Financiero reported. CGE, the local electricity distributor, said the fault was in Transemel's installations. The regional delegate said the cut lasted about 20 minutes, but Chile's energy regulator, the SEC, still counted 22,789 customers without power later that day. Neither report mentions an attack or AI. Earlier checks missed this.",
+          "source_ids": [
+            "df-arica-2026",
+            "radiopaulina-arica-2026"
+          ],
+          "org_ids": [
+            "transemel"
+          ]
+        },
+        {
+          "text": "A winter storm with heavy snow and high winds cut power to 122,566 Appalachian Power customers in Virginia at its peak, at 7am on 28 December, and to 21,334 in West Virginia, WVNS reported. About 36,340 customers in the two states were still without power at 3pm on 30 December, and the company aimed to restore 90% of those affected by 11pm that day, WSET reported. Neither report mentions an attack or AI. Earlier checks missed this.",
+          "source_ids": [
+            "wvns-appalachian-2026",
+            "wset-appalachian-2026"
+          ],
+          "org_ids": [
+            "appalachian-power"
+          ]
+        },
+        {
+          "text": "Konzum, a Croatian supermarket chain, confirmed an attack on its online shop on 23 and 24 December, and told users that their names, email addresses, phone numbers, delivery and billing addresses and past orders may have been affected, Dalmatinski portal reported on 29 December. Croatia's data protection agency is investigating. None of the reports describes any effect on stores or deliveries. On 17 December, Croatia's National Cybersecurity Center said it had confirmed a series of cyber attacks on targets in Croatia carried out with AI agents during 2026, without naming the targets; Anadolu Agency reported both, and said it is unclear whether the incidents in Croatia are linked.",
+          "source_ids": [
+            "dalmatinski-konzum-2026",
+            "n1-konzum-2026",
+            "aa-croatia-2026",
+            "ncsc-hr-ai-agents-2026"
+          ],
+          "org_ids": [
+            "konzum"
+          ]
+        },
+        {
+          "text": "ASTRO, an Indonesian app that delivers groceries and everyday goods, told customers on the evening of 30 December that its internal systems had been accessed without permission on 28 December. It said the names, phone numbers and email addresses of all registered customers were involved and, for some, order and payment history, delivery addresses and payment card details with most digits masked, CNBC Indonesia reported. Neither report says deliveries stopped or mentions AI.",
+          "source_ids": [
+            "cnbcindonesia-astro-2026",
+            "uzone-astro-2026"
+          ],
+          "org_ids": [
+            "astro-indonesia"
+          ]
+        },
+        {
+          "text": "At the time of this check, Foodstuffs' update page had not changed since 30 December, when it said the New World and PAK'nSAVE websites in New Zealand remained unavailable.",
+          "source_ids": [
+            "foodstuffs-update-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
+          ]
+        },
+        {
+          "text": "A2A's website and MyA2A app in Italy were still closed at the time of this check, with the same notice on a2a.it saying that access had been closed as a precaution after an attempted cyber attack.",
+          "source_ids": [
+            "a2a-notice-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "checked": "2026-12-30T11:20Z",
       "happened": false,
@@ -2143,6 +2311,118 @@
       "name": "Paldo",
       "country": "KR",
       "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "united-systems",
+      "name": "United Systems & Software (Kentucky water payments)",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "dickson-county-water",
+      "name": "Water Authority of Dickson County",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "glasgow-water",
+      "name": "Glasgow Water Company",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "appalachian-power",
+      "name": "Appalachian Power",
+      "country": "US",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "transemel",
+      "name": "Transemel (Arica)",
+      "country": "CL",
+      "reach": "power",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "konzum",
+      "name": "Konzum",
+      "country": "HR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "astro-indonesia",
+      "name": "ASTRO",
+      "country": "ID",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "shimonoseki-water",
+      "name": "Shimonoseki's water service",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "shiga-water",
+      "name": "Shiga Prefecture (Hikone, Higashiomi)",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "hanno-water",
+      "name": "Hanno's water service",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "oita-water",
+      "name": "Oita Prefecture",
+      "country": "JP",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "dc-water-csg",
+      "name": "DC Water's bills (CSG)",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "caselle",
+      "name": "Caselle (city utility billing)",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "ladwp",
+      "name": "Los Angeles Department of Water and Power",
+      "country": "US",
+      "reach": "power",
       "attack": true,
       "ai_said": false
     }
