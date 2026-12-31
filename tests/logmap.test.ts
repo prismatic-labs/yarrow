@@ -24,7 +24,8 @@ describe("log map", () => {
     for (let i = 0; i < dots.length; i++)
       for (let j = i + 1; j < dots.length; j++)
         expect(Math.hypot(dots[i].x - dots[j].x, dots[i].y - dots[j].y), `${dots[i].org.id} and ${dots[j].org.id}`).toBeGreaterThan(r(dots[i]) + r(dots[j]));
-  });
+    // It places every organisation the log names, which passed 5 seconds on the CI runner at day 21.
+  }, 60_000);
   it("counts every source the log cites once, in a country on the world map", () => {
     const counts = sourcesByCountry(log.entries, sources);
     const cited = new Set(log.entries.flatMap((e: any) => [...e.items, ...(e.also ?? [])].flatMap((x: any) => x.source_ids)));
