@@ -2,6 +2,107 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2027-01-01",
+      "checked": "2027-01-01T13:30Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. A2A Energia, which sells electricity and gas in Italy, told customers by email that on the night of 23 to 24 December unauthorised parties using artificial intelligence systems had accessed one of its databases and taken a copy of the data, which for some people included bank details. The attack closed its website and app, and no report describes any interruption to electricity or gas supply. In Greece, a cyber attack detected on 23 December took ARTEMIS, the system in which about 50,000 farmers and food businesses record the production and trade of milk, meat and eggs, offline from 26 December. In Ukraine, all regions had returned to planned power restrictions by the morning of 1 January.",
+      "items": [
+        {
+          "reach": "power",
+          "title": "A2A Energia says unauthorised parties used AI systems to copy customer data; no report of any effect on electricity or gas supply",
+          "what": "In an email to customers titled 'Comunicazione violazione dati personali', reported by Giornale di Brescia and Punto Informatico on 31 December, A2A Energia, the A2A group's company that sells electricity and gas in Italy, said a security breach of its systems had led it to make a2a.it, its customer area and the MyA2A app temporarily unavailable as a precaution. The version sent to people who had asked for a refund as heirs of deceased customers, shown in screenshots by Punto Informatico, says that on the night of 23 to 24 December 2026 unauthorised parties, 'mediante l'utilizzo di sistemi di intelligenza artificiale' (using artificial intelligence systems), accessed a company database and took a copy of the data it contained. That database holds the refund requests. For these people, the data includes their name, tax code, date and place of birth, nationality, address, email address or phone number, their relationship to the deceased, and the IBAN and bank branch given to receive the refund, as well as the deceased person's name, dates and places of birth and death, tax code and details of the electricity or gas supply. TuttoTech reported that for current and former customers the email lists name, tax code, email address and phone number, and for those with an online account the username and a password stored in encrypted form. According to TuttoTech, A2A notified Italy's data protection authority and its National Cybersecurity Agency and filed a complaint. Giornale di Brescia quoted the email as saying that A2A's monitoring had so far found no evidence that the data had been published or the attack claimed. A2A has not said how many people were affected. On 1 January the notice on a2a.it still said access had been closed as a precaution after an attempted cyber attack.",
+          "ai": "Yes, according to the company, but not confirmed by investigators. A2A Energia's email says the unauthorised parties used artificial intelligence systems to access the database. It does not say how AI was used. This is the first company in the log that sells electricity to say attackers used AI; on 16 December, Switzerland's National Cyber Security Centre said it had confirmed attacks using AI agents in eight sectors including energy, without naming the organisations.",
+          "counts": "No. The attack closed A2A's website, customer area and app, and no report describes any interruption to electricity or gas supply.",
+          "source_ids": [
+            "puntoinformatico-a2a-2026",
+            "gdb-a2a-2026",
+            "tuttotech-a2a-2027",
+            "a2a-notice-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "A cyber attack takes ARTEMIS, Greece's system for milk, meat and egg records, offline",
+          "what": "On 28 December, ELGO-DIMITRA, Greece's state agricultural organisation, said a cyber attack had been detected on 23 December and that it had temporarily suspended specific IT applications that support activities in the milk, meat and egg sectors until technical checks are finished, Proto Thema and CNN Greece reported. It said it was working with Greece's National Cybersecurity Authority and its Data Protection Authority. On 29 December, Fortune Greece reported that the system hit was ARTEMIS, which about 50,000 registered users, including livestock farmers, dairies, meat trading and processing companies, slaughterhouses and poultry businesses, use to record the production, imports, processing and trade of milk, meat and eggs, and that it had been offline since 26 December. Spyros Mamalis, ELGO-DIMITRA's president, told the magazine that no ransom had been demanded and that no data leak had been established so far, and Stratos Nikolaou, its general director of quality assurance, said deadlines would be extended in proportion to the time the system was offline. ELGO-DIMITRA has not said what kind of attack it was, and CNN Greece reported that no timeline for full restoration had been given. Earlier checks missed this.",
+          "ai": "None reported. The statement does not mention AI.",
+          "counts": "No. The attack took offline the system where farmers and food businesses record milk, meat and egg production and trade, and no report says food supply was affected.",
+          "source_ids": [
+            "protothema-elgo-2026",
+            "cnngr-elgo-2026",
+            "fortunegreece-artemis-2026"
+          ],
+          "org_ids": [
+            "elgo-dimitra"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Ukraine returns to planned power restrictions on 1 January",
+          "what": "On 31 December, Ukrenergo, which runs Ukraine's national grid, said that on 1 January some regions would have hourly outage schedules of 1.5 to 4 queues (groups of customers whose power is cut in turn), depending on the region and time of day, with capacity restrictions for industry, and that repair work would continue on New Year's night and on 1 January. On the morning of 1 January it said all regions had returned to planned restrictions, after the emergency cuts in Kyiv and four regions on 31 December, and that hourly outage schedules of up to 4 queues would apply in some regions that day. The New Year ceasefire announced by Ukraine's General Staff runs until 23.01 Kyiv time on 1 January.",
+          "ai": "None reported. Ukrenergo describes Russian attacks on the grid, and neither post mentions AI or a cyber attack.",
+          "counts": "No. The restrictions follow Russian attacks on the grid, and no report shows AI involved.",
+          "source_ids": [
+            "ukrenergo-tg-5802-2026",
+            "ukrenergo-tg-5804-2027",
+            "apostrophe-ukrenergo-2026",
+            "ukrinform-ceasefire-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "In Omaha, Nebraska, the Metropolitan Utilities District (M.U.D.), which supplies water and natural gas, said on 31 December that CSG, its billing vendor, had restored its services for M.U.D. after the cyber attack and was processing the bills delayed by the disruption, which began on 17 December. It said paper bills were expected to begin mailing on Monday 4 January and that customers should be able to view their bills online from the same day, that it will not charge late fees to affected customers, and that it has extended its pause on residential disconnections for non-payment to 31 January. M.U.D. said the attack did not affect the delivery of water or natural gas. CSG said in an update at 6pm EST on 31 December that its recovery continued, with more customers returning online each day, and that the incident did not affect all its customers. Neither mentions AI; CSG said on 18 December that it believed its attack was 'AI-assisted'. Earlier checks missed M.U.D.",
+          "source_ids": [
+            "mud-statement-2026",
+            "wowt-mud-2026",
+            "csg-update-2026-12-19"
+          ],
+          "org_ids": [
+            "mud-omaha-csg"
+          ]
+        },
+        {
+          "text": "On 30 December, Landwirtschaftliche Rentenbank, Germany's development bank for agriculture, said there had been unauthorised access on 24 December to its partner portal, through which applications for its grants are submitted, and that it learned of it on 28 December. It said personal data of grant applicants since 2020, including bank account details, was affected, and passwords were not, as far as it knows. The portal was taken offline at once, so grant applications cannot be submitted until further notice, and the bank aims to bring it back in the first week of January. It said its programme loan business was not affected and that neither customers nor the bank had suffered financial loss. It does not say who gained the access or mention AI. Earlier checks missed this.",
+          "source_ids": [
+            "rentenbank-portal-2026"
+          ],
+          "org_ids": [
+            "rentenbank"
+          ]
+        },
+        {
+          "text": "In Brazil, Compesa, the water company of the state of Pernambuco, has been repairing a leak on the Tapacurá main, a large pipe that carries water to the Recife area, since it was found in the early hours of 30 December, Diario de Pernambuco reported on 31 December. Areas of Recife, Camaragibe and Jaboatão dos Guararapes normally supplied through it were receiving water from other systems in turns, and water was to be released gradually once the repair was finished. Compesa said the leak was in a concrete section of the main and was not related to the repair of a steel section finished on 29 December. The report does not mention an attack or AI. Earlier checks missed this.",
+          "source_ids": [
+            "diariodepernambuco-compesa-2026"
+          ],
+          "org_ids": [
+            "compesa"
+          ]
+        },
+        {
+          "text": "From the morning of 31 December, a fault at a Unión Fenosa substation cut power in several districts of Guadalajara, Spain, including the historic centre, and left traffic lights out of action, GuadalajaraDiario reported. By about 7pm power had been restored in most of the affected areas, though homes behind El Fuerte were still without it. The report does not mention an attack or AI. Earlier checks missed this.",
+          "source_ids": [
+            "guadalajaradiario-fenosa-2026"
+          ],
+          "org_ids": [
+            "union-fenosa-guadalajara"
+          ]
+        },
+        {
+          "text": "At the time of this check, Foodstuffs' update page still had not changed since 30 December, when it said the New World and PAK'nSAVE websites, online shopping and weekly mailers in New Zealand remained unavailable.",
+          "source_ids": [
+            "foodstuffs-update-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "checked": "2026-12-31T19:40Z",
       "happened": false,
@@ -2056,7 +2157,7 @@
       "country": "IT",
       "reach": "power",
       "attack": true,
-      "ai_said": false
+      "ai_said": true
     },
     {
       "id": "tokyo-gas-network",
@@ -2424,6 +2525,46 @@
       "country": "US",
       "reach": "power",
       "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "elgo-dimitra",
+      "name": "ELGO-DIMITRA (Greek agricultural organisation)",
+      "country": "GR",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "rentenbank",
+      "name": "Rentenbank (farm grants)",
+      "country": "DE",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "mud-omaha-csg",
+      "name": "M.U.D.'s bills (CSG)",
+      "country": "US",
+      "reach": "water",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "compesa",
+      "name": "Compesa (Recife)",
+      "country": "BR",
+      "reach": "water",
+      "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "union-fenosa-guadalajara",
+      "name": "Unión Fenosa (Guadalajara)",
+      "country": "ES",
+      "reach": "power",
+      "attack": false,
       "ai_said": false
     }
   ]

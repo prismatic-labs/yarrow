@@ -1334,10 +1334,10 @@
       "publisher_country": "US",
       "url": "https://www.csgi.com/csg-service-update",
       "published": "2026-12-19",
-      "retrieved": "2026-12-31",
+      "retrieved": "2027-01-01",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI. Read again on 23 December 2026, when the page showed only its update of 5.15pm EST on 22 December. Used for that update's statements that the company continued to make progress, that services had been coming back online in stages since 20 December, and that the incident did not affect all CSG customers. That update does not mention AI. Read again on 24 December 2026, first when the page showed only its update of 1pm EST on 23 December, which said recovery continued to advance and that services had been coming back online in stages since 20 December, and then when it showed only its update of 8.45pm EST on 23 December. Used for that later update's statements that the company continued to make good progress in its recovery and that the incident did not affect all CSG customers. Neither update mentions AI. Read again on 27 December 2026, when the page showed its update of 10.30am EST on 27 December. Used for that update's statements that the company continued to make progress in its recovery and expected to bring more customers back online through the rest of the weekend. That update does not mention AI. Read again on 31 December, when it showed its update of 5.55pm EST on 30 December. Used for that update's statements that more customers were returning online each day, with the timing varying by customer and platform. That update does not mention AI."
+      "method_note": "The company's incident page, read on 20 December 2026, when it showed only its update of 6.30pm EST on 19 December. Used for its statement that it was working with the FBI and other federal authorities. That update does not mention AI. Read again on 21 December 2026, when the page showed only its update of 10pm EST on 20 December. Used for that update's statement that services were beginning to come back online in stages, with timing that would vary by customer and platform. That update does not mention AI either. Read again on 22 December 2026, when the page showed only its update of 9.30pm EST on 21 December. Used for that update's statement that the company had reached an important milestone in its recovery and that services had been coming back online in stages since the afternoon of 20 December. That update does not mention AI. Read again on 23 December 2026, when the page showed only its update of 5.15pm EST on 22 December. Used for that update's statements that the company continued to make progress, that services had been coming back online in stages since 20 December, and that the incident did not affect all CSG customers. That update does not mention AI. Read again on 24 December 2026, first when the page showed only its update of 1pm EST on 23 December, which said recovery continued to advance and that services had been coming back online in stages since 20 December, and then when it showed only its update of 8.45pm EST on 23 December. Used for that later update's statements that the company continued to make good progress in its recovery and that the incident did not affect all CSG customers. Neither update mentions AI. Read again on 27 December 2026, when the page showed its update of 10.30am EST on 27 December. Used for that update's statements that the company continued to make progress in its recovery and expected to bring more customers back online through the rest of the weekend. That update does not mention AI. Read again on 31 December, when it showed its update of 5.55pm EST on 30 December. Used for that update's statements that more customers were returning online each day, with the timing varying by customer and platform. That update does not mention AI. Read again on 1 January 2027, when it showed its update of 6pm EST on 31 December. Used for that update's statements that recovery efforts continued, with more customers returning online each day, and that the incident did not affect all CSG customers. That update does not mention AI."
     },
     {
       "id": "valleynews-csg-2026",
@@ -2102,10 +2102,10 @@
       "publisher_country": "IT",
       "url": "https://www.a2a.it",
       "published": "2026-12-24",
-      "retrieved": "2026-12-31",
+      "retrieved": "2027-01-01",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The notice shown in place of A2A's home page, read in Italian on 27 December and again on 29 December. It gives no date; the published date is the evening the services went offline, as reported by QuiBrescia and BsNews. Used for the statement that access to a2a.it and the MyA2A app was closed as a precaution after an attempted cyber attack. It does not mention AI. Read again on 31 December, when the notice was unchanged."
+      "method_note": "The notice shown in place of A2A's home page, read in Italian on 27 December and again on 29 December. It gives no date; the published date is the evening the services went offline, as reported by QuiBrescia and BsNews. Used for the statement that access to a2a.it and the MyA2A app was closed as a precaution after an attempted cyber attack. It does not mention AI. Read again on 31 December, when the notice was unchanged. Read again on 1 January 2027, when the notice was unchanged."
     },
     {
       "id": "bsnews-a2a-2026",
@@ -2942,10 +2942,10 @@
       "publisher_country": "NZ",
       "url": "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update",
       "published": "2026-12-30",
-      "retrieved": "2026-12-31",
+      "retrieved": "2027-01-01",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's running update page, last updated on 30 December. Used for the statements that the websites, online shopping and weekly mailers remain unavailable, that stores are open and trading normally, and that there is no indication or evidence that customer data has been accessed. It does not mention AI or the invoices. Read again on 31 December, when it still showed no update after 30 December."
+      "method_note": "The company's running update page, last updated on 30 December. Used for the statements that the websites, online shopping and weekly mailers remain unavailable, that stores are open and trading normally, and that there is no indication or evidence that customer data has been accessed. It does not mention AI or the invoices. Read again on 31 December, when it still showed no update after 30 December. Read again on 1 January 2027, when it still showed no update after 30 December."
     },
     {
       "id": "dysruptionhub-uss-2026",
@@ -3366,6 +3366,162 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "news",
       "method_note": "Published on 12 December. Used for LADWP's statements that its cybersecurity teams saw attempted malicious activity on 6 December and removed the affected servers from service, that a temporary payment portal opened on 12 December, that there was no evidence of unauthorised access to customer information, and that it had not said when full access to My Account would return. It does not mention AI or any effect on water or power service."
+    },
+    {
+      "id": "puntoinformatico-a2a-2026",
+      "title": "A2A conferma il furto di dati, anche quelli bancari",
+      "publisher": "Punto Informatico",
+      "publisher_country": "IT",
+      "url": "https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Cristiano Ghidotti, published on 31 December. The article shows two screenshots of the email titled 'Comunicazione violazione dati personali' that A2A Energia sent to people who had asked for a refund as heirs of deceased customers; the screenshots were read on 1 January. Used for the email's words: that a security breach of its systems led it to make a2a.it, A2A Energia's customer area and the MyA2A app temporarily unavailable as a precaution; that on the night of 23 to 24 December 2026 unauthorised parties, 'mediante l'utilizzo di sistemi di intelligenza artificiale' (using artificial intelligence systems), accessed a database of the company and took a copy of the data it contained; that the database holds refund requests made by heirs of deceased customers or people acting for them; the categories of data listed (identity, contact, inheritance and bank details, including the IBAN given for the refund, and the deceased person's name, dates and places of birth and death, tax code and details of the electricity or gas supply); and the warning that the data could be misused for unwanted messages and scam attempts, including voice calls. The email does not say how AI was used or how many people were affected."
+    },
+    {
+      "id": "gdb-a2a-2026",
+      "title": "A2A, sito e app ancora irraggiungibili: «Sottratti dati personali»",
+      "publisher": "Giornale di Brescia",
+      "publisher_country": "IT",
+      "url": "https://www.giornaledibrescia.it/cronaca/a2a-sito-app-attacco-informatico-dati-personali-sottratti-n555hwrl",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "The daily newspaper of Brescia, where A2A is based, published on 31 December. Used for the report that A2A told customers by email that personal data of some customers had been taken from a database, including names, tax codes, email addresses, phone numbers, usernames and encrypted passwords; that the website, customer area and MyA2A app remained offline as a precaution; and for the email's words, quoted by the paper, that A2A had carried out checks and monitoring and had so far found no evidence that the data had been published or the attack claimed. It does not mention AI."
+    },
+    {
+      "id": "tuttotech-a2a-2027",
+      "title": "A2A Energia, attacco con l’AI a dicembre: ecco qual dati dei clienti sono stati rubati",
+      "publisher": "TuttoTech",
+      "publisher_country": "IT",
+      "url": "https://www.tuttotech.net/news/2027/01/01/a2a-energia-conferma-attacco-ai-dati-clienti.html",
+      "published": "2027-01-01",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Gabriel Mascheroni, published at 1.27pm on 1 January. Used for the report that, according to the email sent on 31 December, the access was made possible by the use of artificial intelligence systems; that for current and former customers the data includes name, tax code, email address and phone number, and for account holders the username and a password stored in encrypted form; that A2A notified Italy's data protection authority and National Cybersecurity Agency and filed a complaint; and that the website, customer area and app were still offline with no date for their return."
+    },
+    {
+      "id": "protothema-elgo-2026",
+      "title": "Κυβερνοεπίθεση στον ΕΛΓΟ-ΔΗΜΗΤΡΑ: Εκτός λειτουργίας εφαρμογές για το γάλα, το κρέας και τα αυγά",
+      "publisher": "Proto Thema",
+      "publisher_country": "GR",
+      "url": "https://www.protothema.gr/greece/article/1934112/kuvernoepithesi-ston-elgo-dimitra-ektos-leitourgias-efarmoges-gia-to-gala-to-kreas-kai-ta-auga/",
+      "published": "2026-12-28",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 2.22pm on 28 December, with ELGO-DIMITRA's statement. Used for the statement that a cyber attack was detected on 23 December, that specific applications supporting the milk, meat and egg sectors were temporarily suspended until technical checks are finished, and that the organisation is working with Greece's National Cybersecurity Authority and Data Protection Authority. It does not mention AI."
+    },
+    {
+      "id": "cnngr-elgo-2026",
+      "title": "Στόχος κυβερνοεπίθεσης η ΕΛΓΟ-ΔΗΜΗΤΡΑ: Εκτός λειτουργίας εφαρμογές για γάλα, κρέας και αυγά",
+      "publisher": "CNN Greece",
+      "publisher_country": "GR",
+      "url": "https://www.cnn.gr/ellada/story/569288/stoxos-kyvernoepithesis-i-elgo-dimitra-ektos-leitourgias-efarmoges-gia-gala-kreas-kai-avga",
+      "published": "2026-12-28",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 2.35pm on 28 December. Used to confirm ELGO-DIMITRA's statement, and for the reports that the organisation has not disclosed the nature of the attack and that no timeline for full restoration was given. It does not mention AI."
+    },
+    {
+      "id": "rentenbank-portal-2026",
+      "title": "Cybervorfall bei Partnerportal der Rentenbank",
+      "publisher": "Landwirtschaftliche Rentenbank",
+      "publisher_country": "DE",
+      "url": "https://www.rentenbank.de/presse/Cybervorfall-bei-Partnerportal-der-Rentenbank",
+      "published": "2026-12-30",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Press release dated 30 December, read in German. Used for the bank's statements that there was unauthorised access on 24 December to the partner portal through which grant applications are submitted, which it learned of on 28 December; that personal data of grant applicants since 2020, including bank account details, was affected, and passwords were not, as far as it knows; that the portal was taken offline at once and grant applications cannot be submitted until further notice; that it aims to bring the portal back in the first week of January 2027; that its programme loan business is not affected; and that neither customers nor the bank have suffered financial loss. It does not mention AI."
+    },
+    {
+      "id": "wowt-mud-2026",
+      "title": "M.U.D. says billing services coming back Monday after cyberattack on vendor",
+      "publisher": "WOWT",
+      "publisher_country": "US",
+      "url": "https://wowt.com/2026/12/31/mud-says-billing-services-restored-after-cyberattack-vendor",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A television station in Omaha, Nebraska. By Gina Dvorak, published at 5.37pm CST on 31 December. Used for the Metropolitan Utilities District's statements that its billing system had been restored after the cyber attack on CSG, its third-party vendor, which had disrupted customer accounts since 17 December; that its MyAccount portal should start working again, and paper bills go back in the mail, from Monday (4 January); that it will not charge late fees to affected customers and has extended its pause on residential disconnections for non-payment to 31 January 2027; that the attack did not affect the delivery of water or natural gas; and that there has been no indication that customer information was compromised. It does not mention AI."
+    },
+    {
+      "id": "diariodepernambuco-compesa-2026",
+      "title": "Reparo na Adutora de Tapacurá segue em regime de plantão de 24 horas nesta quinta-feira (31)",
+      "publisher": "Diario de Pernambuco",
+      "publisher_country": "BR",
+      "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732867-reparo-na-adutora-de-tapacura-segue-em-regime-de-plantao-de-24-horas-nesta-quinta-feira-31.html",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Cadu Silva, published at 3.49pm on 31 December. Used for Compesa's statements that a leak on the Tapacurá main was found in the early hours of 30 December, that repairs continued around the clock, that areas of Recife, Camaragibe and Jaboatão dos Guararapes normally supplied by it were being supplied from the Pirapama and Alto do Céu systems on a rota, that water would be released gradually after the repair, and that the leak, in a concrete section, was not related to the repair of a steel section finished on 29 December. It does not mention an attack or AI."
+    },
+    {
+      "id": "guadalajaradiario-fenosa-2026",
+      "title": "Corte eléctrico en muchos barrios de Guadalajara",
+      "publisher": "GuadalajaraDiario",
+      "publisher_country": "ES",
+      "url": "https://www.guadalajaradiario.es/sitemap-local/72506-corte-electrico-en-muchos-barrios-de-guadalajara.html",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A local news site in Guadalajara, Spain, updated at 6.49pm on 31 December. Used for the report that from the morning of 31 December a fault at a Unión Fenosa substation cut power in several districts of the city, including the historic centre, and left traffic lights out of action, and that by about 7pm power had been restored in most affected areas, with homes behind El Fuerte still without it. It does not mention an attack or AI."
+    },
+    {
+      "id": "ukrenergo-tg-5802-2026",
+      "title": "Прогноз відключень електроенергії на 1 січня",
+      "publisher": "Ukrenergo",
+      "publisher_country": "UA",
+      "url": "https://t.me/Ukrenergo/5802",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Ukrenergo's post on its Telegram channel on 31 December, read in Ukrainian on 1 January. Used for the forecast that on 1 January some regions would have hourly outage schedules of 1.5 to 4 queues for all consumers, depending on the region and time of day, and capacity restrictions for industry, and that repair work would continue on New Year's night and on 1 January. It does not mention AI or a cyber attack."
+    },
+    {
+      "id": "ukrenergo-tg-5804-2027",
+      "title": "Стан енергосистеми на ранок 1 січня",
+      "publisher": "Ukrenergo",
+      "publisher_country": "UA",
+      "url": "https://t.me/Ukrenergo/5804",
+      "published": "2027-01-01",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Ukrenergo's post on its Telegram channel on the morning of 1 January, read in Ukrainian. Used for the statements that by the morning all regions had returned to planned restrictions on electricity use, that hourly outage schedules of up to 4 queues would apply in some regions that day, with capacity restrictions for industry, and that the restrictions follow Russian attacks on the grid. It does not mention AI or a cyber attack."
+    },
+    {
+      "id": "fortunegreece-artemis-2026",
+      "title": "Κυβερνοεπίθεση στον ΕΛΓΟ-ΔΗΜΗΤΡΑ: Στο στόχαστρο το σύστημα «ΑΡΤΕΜΙΣ» με 50.000 εγγεγραμμένους χρήστες",
+      "publisher": "Fortune Greece",
+      "publisher_country": "GR",
+      "url": "https://www.fortunegreece.com/article/kivernoepithesi-ston-elgo-dimitra-sto-stoxastro-to-sistima-artemis-me-50-000-engegrammenous-xristes/",
+      "published": "2026-12-29",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Konstantina Chelidoni, published at 9.05am on 29 December, read in Greek on 1 January. Used for the report that the system hit was ELGO-DIMITRA's ARTEMIS information system, which has about 50,000 registered users, including livestock farmers, dairies, meat trading and processing companies, slaughterhouses and poultry businesses, and which records the production, imports, processing and trade of milk, meat and eggs; that it had been offline since Saturday 26 December; for the statements by Spyros Mamalis, ELGO-DIMITRA's president, that the attack was found on 23 December, that no ransom or other payment had been demanded and that no data leak had been established so far; and for the statement by Stratos Nikolaou, its general director of quality assurance, that deadlines would be extended in proportion to the time the system was offline. It does not mention AI or any effect on food supply."
+    },
+    {
+      "id": "mud-statement-2026",
+      "title": "Billing Disruption Resolved",
+      "publisher": "Metropolitan Utilities District",
+      "publisher_country": "US",
+      "url": "https://www.mudomaha.com/news/billing-disruption-resolved/",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-01",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "M.U.D.'s statement dated 31 December, read on 1 January. Used for the statements that CSG, its third-party billing vendor, had restored its services for M.U.D. and was processing the bills delayed by the disruption, which began on 17 December; that paper bills were expected to begin mailing on Monday 4 January and customers should be able to view their bills online in MyAccount from the same day; that it will not charge late fees to customers affected by the billing disruption; that it had extended its disconnection moratorium to 31 January 2027; that the disruption did not affect the delivery of water or natural gas; and that there was no indication that customer information was compromised, although CSG's investigation continues. It does not mention AI."
     }
   ]
 }
