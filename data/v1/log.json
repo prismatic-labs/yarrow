@@ -2,6 +2,114 @@
   "version": "1.1.0",
   "entries": [
     {
+      "date": "2027-01-02",
+      "checked": "2027-01-02T10:56Z",
+      "happened": false,
+      "summary": "No cut to water, food or power supplies to the public has been confirmed as involving AI since 10 December 2026. In Finland, the chief executive of Mtech, a farm software company, said an attack that took its services offline from 19 December was largely automated and strongly AI-assisted, a farming newspaper reported; the services were mostly back by 23 December, and the company says cattle registry notifications and milking-robot data transfers work normally. In Virginia, cyber attacks on 24 and 25 December hit the Department of Social Services, which runs SNAP food benefits in the state, and SNAP card information was accessed; the governor declared a state of emergency on 31 December, and no delay to SNAP benefits has been announced. On 1 January, A2A said publicly that hackers using AI had stolen customer data, and its website and app remained closed, with no report of any effect on electricity or gas supply. In Ukraine, Russian attacks cut power in seven regions on 2 January.",
+      "items": [
+        {
+          "reach": "food",
+          "title": "Finnish farm software company Mtech's chief executive calls the attack that took its services offline strongly AI-assisted",
+          "what": "On Saturday 19 December, an outside attacker found a vulnerability in one of the web services of Mtech Digital Solutions, a Finnish company whose Minun Maatilani software farms use for crop planning, beef herd management, breeding, animal health and accounting, and Mtech disconnected all its services from the internet the same day, the company said. It said the attacker copied its Finnish farm customers' contact details (names, phone numbers, email and postal addresses), and for some customers farm, herd or user IDs, and that no data was destroyed. On 21 December, Maaseudun Tulevaisuus reported that insemination orders still had to be placed by phoning regional on-call numbers and that ETT, Finland's animal health association, said its Sikava and Naseva services, the health registers for pig and cattle farms, were temporarily out of use because of Mtech's problems. Mtech began restoring services on 21 December and said on 23 December that they were mostly back. On 29 December it said it was still restoring individual functions, that cattle registry notifications could be made normally and that animal data transfers from milking robots worked normally. It has reported the incident to Finland's National Cyber Security Centre and the data protection ombudsman, and said it would file a criminal report. It has not said how many customers were affected. Earlier checks missed this.",
+          "ai": "Yes, according to the company's chief executive as reported by a newspaper, but not confirmed by investigators. Maaseudun Tulevaisuus, a Finnish farming newspaper, reported on 21 December that Christian Jurvanen, Mtech's chief executive, said the attack was largely automated and strongly AI-assisted, and its headline called it a suspected AI-assisted data breach. Mtech's own notices of 21, 22, 23 and 29 December do not mention AI.",
+          "counts": "No. The attack took farm software offline for a few days and copied customer contact details, and no report says any farm stopped producing or delivering food.",
+          "source_ids": [
+            "mt-mtech-ai-2026",
+            "mt-mtech-outage-2026",
+            "mtech-breach-2026",
+            "mtech-restored-2026",
+            "mtech-faq-2026"
+          ],
+          "org_ids": [
+            "mtech"
+          ]
+        },
+        {
+          "reach": "food",
+          "title": "Cyber attacks hit Virginia's social services department, which runs SNAP food benefits, and the governor declares an emergency",
+          "what": "Cyber attacks between 24 and 25 December affected multiple systems and applications of the Virginia Department of Social Services, which runs SNAP (the federal food assistance programme) in the state, including CommonHelp, the website where people apply for and manage benefits, and the Virginia Case Management System, according to Executive Order 27, which Governor Abigail Spanberger signed on 31 December to declare a state of emergency over escalating cyber threats. The order also names an attack on Brandt Information Services, the vendor that hosts the Department of Wildlife Resources' Go Outdoors Virginia website. WSET reported on 31 December that the state says SNAP EBT card information was accessed. On 2 January, the department's SNAP page said access to CommonHelp had been restored but some online services remained unavailable, and that January TANF cash benefits would be issued one day later than scheduled; it announced no delay to SNAP. The order requires every cyber incident or threat involving a state agency, including ongoing ones, to be reported to the state's Cyber Center, which decides the response; lets agency heads waive state rules and sign cybersecurity and IT contracts without normal procedures, provided each waiver is posted on the agency's website; activates the Virginia National Guard; authorises up to $12 million; and lasts 45 days. WSET reported that food pantries in Roanoke and Lynchburg were ready to help families. The order does not say how many people were affected or who was responsible.",
+          "ai": "Not for this attack. The order says artificial intelligence is 'materially increasing the speed, scale, and optimization of attacks' in general, and the governor's release says the recent attacks on state agencies show the threat from cyber actors targeting government systems and essential services 'using artificial intelligence', but neither says AI was used against the Department of Social Services.",
+          "counts": "No. SNAP card information was accessed, but no delay to SNAP food benefits has been announced and no report says anyone went without food.",
+          "source_ids": [
+            "va-eo27-2026",
+            "va-governor-cyber-2026",
+            "wset-vdss-2026",
+            "vdss-snap-2027"
+          ],
+          "org_ids": [
+            "vdss-snap"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "A2A says publicly that hackers using AI stole customer data, as Italy's government reports a tenfold rise in cyber incidents",
+          "what": "On 1 January, A2A said in a statement that the attack of 24 December had compromised the names, tax identification numbers and contact details of some customers, that it hit several servers supporting the a2a.it website, the customer portal and the MyA2A app, and that there was no evidence it had been specifically targeted, Reuters reported. The website, customer portal and app remained offline, with services expected to resume in the coming days, and the company said it was writing to all affected customers. Valledaostaglocal reported that the statement said telephone customer service and local branches had stayed open. On 30 December, after a meeting chaired by Alfredo Mantovano, the undersecretary responsible for national security, with the heads of the National Cybersecurity Agency and the intelligence services, the Italian government said 1,422 cyber incidents with confirmed impact had been recorded in Italy between 1 October and 28 December 2026, against 137 in the same period of 2025, and 101 between 23 and 28 December, against six a year earlier. It said a war room was active between the National Cybersecurity Agency and the intelligence services, as a permanent post linked to the other institutions concerned, and that it keeps the government continuously updated; the note does not say when the war room was set up. It named banking and insurance, energy and telecommunications among the sectors of particular concern, and it did not name any company.",
+          "ai": "Yes, according to the company, but not confirmed by investigators. Reuters reported that A2A said hackers using artificial intelligence had stolen the data, and that it did not say how AI was used or how many customers were affected. The government's note says the use of artificial intelligence, in particular 'agentic' AI, which finds weak points in a few seconds, contributes to the rise in incidents, but it does not link AI to any named attack.",
+          "counts": "No. The attack closed A2A's website, customer portal and app, and no report describes any interruption to electricity or gas supply.",
+          "source_ids": [
+            "reuters-a2a-2027",
+            "valledaostaglocal-a2a-2027",
+            "governo-cyber-2026"
+          ],
+          "org_ids": [
+            "a2a"
+          ]
+        },
+        {
+          "reach": "power",
+          "title": "Russian attacks cut power in seven Ukrainian regions on 2 January",
+          "what": "On 1 January, Ukrenergo, which runs Ukraine's national grid, said that on 2 January some regions would have hourly outage schedules of 0.5 to 3 queues (groups of customers whose power is cut in turn), depending on the region and time of day, with capacity restrictions for industry. On the morning of 2 January, it said Russian attacks on energy infrastructure had left many consumers without power in the Sumy, Poltava, Kharkiv, Kirovohrad, Dnipropetrovsk, Donetsk and Zaporizhzhia regions, that emergency outages were in effect in Kyiv and the Kyiv region, and that power would be restored to critical infrastructure first. The New Year ceasefire announced by Ukraine's General Staff ran until 23.01 Kyiv time on 1 January.",
+          "ai": "None reported. Ukrenergo describes Russian attacks on energy infrastructure, and neither post mentions AI or a cyber attack.",
+          "counts": "No. The cuts follow Russian attacks on the grid, and no report shows AI involved.",
+          "source_ids": [
+            "ukrenergo-tg-5805-2027",
+            "ukrenergo-tg-5806-2027",
+            "ukrinform-ceasefire-2026"
+          ]
+        }
+      ],
+      "also": [
+        {
+          "text": "In Japan, Ame Kaze Taiyo stopped all services of Pocket Marche, its online marketplace for buying food directly from producers, at 21.03 on 10 December, after unauthorised access that began at about 15.00 that day, and restarted them at about 9am on 18 December. On 14 December it said data on 385,024 consumers had leaked, including the delivery details (names, addresses and phone numbers) of 346,893 and the order details of 71,524, along with the sales payment amounts and dates of 6,771 producers. It said no card numbers were included, because it does not hold full card numbers or security codes, and that the attacker had got in through a vulnerability in an internal data analysis tool, taken data from an analysis database copied from the live system, and used login details found there to log into the company's site. It has shut down the tool's server and says it will not use it again. Orders placed before the stoppage kept being shipped by producers during it. The notices do not mention AI. Earlier checks missed this.",
+          "source_ids": [
+            "amekaze-pocketmarche-2026",
+            "amekaze-resume-2026"
+          ],
+          "org_ids": [
+            "pocket-marche"
+          ]
+        },
+        {
+          "text": "In Switzerland, attackers got into front-end IT systems of Landi, part of the Fenaco agricultural cooperative group, through publicly accessible web applications in early December, and the online shops of Fenaco's animal feed makers UFA and Melior were taken offline as a precaution, BauernZeitung reported on 11 December, citing Fenaco. The Schweizer Bauer reported on 15 December that the Smartbeef and Smartpig tools for feeding and fattening planning were also unreachable, that orders had to be placed by phone or email, and that deliveries continued. Whether data was taken was being investigated. Both reports note that AI agents can search systems automatically for weaknesses, but neither says AI was used in this attack. Earlier checks missed this.",
+          "source_ids": [
+            "bauernzeitung-fenaco-2026",
+            "schweizerbauer-fenaco-2026"
+          ],
+          "org_ids": [
+            "fenaco"
+          ]
+        },
+        {
+          "text": "At the time of this check, Foodstuffs' update page still had not changed since 30 December, when it said the New World and PAK'nSAVE websites, online shopping and weekly mailers in New Zealand remained unavailable.",
+          "source_ids": [
+            "foodstuffs-update-2026"
+          ],
+          "org_ids": [
+            "foodstuffs"
+          ]
+        },
+        {
+          "text": "Rentenbank's notice also had not changed since 30 December, when it said grant applications could not be submitted through its partner portal until further notice and that it aimed to bring the portal back in the first week of January.",
+          "source_ids": [
+            "rentenbank-portal-2026"
+          ],
+          "org_ids": [
+            "rentenbank"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "checked": "2027-01-01T13:30Z",
       "happened": false,
@@ -2565,6 +2673,38 @@
       "country": "ES",
       "reach": "power",
       "attack": false,
+      "ai_said": false
+    },
+    {
+      "id": "mtech",
+      "name": "Mtech (farm software)",
+      "country": "FI",
+      "reach": "food",
+      "attack": true,
+      "ai_said": true
+    },
+    {
+      "id": "vdss-snap",
+      "name": "Virginia Social Services (SNAP)",
+      "country": "US",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "pocket-marche",
+      "name": "Pocket Marche",
+      "country": "JP",
+      "reach": "food",
+      "attack": true,
+      "ai_said": false
+    },
+    {
+      "id": "fenaco",
+      "name": "Fenaco (feed shops)",
+      "country": "CH",
+      "reach": "food",
+      "attack": true,
       "ai_said": false
     }
   ]

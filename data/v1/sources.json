@@ -2942,10 +2942,10 @@
       "publisher_country": "NZ",
       "url": "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update",
       "published": "2026-12-30",
-      "retrieved": "2027-01-01",
+      "retrieved": "2027-01-02",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "The company's running update page, last updated on 30 December. Used for the statements that the websites, online shopping and weekly mailers remain unavailable, that stores are open and trading normally, and that there is no indication or evidence that customer data has been accessed. It does not mention AI or the invoices. Read again on 31 December, when it still showed no update after 30 December. Read again on 1 January 2027, when it still showed no update after 30 December."
+      "method_note": "The company's running update page, last updated on 30 December. Used for the statements that the websites, online shopping and weekly mailers remain unavailable, that stores are open and trading normally, and that there is no indication or evidence that customer data has been accessed. It does not mention AI or the invoices. Read again on 31 December, when it still showed no update after 30 December. Read again on 1 January 2027, when it still showed no update after 30 December. Read again on 2 January 2027, when it still showed 'Last updated: 30 December 2026'."
     },
     {
       "id": "dysruptionhub-uss-2026",
@@ -3434,10 +3434,10 @@
       "publisher_country": "DE",
       "url": "https://www.rentenbank.de/presse/Cybervorfall-bei-Partnerportal-der-Rentenbank",
       "published": "2026-12-30",
-      "retrieved": "2027-01-01",
+      "retrieved": "2027-01-02",
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
-      "method_note": "Press release dated 30 December, read in German. Used for the bank's statements that there was unauthorised access on 24 December to the partner portal through which grant applications are submitted, which it learned of on 28 December; that personal data of grant applicants since 2020, including bank account details, was affected, and passwords were not, as far as it knows; that the portal was taken offline at once and grant applications cannot be submitted until further notice; that it aims to bring the portal back in the first week of January 2027; that its programme loan business is not affected; and that neither customers nor the bank have suffered financial loss. It does not mention AI."
+      "method_note": "Press release dated 30 December, read in German. Used for the bank's statements that there was unauthorised access on 24 December to the partner portal through which grant applications are submitted, which it learned of on 28 December; that personal data of grant applicants since 2020, including bank account details, was affected, and passwords were not, as far as it knows; that the portal was taken offline at once and grant applications cannot be submitted until further notice; that it aims to bring the portal back in the first week of January 2027; that its programme loan business is not affected; and that neither customers nor the bank have suffered financial loss. It does not mention AI. Read again on 2 January 2027, when it had not been updated since 30 December."
     },
     {
       "id": "wowt-mud-2026",
@@ -3522,6 +3522,222 @@
       "licence": "All rights reserved; quoted briefly",
       "source_type": "company_statement",
       "method_note": "M.U.D.'s statement dated 31 December, read on 1 January. Used for the statements that CSG, its third-party billing vendor, had restored its services for M.U.D. and was processing the bills delayed by the disruption, which began on 17 December; that paper bills were expected to begin mailing on Monday 4 January and customers should be able to view their bills online in MyAccount from the same day; that it will not charge late fees to customers affected by the billing disruption; that it had extended its disconnection moratorium to 31 January 2027; that the disruption did not affect the delivery of water or natural gas; and that there was no indication that customer information was compromised, although CSG's investigation continues. It does not mention AI."
+    },
+    {
+      "id": "mt-mtech-ai-2026",
+      "title": "Maatalousohjelmistojen tarjoajaan iski tekoälyavusteiseksi epäilty tietomurto – asiakkaiden yhteystietoja päätyi hyökkääjälle",
+      "publisher": "Maaseudun Tulevaisuus",
+      "publisher_country": "FI",
+      "url": "https://www.maaseuduntulevaisuus.fi/maatalous/42943893-a203-4a62-979e-704a0603fa59",
+      "published": "2026-12-21",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Maija Ala-Siurua, published at 13.00 on 21 December, read in Finnish on 2 January; only the article's summary could be read. Used for the report that, according to Mtech's chief executive Christian Jurvanen, the attack was largely automated and strongly AI-assisted ('pitkälle automatisoitu ja vahvasti tekoälyavusteinen'), for the headline's description of a suspected AI-assisted data breach, and for the statement that the attacker obtained part of the contact details in the company's customer register."
+    },
+    {
+      "id": "mt-mtech-outage-2026",
+      "title": "Tietoturvapoikkeama sulki Mtechin palvelut – yhtiö aloittaa niiden vaiheittaisen palauttamisen",
+      "publisher": "Maaseudun Tulevaisuus",
+      "publisher_country": "FI",
+      "url": "https://www.maaseuduntulevaisuus.fi/maatalous/9f79ab44-801e-4e31-b1a4-0add51cb9f34",
+      "published": "2026-12-21",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Maija Ala-Siurua, published at 11.05 on 21 December, read in Finnish on 2 January. Used for what Mtech's Minun Maatilani software is used for (crop planning, beef herd management, breeding and animal health, farm accounting), for the report that on 21 December insemination orders still had to be placed by phoning regional on-call numbers, and for ETT's statement that its Sikava and Naseva services were temporarily out of use because of Mtech's problems. It does not mention AI."
+    },
+    {
+      "id": "mtech-breach-2026",
+      "title": "Tietoa Mtechin tietomurrosta ja palveluiden palauttamisesta",
+      "publisher": "Mtech Digital Solutions",
+      "publisher_country": "FI",
+      "url": "https://www.minunmaatilani.fi/blogi/tietoa-mtechin-tietomurrosta-ja-palveluiden-palauttamisesta/",
+      "published": "2026-12-22",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Mtech's notice on its Minun Maatilani site, read in Finnish on 2 January. Used for the statements that on the morning of 19 December an outside attacker found a vulnerability in one of its web services, that Mtech cut off the attacker's access the same day and disconnected all its services from the internet, that the attacker copied Finnish farm customers' names, phone numbers, email and postal addresses, that no data was destroyed, that the first services returned on 21 December, and that it would file a criminal report. It does not mention AI."
+    },
+    {
+      "id": "mtech-restored-2026",
+      "title": "Mtechin palvelut pääosin palautuneet käyttöön – tietoa tilanteesta ja jatkotoimenpiteistä",
+      "publisher": "Mtech Digital Solutions",
+      "publisher_country": "FI",
+      "url": "https://www.minunmaatilani.fi/blogi/mtechin-palvelut-paaosin-palautuneet-kayttoon/",
+      "published": "2026-12-23",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Mtech's notice of 23 December, read in Finnish on 2 January. Used for the statements that its services were mostly back in use and that the restoration of individual functions was still under way. It does not mention AI."
+    },
+    {
+      "id": "mtech-faq-2026",
+      "title": "Tietoturvatilanne – kysymyksiä ja vastauksia",
+      "publisher": "Mtech Digital Solutions",
+      "publisher_country": "FI",
+      "url": "https://www.minunmaatilani.fi/blogi/tietoturvatilanne-kysymyksia-ja-vastauksia/",
+      "published": "2026-12-29",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Mtech's questions and answers, last updated on 29 December, read in Finnish on 2 January. Used for the statements that it was still restoring individual functions, that for some customers the copied data included farm, herd or user IDs, that cattle registry notifications could be made normally in the Nauta application and that animal data transfers from milking robots worked normally, and that it had reported the incident to the National Cyber Security Centre and the data protection ombudsman. It does not say how many customers were affected and does not mention AI."
+    },
+    {
+      "id": "va-eo27-2026",
+      "title": "Executive Order 27 (2026): Declaration of a State of Emergency Due to Escalating Cyber Threats",
+      "publisher": "Office of the Governor of Virginia",
+      "publisher_country": "US",
+      "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The signed order, read on 2 January. Used for the statements that cyber attacks between 24 and 25 December affected multiple systems and applications of the Virginia Department of Social Services, including CommonHelp and the Virginia Case Management System, and Brandt Information Services, which hosts the Department of Wildlife Resources' Go Outdoors Virginia website; for its general statement that artificial intelligence is 'materially increasing the speed, scale, and optimization of attacks'; and for the measures: every cyber incident and threat involving state agencies, including ongoing ones, to be reported to the Cyber Center, which determines the response; agency heads may waive state requirements and enter cybersecurity and IT contracts 'without regard to normal procedures or formalities', with every waiver posted on the agency's website; the National Guard on state active duty; up to $12,000,000; 45 days from 31 December. It does not say AI was used in the attacks it names."
+    },
+    {
+      "id": "va-governor-cyber-2026",
+      "title": "Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia",
+      "publisher": "Office of the Governor of Virginia",
+      "publisher_country": "US",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The governor's news release of 31 December, read on 2 January. Used for its sentence that a series of recent attacks involving Virginia state agencies underscores the growing threat from cyber actors targeting government systems and essential services 'using artificial intelligence'. It names no agency, system or attack date."
+    },
+    {
+      "id": "wset-vdss-2026",
+      "title": "Virginia food pantries step up as cyberattacks disrupt state benefit systems",
+      "publisher": "WSET",
+      "publisher_country": "US",
+      "url": "https://wset.com/news/local/virginia-food-pantries-step-up-as-cyberattacks-disrupt-state-benefit-systems-december-2026-snap",
+      "published": "2026-12-31",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A television station in Lynchburg, Virginia. By Jaida Simone, published at 7.32pm on 31 December. Used for the statement that the state says SNAP EBT card information was accessed, and for the report that food pantries in Roanoke (Feeding Southwest Virginia) and Lynchburg (Blue Ridge Area Food Bank) were ready to help families. It does not say any SNAP payment was late and does not mention AI."
+    },
+    {
+      "id": "vdss-snap-2027",
+      "title": "Supplemental Nutrition Assistance Program (SNAP)",
+      "publisher": "Virginia Department of Social Services",
+      "publisher_country": "US",
+      "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/",
+      "published": null,
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The department's SNAP page, read on 2 January, with an undated notice that it is responding to a cybersecurity incident affecting multiple systems and applications. Used for the statements that access to CommonHelp had been restored, that some online services remained unavailable, and that January TANF benefits would be issued one day later than scheduled. It announces no delay to SNAP and does not mention AI."
+    },
+    {
+      "id": "reuters-a2a-2027",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "publisher": "Reuters (via WNCY)",
+      "publisher_country": "GB",
+      "url": "https://wncy.com/2027/01/01/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/",
+      "published": "2027-01-01",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "A Reuters story from Milan by Crispian Balmer, carried by WNCY, read on 2 January. Used for A2A's statements that hackers using artificial intelligence had stolen personal data of some customers, that the 24 December attack compromised names, tax identification numbers and contact details, that it hit several servers supporting the a2a.it website, the customer portal and the MyA2A app, that there was no evidence it had been specifically targeted, that the website, portal and app remained offline with services expected to resume in the coming days, and that it was writing to all affected customers; and for the report that it did not say how many customers were affected or how AI was used. It does not mention electricity or gas supply."
+    },
+    {
+      "id": "valledaostaglocal-a2a-2027",
+      "title": "Attacco informatico ad A2A, oltre cento episodi in cinque giorni: l'azienda aggiorna i clienti e annuncia il ripristino dei servizi",
+      "publisher": "Valledaostaglocal.it",
+      "publisher_country": "IT",
+      "url": "https://www.valledaostaglocal.it/2027/01/01/leggi-notizia/argomenti/facebook-10/articolo/attacco-informatico-ad-a2a-oltre-cento-episodi-in-cinque-giorni-lazienda-aggiorna-i-clienti-e-a.html",
+      "published": "2027-01-01",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "Published at 17.52 on 1 January, read in Italian on 2 January. Used for the report that A2A's statement said telephone customer service and local branches had stayed open while the digital services were unavailable. It does not mention electricity or gas supply."
+    },
+    {
+      "id": "governo-cyber-2026",
+      "title": "Attacchi cyber ai danni di soggetti pubblici e privati, riunione a Palazzo Chigi",
+      "publisher": "Presidenza del Consiglio dei Ministri (Italian government)",
+      "publisher_country": "IT",
+      "url": "https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382",
+      "published": "2026-12-30",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "official_report",
+      "method_note": "The government's note of 30 December, read in Italian on 2 January. Used for the meeting chaired by Alfredo Mantovano with the heads of the National Cybersecurity Agency (ACN), the security intelligence department (DIS) and the intelligence agencies; for the figures of 1,422 cyber incidents with confirmed impact between 1 October and 28 December 2026 against 137 in the same period of 2025, and 101 between 23 and 28 December against six; for the sectors it names (banking and insurance, energy, telecommunications, IT providers to the financial sector); for its statement that a war room is active between ACN and the intelligence services ('Fra loro è attiva una war-room, presidio permanente'), linked to the other competent institutions and keeping the government continuously updated, with no date given for when it was set up; and for its statement that the use of artificial intelligence, in particular 'agentic' AI, which identifies weak points in a few seconds, contributes to the trend. It names no company and no attack where AI was used."
+    },
+    {
+      "id": "ukrenergo-tg-5805-2027",
+      "title": "Прогноз відключень електроенергії на 2 січня",
+      "publisher": "Ukrenergo",
+      "publisher_country": "UA",
+      "url": "https://t.me/Ukrenergo/5805",
+      "published": "2027-01-01",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Ukrenergo's post on its Telegram channel at 16.06 on 1 January, read in Ukrainian on 2 January. Used for the forecast that on 2 January some regions would have hourly outage schedules of 0.5 to 3 queues for all consumers, depending on the region and time of day, with capacity restrictions for industry. It does not mention AI or a cyber attack."
+    },
+    {
+      "id": "ukrenergo-tg-5806-2027",
+      "title": "Масштабні знеструмлення у семи областях України",
+      "publisher": "Ukrenergo",
+      "publisher_country": "UA",
+      "url": "https://t.me/Ukrenergo/5806",
+      "published": "2027-01-02",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "Ukrenergo's post on its Telegram channel at 10.48, read in Ukrainian on 2 January; the channel page shows the time only, and the post follows the forecast for 2 January posted the afternoon before. Used for the statements that Russian attacks on energy infrastructure had left many consumers without power in the Sumy, Poltava, Kharkiv, Kirovohrad, Dnipropetrovsk, Donetsk and Zaporizhzhia regions, that emergency outages were in effect in Kyiv and the Kyiv region, and that critical infrastructure would be restored first. It does not mention AI or a cyber attack."
+    },
+    {
+      "id": "amekaze-pocketmarche-2026",
+      "title": "【重要】不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（12月14日更新）",
+      "publisher": "Ame Kaze Taiyo",
+      "publisher_country": "JP",
+      "url": "https://ame-kaze-taiyo.jp/news/2026121022124596/",
+      "published": "2026-12-10",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice, first published on 10 December and updated on 11 and 14 December, read in Japanese on 2 January. Used for the statements that unauthorised access to its systems ran intermittently from about 15.00 to about 21.00 on 10 December, that it stopped all Pocket Marche services at 21.03, that data on 385,024 consumers had leaked, including the delivery details of 346,893 and the order details of 71,524, along with the sales payment amounts and dates of 6,771 producers, that bank account details and card numbers were not included and that the company does not hold full card numbers or security codes, and that the attacker got in through a vulnerability in an internal data analysis tool, took data from an analysis database copied from the production system, and used credentials found there to log into the company's site. It does not mention AI."
+    },
+    {
+      "id": "amekaze-resume-2026",
+      "title": "「ポケットマルシェ」サービス再開のお知らせ",
+      "publisher": "Ame Kaze Taiyo",
+      "publisher_country": "JP",
+      "url": "https://ame-kaze-taiyo.jp/news/2026121809084603/",
+      "published": "2026-12-18",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "company_statement",
+      "method_note": "The company's notice of 18 December, read in Japanese on 2 January. Used for the statements that Pocket Marche resumed at about 9am on 18 December that orders placed before the stoppage kept being shipped by producers during it, and that the server of the internal analysis tool the attacker got in through has been shut down and will not be used again. It does not mention AI."
+    },
+    {
+      "id": "bauernzeitung-fenaco-2026",
+      "title": "Online-Shops UFA und Melior wegen Hackerangriff auf Fenaco offline",
+      "publisher": "BauernZeitung",
+      "publisher_country": "CH",
+      "url": "https://www.bauernzeitung.ch/artikel/organisationen-firmen/hackerangriff-auf-melior-und-ufa",
+      "published": "2026-12-11",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Isabel Althaus, published at 17.00 on 11 December, read in German on 2 January. Used for Fenaco's statements, through its media office, that in early December attackers got into front-end IT systems of Landi through publicly accessible web applications, that the affected systems were isolated, that the online shops of the feed makers UFA and Melior were taken offline as a precaution, that both companies could deliver at all times and orders had to be placed by phone or email, and that whether data was taken was under investigation. Its section on AI agents is general and does not say AI was used in this attack."
+    },
+    {
+      "id": "schweizerbauer-fenaco-2026",
+      "title": "Cyberangriff auf die Fenaco",
+      "publisher": "Schweizer Bauer",
+      "publisher_country": "CH",
+      "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco",
+      "published": "2026-12-15",
+      "retrieved": "2027-01-02",
+      "licence": "All rights reserved; quoted briefly",
+      "source_type": "news",
+      "method_note": "By Jonas Zbären, published at 16.12 on 15 December, read in German on 2 January. Used for the reports that the UFA online shop and Melior's online ordering were unavailable, that the Smartbeef and Smartpig tools were unreachable, that orders had to be placed by phone or email, that delivery remained assured, and that the extent of any data loss was being investigated. Its remark that AI agents can search such systems for weaknesses is general and does not say AI was used in this attack."
     }
   ]
 }
